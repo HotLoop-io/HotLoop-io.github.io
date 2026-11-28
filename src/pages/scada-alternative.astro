@@ -16,7 +16,7 @@ import AltPage from '../components/AltPage.astro';
     { q: 'Is there an open source SCADA?', a: 'HotLoop\'s source is public under the HotLoop Source License Agreement 1.0, so you can read every line that touches your plant. Home and lab use is free, and so is use by schools, nonprofits, and government bodies. Business use goes through EmberNet, where it is free as well.' },
     { q: 'What is the cheapest SCADA software that still keeps history and alarms?', a: 'HotLoop IoT installs with no login and no license key, runs on a Raspberry Pi, keeps the history, and raises ISA-18.2 alarms. Home and lab use is free.' },
     { q: 'Is there an Ignition SCADA alternative?', a: 'If you want something lighter at the machine, HotLoop IoT and Edge are small programs for a Pi or an industrial PC. They also work with Ignition: the Gateway\'s OPC UA driver was run against Ignition 8.3.9 in both directions, and Ignition reads the Gateway\'s OPC UA server end to end.' },
-    { q: 'Does HotLoop have a screen for the wall?', a: 'The Board is the screen that lives on a wall, with gauges that show the alarm limits where they fall. You can build other dashboards for a role or a physical screen, and a dashboard commands nothing itself: every write goes through the write gate.' },
+    { q: 'Does HotLoop have a screen for the wall?', a: 'The Board is the screen that lives on a wall, with gauges that show the alarm limits where they fall. You can build other Glass screens for a role or a physical screen, and a Glass screen commands nothing itself: every write goes through the write gate.' },
     { q: 'Which PLCs and protocols does it read?', a: 'Twelve natively: OPC UA, Modbus TCP and RTU, MQTT and Sparkplug B, EtherNet/IP, S7comm, MTConnect, HTTP and REST, CODESYS, BACnet/IP, SNMP, UniFi Network, and OPC UA PubSub (UADP). Each one is listed with what it was verified against.' },
     { q: 'Can it run more than one site?', a: 'Point one Gateway at the others and the Sites screen asks each of them the question it would answer itself. Each site keeps its own database, so a dead WAN link takes out a roll-up, never a plant.' },
   ]}
@@ -35,7 +35,7 @@ import AltPage from '../components/AltPage.astro';
       <tr><td>Talk to the PLCs</td><td>Twelve native drivers, each listed with what it was tested against.</td></tr>
       <tr><td>Keep the history</td><td>A built-in historian, written out to your own PostgreSQL, TimescaleDB, SQL Server, InfluxDB, or MySQL and MariaDB as well. <a href="/gateway/#historian">See the PLC historian</a>.</td></tr>
       <tr><td>Raise the alarms</td><td>ISA-18.2 alarms, including the one that cleared before anyone saw it, with paging to ntfy, Gotify, Discord, webhook, and email.</td></tr>
-      <tr><td>Show the plant</td><td>The Board for the wall, plus dashboards for a role or a physical screen.</td></tr>
+      <tr><td>Show the plant</td><td>The Board for the wall, plus HotLoop Glass for a role or a physical screen.</td></tr>
       <tr><td>Run many sites</td><td>A roll-up screen where each site keeps its own database.</td></tr>
       <tr><td>Stop a bad write</td><td>One write gate that every screen, rule, script, and agent goes through.</td></tr>
     </tbody>
