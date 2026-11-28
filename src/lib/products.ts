@@ -50,7 +50,7 @@ export const PRODUCTS: Product[] = [
     href: '/iot/',
     tagline: 'The automation base, built in Go for OT.',
     summary:
-      'The base everything else is built on: entities, automations, helpers, scripts, the logbook, dashboards, notifications, AI agents (over MCP), and MQTT with discovery, plus every protocol driver HotLoop has.',
+      'The base everything else is built on: entities, automations, helpers, scripts, the logbook, HotLoop Glass, notifications, AI agents (over MCP), and MQTT with discovery, plus every protocol driver HotLoop has.',
     installable: true,
     image: 'ghcr.io/hotloop-io/hotloop-iot',
     chart: 'hotloop-iot',
@@ -63,7 +63,7 @@ export const PRODUCTS: Product[] = [
     href: '/edge/',
     tagline: 'IoT plus the machine layer.',
     summary:
-      'Everything in IoT, plus what lives next to a machine: store-and-forward upstream that rides out a dead uplink, and an OPC UA server for the SCADA you already own. The machine\'s own screen comes with the dashboards every product has.',
+      'Everything in IoT, plus what lives next to a machine: store-and-forward upstream that rides out a dead uplink, and an OPC UA server for the SCADA you already own. The machine\'s own screen comes with HotLoop Glass, which every product has.',
     installable: true,
     image: 'ghcr.io/hotloop-io/hotloop-edge',
     chart: 'hotloop-edge',
@@ -116,7 +116,7 @@ export const IOT_FEATURES: Feature[] = [
   { name: 'Scripts', status: 'released', note: 'Write the clean-in-place cycle once, name it, and run it from a rule, a screen, an AI agent, or its own entity. A dry run goes through the real write gate, so you see the refusal before anything moves.' },
   { name: 'Recipes', status: 'released', note: 'Grade A\'s setpoints off the laminated sheet and into the plant in one go: checked whole, refused whole, written in order, and read back from the device. Nobody ends up with half a recipe.' },
   { name: 'Blueprints', status: 'released', note: 'Write a rule once with blanks and fill it in per pump. Each rule remembers the blueprint it came from, so one edit never quietly changes forty rules.' },
-  { name: 'Dashboards', status: 'released', note: 'Build a screen by dragging cards: gauges, numbers, trends, entity lists, write buttons, script and recipe buttons, alarm lists, text, cameras, and a floor plan. Hand a dashboard to the roles that need it, or bind it to one physical screen. One layout folds from a panel PC down to a phone, so nobody ever builds the phone version. A card commands nothing itself, so a button still meets the write gate.' },
+  { name: 'Glass', status: 'released', note: 'Build a screen by dragging cards: gauges, numbers, trends, entity lists, write buttons, script and recipe buttons, alarm lists, text, cameras, and a floor plan. Hand a Glass screen to the roles that need it, or bind it to one physical screen. One layout folds from a panel PC down to a phone, so nobody ever builds the phone version. A card commands nothing itself, so a button still meets the write gate.' },
   { name: 'ISA-18.2 alarms', status: 'released', note: 'The industrial alarm standard, including the alarm that cleared before anyone acknowledged it, so a trip that fixed itself is still there at shift change. Shelved alarms come back in the state they are really in.' },
   { name: 'Notifications', status: 'released', note: 'ntfy, Gotify, Discord, webhooks, and email. Press Acknowledge on an ntfy push or in the Discord bot and the alarm is acknowledged, signed, and good for one use. The night shift answers the page from the phone in their hand.' },
   { name: 'AI agents', status: 'released', note: 'An agent can read the whole plant and touch only what you armed, through the same write gate as the screen, and never without a stated reason, which goes in the log next to the write. With writes off, nothing writes. You get an assistant that can answer "why is line 3 slow" without being able to open a valve on its own.' },
@@ -146,7 +146,7 @@ export const EDGE_FEATURES: Feature[] = [
   { name: 'Runs with the WAN dead', status: 'released', note: 'We booted a real Edge with its uplink pointed at a link that eats every packet, and the screen, a write, a script, a recipe, an automation, and an alarm all worked. A box that reboots mid-outage comes right back. Readings are held in memory first and spill to disk only when the broker stops answering, oldest replayed first, with a cap so a long outage can\'t fill the disk.' },
   { name: 'OPC UA server', status: 'released', note: 'The SCADA you already own sees every tag without a new driver. Read-only and secured, and Ignition reads it end to end. Off until you switch it on.' },
   { name: 'OPC UA PubSub publisher', status: 'released', note: 'Edge can publish the tags you choose over OPC UA PubSub, full updates when values change and heartbeats when they don\'t. A bad tag goes out as bad, never as its last value. Off until you switch it on.' },
-  { name: 'Panel mode', status: 'released', note: 'A dashboard bound to a physical screen opens full bleed, with no header, no tabs, and bigger touch targets, and it works with the uplink down. Every product with a dashboard has it, not only Edge.' },
+  { name: 'Panel mode', status: 'released', note: 'A Glass screen bound to a physical screen opens full bleed, with no header, no tabs, and bigger touch targets, and it works with the uplink down. Every product with Glass has it, not only Edge.' },
   { name: 'HMI symbols, faceplates and PIN sign-in', status: 'planned', note: 'The ISA-101 symbol library, the motor and valve faceplates, and PIN sign-in for shared panels, so the audit names a person and not "panel 3". These are planned.' },
 ];
 
