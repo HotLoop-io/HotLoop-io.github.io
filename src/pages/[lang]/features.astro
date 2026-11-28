@@ -1,0 +1,11 @@
+---
+// The features page in each of the other thirteen languages, at /<language>/features/.
+import Features from '../../views/Features.astro';
+import { OTHERS } from '../../i18n/locales';
+
+export function getStaticPaths() {
+  return OTHERS.map((l) => ({ params: { lang: l.path } }));
+}
+---
+
+<Features />

@@ -7,6 +7,7 @@ const { route: path, t, to } = forPage(Astro.url.pathname);
 // Product names are never translated. Every link to a translated page follows the reader's language.
 const links = [
   { href: '/products/', label: t('c.products') },
+  { href: '/features/', label: t('fp.nav') },
   { href: '/gateway/', label: 'Gateway' },
   { href: '/flow/', label: 'Flow' },
   { href: '/cascade/', label: 'Cascade' },
