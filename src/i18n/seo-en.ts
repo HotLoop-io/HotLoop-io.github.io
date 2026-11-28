@@ -1,9 +1,6 @@
 // English-only search copy: titles, descriptions and a few headings written around the words people
 // type. Translations keep their own catalogs, so nothing here changes a key in any other language.
 export const EN_SEO: Record<string, string> = {
-  'h.title': 'ISA-18.2 Alarm Management and PLC Gateway | HotLoop',
-  'h.desc': 'ISA-18.2 alarm management software and a PLC historian in one box. OPC UA, Modbus, EtherNet/IP, S7 and MQTT, on a Raspberry Pi or across every site.',
-  'h.h1': 'ISA-18.2 alarm management and a PLC historian in one box',
   'gw.title': 'MQTT Historian and PLC Historian Software | HotLoop Gateway',
   'gw.desc': 'MQTT historian and industrial historian software with industrial alarm management software and a PLC gateway. ISA-18.2 alarms, OPC UA, Modbus and MQTT.',
   'gw.h1': 'Industrial alarm management software and industrial historian software: a PLC gateway with a PLC historian and MQTT historian in one box',

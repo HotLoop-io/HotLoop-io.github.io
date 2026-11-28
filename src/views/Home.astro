@@ -46,22 +46,22 @@ const fmt = (d: Date) =>
   ogAlt={t('h.ogAlt')}
 >
   <section class="hero">
-    <div class="wrap-wide grid-hero">
+    <div class="wrap-wide grid-hero single">
       <div class="copy stack">
         <span class="chip ok">{t('h.chip', { version: gwOut.data.version })}</span>
         <h1>{t('h.h1')}</h1>
         <p class="lede">{t('h.lede')}</p>
+        <ul class="gets">
+          <li><strong>{t('h.b1h')}</strong> {t('h.b1p')}</li>
+          <li><strong>{t('h.b2h')}</strong> {t('h.b2p')}</li>
+          <li><strong>{t('h.b3h')}</strong> {t('h.b3p')}</li>
+        </ul>
+        <p class="reason">{t('h.reason')}</p>
         <div class="cluster">
-          <a class="btn primary" href="/gateway/">
-            {t('h.cta.gateway')}
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
-          </a>
-          <a class="btn" href={to('/products/')}>{t('h.cta.lineup')}</a>
-          <a class="btn" href="/flow/">{t('h.cta.flow')}</a>
-          <a class="btn" href="https://fireballindustries.com/get-a-quote/">{t('h.cta.fireball')}</a>
+          <a class="btn primary" href={to('/talk-to-an-engineer/')}>{t('h.talk')}</a>
+          <a class="btn" href={to('/contact/')}>{t('c.quote')}</a>
         </div>
       </div>
-      <LoopInstrument />
     </div>
 
     <div class="wrap-wide stats">
@@ -77,6 +77,23 @@ const fmt = (d: Date) =>
         <div class="n mono">45.6<small>MB</small></div>
         <p set:html={rich('h.stat3')} />
       </div>
+    </div>
+  </section>
+
+  <section class="block below-hero">
+    <div class="wrap-wide grid-hero">
+      <div class="copy stack">
+        <div class="cluster">
+          <a class="btn primary" href="/gateway/">
+            {t('h.cta.gateway')}
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+          </a>
+          <a class="btn" href={to('/products/')}>{t('h.cta.lineup')}</a>
+          <a class="btn" href="/flow/">{t('h.cta.flow')}</a>
+          <a class="btn" href="https://fireballindustries.com/get-a-quote/">{t('h.cta.fireball')}</a>
+        </div>
+      </div>
+      <LoopInstrument />
     </div>
   </section>
 
@@ -250,7 +267,11 @@ const fmt = (d: Date) =>
   .copy > .chip { justify-self: start; }
   /* A grid item defaults to min-width:auto, so its widest child sets the column. */
   .grid-hero > * { min-width: 0; }
-  .copy h1 { max-width: 14ch; }
+  .grid-hero.single { grid-template-columns: minmax(0, 1fr); }
+  .copy h1 { max-width: 24ch; }
+  .gets { list-style: none; padding: 0; display: grid; gap: var(--hl-s3); max-width: 62ch; }
+  .gets strong { color: var(--hl-ink); }
+  .reason { max-width: 62ch; font-weight: 600; }
   /* Other languages break words in other places, so the English measure would split them mid-word. */
   .copy h1:not(:lang(en)) { max-width: 22ch; overflow-wrap: break-word; hyphens: auto; }
 
