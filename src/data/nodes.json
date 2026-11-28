@@ -228,7 +228,7 @@
     "type": "ui_base",
     "category": "Config",
     "level": "partial",
-    "notes": "The dashboard's theme: its name (dark or light) and base color are used. Custom fonts, sizes, widget colors and the site title are accepted and not applied."
+    "notes": "The HotLoop Glass theme: its name (dark or light) and base color are used. Custom fonts, sizes, widget colors and the site title are accepted and not applied."
   },
   {
     "id": "ui_group",
@@ -256,7 +256,7 @@
     "type": "ui_tab",
     "category": "Config",
     "level": "partial",
-    "notes": "A page of the dashboard, in the menu by its order. The icon is accepted and not drawn. A disabled or hidden tab is left out."
+    "notes": "A page of HotLoop Glass, in the menu by its order. The icon is accepted and not drawn. A disabled or hidden tab is left out."
   },
   {
     "id": "websocket-client",
