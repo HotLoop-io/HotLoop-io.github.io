@@ -1503,7 +1503,6 @@
   "fp.mc.publishes-from-the-plc": "Publiserer fra PLS-en",
   "fp.mc.mqtt-only": "Bare MQTT",
   "fp.mc.per-field-status": "Status per felt",
-  "fp.mc.off-by-default": "Av som standard",
   "fp.mc.managed-by-gateway": "Styres av Gateway",
   "fp.mc.own-flow-engine": "Egen flow-motor",
   "fp.mc.workflows": "Arbeidsflyter",

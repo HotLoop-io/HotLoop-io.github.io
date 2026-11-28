@@ -1503,7 +1503,6 @@
   "fp.mc.publishes-from-the-plc": "Veröffentlicht aus der SPS",
   "fp.mc.mqtt-only": "Nur MQTT",
   "fp.mc.per-field-status": "Status pro Feld",
-  "fp.mc.off-by-default": "Standardmäßig aus",
   "fp.mc.managed-by-gateway": "Vom Gateway verwaltet",
   "fp.mc.own-flow-engine": "Eigene Flow-Engine",
   "fp.mc.workflows": "Workflows",

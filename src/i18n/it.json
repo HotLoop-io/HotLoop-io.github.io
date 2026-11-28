@@ -1503,7 +1503,6 @@
   "fp.mc.publishes-from-the-plc": "Pubblica dal PLC",
   "fp.mc.mqtt-only": "Solo MQTT",
   "fp.mc.per-field-status": "Stato per campo",
-  "fp.mc.off-by-default": "Disattivato di default",
   "fp.mc.managed-by-gateway": "Gestito da Gateway",
   "fp.mc.own-flow-engine": "Motore di flussi proprio",
   "fp.mc.workflows": "Workflow",

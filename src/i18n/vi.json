@@ -1503,7 +1503,6 @@
   "fp.mc.publishes-from-the-plc": "Phát hành từ PLC",
   "fp.mc.mqtt-only": "Chỉ MQTT",
   "fp.mc.per-field-status": "Trạng thái theo từng trường",
-  "fp.mc.off-by-default": "Tắt theo mặc định",
   "fp.mc.managed-by-gateway": "Do Gateway quản lý",
   "fp.mc.own-flow-engine": "Công cụ luồng riêng",
   "fp.mc.workflows": "Quy trình làm việc",

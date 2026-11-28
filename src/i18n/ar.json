@@ -1503,7 +1503,6 @@
   "fp.mc.publishes-from-the-plc": "ينشر من PLC",
   "fp.mc.mqtt-only": "MQTT فقط",
   "fp.mc.per-field-status": "حالة لكل حقل",
-  "fp.mc.off-by-default": "متوقف افتراضيًا",
   "fp.mc.managed-by-gateway": "تديره Gateway",
   "fp.mc.own-flow-engine": "محرك تدفقات خاص",
   "fp.mc.workflows": "سير العمل",

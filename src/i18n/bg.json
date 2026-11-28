@@ -1503,7 +1503,6 @@
   "fp.mc.publishes-from-the-plc": "Публикува от PLC",
   "fp.mc.mqtt-only": "Само MQTT",
   "fp.mc.per-field-status": "Статус по поле",
-  "fp.mc.off-by-default": "Изключено по подразбиране",
   "fp.mc.managed-by-gateway": "Управлява се от Gateway",
   "fp.mc.own-flow-engine": "Собствен поточен двигател",
   "fp.mc.workflows": "Работни процеси",

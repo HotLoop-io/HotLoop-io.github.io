@@ -1503,7 +1503,6 @@
   "fp.mc.publishes-from-the-plc": "Publie depuis l'automate",
   "fp.mc.mqtt-only": "MQTT seulement",
   "fp.mc.per-field-status": "Statut par champ",
-  "fp.mc.off-by-default": "Désactivé par défaut",
   "fp.mc.managed-by-gateway": "Géré par Gateway",
   "fp.mc.own-flow-engine": "Moteur de flux propre",
   "fp.mc.workflows": "Workflows",

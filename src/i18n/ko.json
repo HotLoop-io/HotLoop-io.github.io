@@ -1503,7 +1503,6 @@
   "fp.mc.publishes-from-the-plc": "PLC에서 게시",
   "fp.mc.mqtt-only": "MQTT만",
   "fp.mc.per-field-status": "필드별 상태",
-  "fp.mc.off-by-default": "기본값은 꺼짐",
   "fp.mc.managed-by-gateway": "Gateway가 관리",
   "fp.mc.own-flow-engine": "자체 플로 엔진",
   "fp.mc.workflows": "워크플로",

@@ -1503,7 +1503,6 @@
   "fp.mc.publishes-from-the-plc": "PLCから発行",
   "fp.mc.mqtt-only": "MQTTのみ",
   "fp.mc.per-field-status": "フィールドごとのステータス",
-  "fp.mc.off-by-default": "既定ではオフ",
   "fp.mc.managed-by-gateway": "Gatewayが管理",
   "fp.mc.own-flow-engine": "独自のフローエンジン",
   "fp.mc.workflows": "ワークフロー",

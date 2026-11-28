@@ -1503,7 +1503,6 @@
   "fp.mc.publishes-from-the-plc": "Δημοσιεύει από το PLC",
   "fp.mc.mqtt-only": "Μόνο MQTT",
   "fp.mc.per-field-status": "Κατάσταση ανά πεδίο",
-  "fp.mc.off-by-default": "Απενεργοποιημένο από προεπιλογή",
   "fp.mc.managed-by-gateway": "Διαχειρίζεται το Gateway",
   "fp.mc.own-flow-engine": "Δική του μηχανή ροών",
   "fp.mc.workflows": "Ροές εργασίας",

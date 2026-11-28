@@ -1503,7 +1503,6 @@
   "fp.mc.publishes-from-the-plc": "PLC से प्रकाशित करता है",
   "fp.mc.mqtt-only": "केवल MQTT",
   "fp.mc.per-field-status": "प्रति फ़ील्ड स्थिति",
-  "fp.mc.off-by-default": "डिफ़ॉल्ट रूप से बंद",
   "fp.mc.managed-by-gateway": "Gateway द्वारा प्रबंधित",
   "fp.mc.own-flow-engine": "अपना फ़्लो इंजन",
   "fp.mc.workflows": "वर्कफ़्लो",

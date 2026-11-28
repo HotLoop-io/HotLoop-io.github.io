@@ -1503,7 +1503,6 @@
   "fp.mc.publishes-from-the-plc": "从 PLC 发布",
   "fp.mc.mqtt-only": "仅 MQTT",
   "fp.mc.per-field-status": "逐字段状态",
-  "fp.mc.off-by-default": "默认关闭",
   "fp.mc.managed-by-gateway": "由 Gateway 管理",
   "fp.mc.own-flow-engine": "自有流引擎",
   "fp.mc.workflows": "工作流",
