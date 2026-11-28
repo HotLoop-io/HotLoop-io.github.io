@@ -12,7 +12,7 @@ import { forPage } from '../i18n/page';
 const { t, rich, to } = forPage(Astro.url.pathname);
 
 // The Flow version the page announces.
-const FLOW_VERSION = '2.17.2';
+const FLOW_VERSION = '2.18.3';
 
 const nodes = await getCollection('nodes');
 const helmFlow = `helm repo add hotloop-flow https://hotloop.io/hotloop-flow/
@@ -40,7 +40,7 @@ const versus = [
   [t('fw.s5'), t('fw.rangeS', { a: '2.1', b: '2.3' }), t('fw.rangeS', { a: '4.6', b: '5.5' }), '~2.3×'],
 ];
 
-// The published arm64 image as a pod on one Raspberry Pi 5, measured 2026-10-22.
+// The published arm64 image as a pod on one low-cost board, measured 2026-10-22.
 const pi5 = [
   [t('fw.b3'), t('fw.p3v')],
   [t('fw.b4'), t('fw.p4v')],
@@ -60,7 +60,7 @@ const notDone = [1, 2, 3, 4, 5].map((i) => [t(`fw.n${i}h`), t(`fw.n${i}b`)]);
 const groups = [
   { id: 'ship', k: 'g1', n: 4 },
   { id: 'see', k: 'g2', n: 3 },
-  { id: 'ride-out', k: 'g3', n: 4 },
+  { id: 'ride-out', k: 'g3', n: 5 },
   { id: 'plant', k: 'g4', n: 4 },
   { id: 'reach', k: 'g5', n: 4 },
   { id: 'flowlab', k: 'g6', n: 3 },

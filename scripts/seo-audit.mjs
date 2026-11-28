@@ -102,6 +102,10 @@ const warn = (route, msg) => warnings.push(`${route}  ${msg}`);
   pin('CASCADE', /export const CASCADE = '([\d.]+)'/, newest.cascade);
   pin('CODESYS.version', /export const CODESYS = \{[^}]*?version: '([\d.]+)'/, newest.codesys);
   pin('TRANSMITTER.version', /export const TRANSMITTER = \{[^}]*?version: '([\d.]+)'/, newest.transmitter);
+  // The Flow page keeps its version in the view, so pin it the same way: a Flow page that lags its newest release note fails the build.
+  const flowView = readFileSync(join(root, 'src', 'views', 'Flow.astro'), 'utf8');
+  const flowGot = /const FLOW_VERSION = '([\d.]+)'/.exec(flowView)?.[1];
+  if (flowGot !== newest.flow) err('src/views/Flow.astro', `FLOW_VERSION is ${flowGot} and the newest published note is ${newest.flow}`);
 }
 
 const alternatesByRoute = new Map();

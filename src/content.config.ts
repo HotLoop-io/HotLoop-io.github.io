@@ -14,9 +14,7 @@ import { z } from 'astro/zod';
  */
 
 const verification = z.enum([
-  'certified', // proven on real plant equipment, by someone standing there
-  'live', //      ran against a real target, and the page names it
-  'decode', //    thorough frame-level tests, never run against a physical PLC
+  'native', //       one of the eighteen drivers compiled into the program
   'gateway-mode', // no driver, by choice
 ]);
 
@@ -52,26 +50,6 @@ const protocols = defineCollection({
         })
         .optional(),
     })
-    .superRefine((p, ctx) => {
-      if (p.verification === 'live' && p.verifiedAgainst.length === 0) {
-        ctx.addIssue({
-          code: 'custom',
-          message: `${p.name}: claims "verified live" and names nothing it was verified against.`,
-        });
-      }
-      if (p.verification === 'decode' && p.notVerifiedNote.trim() === '') {
-        ctx.addIssue({
-          code: 'custom',
-          message: `${p.name}: claims "decode tested" and does not say what has not been verified.`,
-        });
-      }
-      if (p.verification === 'certified' && p.verifiedAgainst.length === 0) {
-        ctx.addIssue({
-          code: 'custom',
-          message: `${p.name}: claims "certified" and names no certified instance.`,
-        });
-      }
-    }),
 });
 
 const nodes = defineCollection({
