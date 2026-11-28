@@ -141,6 +141,7 @@ const pages = [
   ['flow', 'HotLoop Flow', 'Your Node-RED flows on a runtime built for the plant floor. Free for home and lab.', 'Product'],
   ['cascade', 'HotLoop Cascade', `The plant talking to everything else, with every step checkpointed. Released, ${CASCADE}: a new editor, SAML, LDAP, SCIM, and roles.`, 'Product'],
   ['codesys', 'HotLoop for CODESYS', `The screens and alarms for a CODESYS PLC, beside the runtime. Chart ${CODESYS} is out.`, 'Product'],
+  ['features', 'Every HotLoop feature, and the problem each one removes.', 'Connect, collect, move and automate. See which products carry each feature. Free to use.', 'Features'],
   ['transmitter', 'HotLoop Transmitter', 'OPC UA PubSub from inside the PLC, in Structured Text. 1.1.0 is out.', 'Product'],
   ['integrations', 'What it speaks, and how far each one has been proven.', `${nativeCount} Gateway protocols and ${nodeCount} Flow nodes, each listed with what it was tested against.`, 'Integrations'],
   ['license', 'Which license applies to you?', 'One license for every HotLoop product, free for home and lab, AGPL after four years.', 'License'],

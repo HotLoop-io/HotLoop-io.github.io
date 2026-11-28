@@ -1,0 +1,162 @@
+---
+// Every HotLoop feature, which products carry it and the problem each one removes. The copy is in the
+// catalogs (fp.*) in all fourteen languages; the order, anchors, products and buttons are in src/lib/features.ts
+// and the product-by-feature matrix is src/data/features-matrix.json.
+import Base from '../layouts/Base.astro';
+import JsonLd from '../components/JsonLd.astro';
+import { forPage } from '../i18n/page';
+import { GROUPS, SECTIONS, START } from '../lib/features';
+import matrix from '../data/features-matrix.json';
+
+const { locale, t, rich, to } = forPage(Astro.url.pathname);
+const en = locale.code === 'en';
+const slug = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const names = new Set(SECTIONS.map((s) => s.slug));
+const COLS = ['IoT', 'Edge', 'Gateway', 'Edge Relay', 'Flow', 'Cascade', 'HotLoop for CODESYS', 'Transmitter'];
+// A matrix row is a feature name: a section's own, or one of the parts that live inside a feature.
+const rowName = (n: string) => (names.has(slug(n)) ? t(`fp.s.${slug(n)}.n`) : t(`fp.mr.${slug(n)}`));
+const cell = (c: string) => (c === '—' ? null : c === 'Yes' ? t('fp.mYes') : names.has(slug(c)) ? t(`fp.s.${slug(c)}.n`) : t(`fp.mc.${slug(c)}`));
+const btn = (type: string, group: string) =>
+  type === 'free' ? { label: t('fp.free'), href: START[group] } : type === 'talk' ? { label: t('c.talk'), href: to('/talk-to-an-engineer/') } : { label: t('c.quote'), href: to('/contact/') };
+const url = `https://hotloop.io${to('/features/')}`;
+---
+
+<Base title={t('fp.title')} description={t('fp.desc')} ogAlt={t('fp.h1')}>
+  <JsonLd
+    slot="head"
+    data={[
+      {
+        '@context': 'https://schema.org',
+        '@type': 'WebPage',
+        name: t('fp.title'),
+        url,
+        description: t('fp.desc'),
+        inLanguage: locale.tag,
+        isPartOf: { '@id': 'https://hotloop.io/#website' },
+        publisher: { '@id': 'https://hotloop.io/#organization' },
+      },
+      {
+        '@context': 'https://schema.org',
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'HotLoop', item: 'https://hotloop.io/' },
+          { '@type': 'ListItem', position: 2, name: t('fp.eyebrow'), item: url },
+        ],
+      },
+    ]}
+  />
+  <section class="page-hero">
+    <div class="wrap stack">
+      <span class="label">{t('fp.eyebrow')}</span>
+      <h1>{t('fp.h1')}</h1>
+      <p class="lede">{t('fp.intro')}</p>
+      <div class="cluster">
+        <a class="btn primary" href={to('/talk-to-an-engineer/')}>{t('c.talk')}</a>
+        <a class="btn" href="#matrix">{t('fp.matrixLink')}</a>
+      </div>
+      <nav class="jump" aria-label={t('fp.navLabel')}>
+        {GROUPS.map((g) => <a href={`#${g}`}>{t(`fp.g.${g}`)}</a>)}
+      </nav>
+    </div>
+  </section>
+
+  {GROUPS.map((g) => (
+    <section class="block group" id={g}>
+      <div class="wrap">
+        <div class="section-head">
+          <h2>{t(`fp.g.${g}`)}</h2>
+        </div>
+        <div class="features">
+          {SECTIONS.filter((s) => s.group === g).map((s) => {
+            const b = btn(s.cta, g);
+            const k = `fp.s.${s.slug}`;
+            return (
+              <article class="feature" id={s.slug === g ? undefined : s.slug}>
+                {en && s.kw && <span class="label">{s.kw}</span>}
+                <h3>{t(`${k}.n`)}</h3>
+                {s.slug === 'glass' && <p class="tagline">{t('fp.glassTag')}</p>}
+                <dl>
+                  <div><dt>{t('fp.lblPain')}</dt><dd>{t(`${k}.pain`)}</dd></div>
+                  <div><dt>{t('fp.lblDoes')}</dt><dd>{t(`${k}.does`)}</dd></div>
+                  {s.slug === 'glass' && <div><dt>{t('fp.s.glass.n')}</dt><dd>{t('fp.glassTerms')}</dd></div>}
+                  <div><dt>{t('fp.lblPay')}</dt><dd>{t(`${k}.pay`)}</dd></div>
+                  <div><dt>{t('fp.lblPr')}</dt><dd>{s.products ?? t(`${k}.pr`)}</dd></div>
+                </dl>
+                <div class="cluster ask">
+                  <a class={`btn ${s.cta === 'free' ? 'primary' : ''}`} href={b.href}>{b.label}</a>
+                  <span class="muted">{t(`${k}.cta`)}</span>
+                </div>
+              </article>
+            );
+          })}
+        </div>
+      </div>
+    </section>
+  ))}
+
+  <section class="block" id="matrix">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>{t('fp.mH')}</h2>
+        <p class="lede">{t('fp.mLede')}</p>
+      </div>
+      <div class="table-wrap">
+        <table class="data matrix">
+          <thead>
+            <tr><th scope="col">{t('fp.mFeature')}</th>{COLS.map((c) => <th scope="col">{c}</th>)}</tr>
+          </thead>
+          <tbody>
+            {(matrix as string[][]).map((r) => (
+              <tr>
+                <th scope="row">{rowName(r[0])}</th>
+                {r.slice(1).map((c) => {
+                  const v = cell(c);
+                  return v === null ? <td class="none"><span class="sr">{t('fp.mNo')}</span></td> : <td>{v}</td>;
+                })}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <div class="card cta reveal">
+        <div class="stack">
+          <h2>{t('fp.endH')}</h2>
+          <p class="muted" set:html={t('fp.endP')} />
+        </div>
+        <div class="cluster">
+          <a class="btn primary" href={to('/talk-to-an-engineer/')}>{t('c.talk')}</a>
+          <a class="btn" href={to('/contact/')}>{t('c.quote')}</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .page-hero { padding-block: clamp(var(--hl-s7), 7vw, var(--hl-s9)) var(--hl-s6); }
+  .page-hero h1 { max-width: 24ch; }
+  .page-hero .lede { max-width: 72ch; }
+  .jump { display: flex; flex-wrap: wrap; gap: var(--hl-s2); }
+  .jump a { padding: 0.4em 0.9em; border: 1px solid var(--hl-border); border-radius: var(--hl-r-pill); font-size: var(--hl-fs-sm); font-weight: 600; text-decoration: none; color: var(--hl-ink-soft); }
+  .jump a:hover { color: var(--hl-ink); background: var(--hl-sunken); }
+  .group { scroll-margin-top: 80px; }
+  .features { display: grid; gap: var(--hl-s6); }
+  .feature { scroll-margin-top: 80px; display: grid; gap: var(--hl-s3); padding-top: var(--hl-s5); border-top: 1px solid var(--hl-border); max-width: 86ch; }
+  .feature h3 { font-size: var(--hl-fs-lg); margin: 0; }
+  .tagline { font-weight: 600; margin: 0; }
+  dl { display: grid; gap: var(--hl-s3); margin: 0; }
+  dt { font-size: var(--hl-fs-2xs); letter-spacing: var(--hl-ls-label); text-transform: uppercase; color: var(--hl-ink-soft); font-weight: 700; }
+  dd { margin: 0; }
+  .ask { align-items: center; gap: var(--hl-s3); }
+  .matrix { min-width: 960px; font-size: var(--hl-fs-sm); }
+  .matrix th[scope='row'] { text-align: start; font-weight: 600; position: sticky; inset-inline-start: 0; background: var(--hl-bg); }
+  .matrix td.none::before { content: '-'; color: var(--hl-ink-soft); }
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .cta { display: flex; flex-wrap: wrap; gap: var(--hl-s6); justify-content: space-between; align-items: center; padding: clamp(var(--hl-s6), 5vw, var(--hl-s8)); }
+  .cta .stack { max-width: 62ch; }
+</style>
