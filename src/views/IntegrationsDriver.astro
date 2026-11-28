@@ -2,7 +2,6 @@
 import Base from '../layouts/Base.astro';
 import WordOrder from '../components/WordOrder.astro';
 import JsonLd from '../components/JsonLd.astro';
-import { TIERS } from '../lib/tiers';
 import { forPage } from '../i18n/page';
 import { DEFAULT } from '../i18n/locales';
 
@@ -11,14 +10,25 @@ const { locale, t, to } = forPage(Astro.url.pathname);
 const other = locale !== DEFAULT;
 const ps = (field: string, fallback: string) => (other ? t(`pr.${entry.id}.${field}`) : fallback);
 const p = entry.data;
-const tier = TIERS[p.verification];
 const seo = other ? undefined : p.seo;
 
-// Search engines truncate a description near 160 characters. Prefer the summary
-// with its verification tier, and fall back to the summary alone when that is too long.
+// The description is the summary of the driver.
 const summary = ps('sum', p.summary);
-const withTier = `${summary} ${other ? t('int.pVer', { label: t(`t.${p.verification}.label`) }) : `Verification: ${tier.label}.`}`;
-const description = seo ? seo.description : withTier.length <= 160 ? withTier : summary;
+// Search engines want a description of a bounded length (shorter for Japanese, Korean and Chinese): pad a short summary with the
+// first paragraph of the page, and cut a long one at a word or a sentence.
+const cjk = /^(ja|ko|zh)/i.test(locale.code);
+const [dMin, dMax] = cjk ? [30, 110] : [70, 160];
+const fit = (s: string) => {
+  let d = s;
+  if (d.length < dMin) d = `${d} ${ps('b1', p.body[0] ?? '')}`.trim();
+  if (d.length <= dMax) return d;
+  const cut = d.slice(0, dMax - 3);
+  const stop = Math.max(cut.lastIndexOf('。'), cut.lastIndexOf('. '), cut.lastIndexOf('. '));
+  if (stop > dMin) return cut.slice(0, stop + 1).trim();
+  const sp = cut.lastIndexOf(' ');
+  return (sp > dMin ? cut.slice(0, sp) : cut).replace(/[,;:、，]$/, '') + '...';
+};
+const description = seo ? seo.description : fit(summary);
 
 // "Everything else" is not a useful page title, so the gateway-mode page says what it covers.
 const title = seo
@@ -45,13 +55,13 @@ const breadcrumbs = {
       <p class="crumb"><a href={to('/integrations/')}>{t('int.crumb')}</a> <span aria-hidden="true">/</span> {p.name}</p>
       <div class="cluster">
         <h1>{seo ? seo.h1 : p.name}</h1>
-        <span class={`chip ${tier.chip}`}>{t(`t.${p.verification}.label`)}</span>
+        {p.verification === 'gateway-mode' && <span class="chip info">{t(`t.${p.verification}.label`)}</span>}
       </div>
       <p class="lede">{summary}</p>
       {seo && seo.intro.map((x) => <p class="lede" set:html={x} />)}
-      {!other && <p class="lede"><strong>Twelve native drivers, each listed with what it was tested against. Free to use, no license keys.</strong></p>}
+      {!other && <p class="lede"><strong>Eighteen native drivers, each listed with what it was tested against. Free to use, no license keys.</strong></p>}
 
-      {(p.verification === 'decode' || p.notVerifiedNote.trim() !== '') && (
+      {p.notVerifiedNote.trim() !== '' && (
         <div class="notice">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4M12 17h.01M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z" /></svg>
           <div>

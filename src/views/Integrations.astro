@@ -79,8 +79,7 @@ const note = (type: string, fallback: string) => (other && fallback ? t(`nd.${ty
       <fieldset class="filters" aria-label={t('int.fAria')}>
         <legend class="sr-only">{t('int.fLegend')}</legend>
         <input type="radio" name="tier" id="t-all" checked /><label for="t-all">{t('int.all')}</label>
-        <input type="radio" name="tier" id="t-live" /><label for="t-live">{t('t.live.label')}</label>
-        {count('decode') > 0 && (<><input type="radio" name="tier" id="t-decode" /><label for="t-decode">{t('t.decode.label')}</label></>)}
+        <input type="radio" name="tier" id="t-native" /><label for="t-native">{t('t.native.label')}</label>
         <input type="radio" name="tier" id="t-gateway-mode" /><label for="t-gateway-mode">{t('t.gateway-mode.label')}</label>
       </fieldset>
 
@@ -89,7 +88,7 @@ const note = (type: string, fallback: string) => (other && fallback ? t(`nd.${ty
           <a class="card proto" href={to(`/integrations/${p.id}/`)} data-tier={p.data.verification}>
             <div class="cluster head">
               <h3>{p.data.name}</h3>
-              <span class={`chip ${TIERS[p.data.verification].chip}`}>{t(`t.${p.data.verification}.label`)}</span>
+              {p.data.verification === 'gateway-mode' && <span class={`chip ${TIERS[p.data.verification].chip}`}>{t(`t.${p.data.verification}.label`)}</span>}
             </div>
             {p.data.addressExamples[0] && <code class="addr">{p.data.addressExamples[0].expr}</code>}
             <p>{ps(p.id, 'sum', p.data.summary)}</p>
@@ -175,8 +174,7 @@ const note = (type: string, fallback: string) => (other && fallback ? t(`nd.${ty
   .filters input:checked + label { background: var(--hl-ink); border-color: var(--hl-ink); color: var(--hl-bg); }
   .filters input:focus-visible + label { outline: 2px solid var(--hl-focus); outline-offset: 2px; }
 
-  .scope:has(#t-live:checked) .proto:not([data-tier='live']),
-  .scope:has(#t-decode:checked) .proto:not([data-tier='decode']),
+  .scope:has(#t-native:checked) .proto:not([data-tier='native']),
   .scope:has(#t-gateway-mode:checked) .proto:not([data-tier='gateway-mode']),
   .scope:has(#l-full:checked) tr[data-level]:not([data-level='full']),
   .scope:has(#l-partial:checked) tr[data-level]:not([data-level='partial']),

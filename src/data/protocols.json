@@ -6,7 +6,7 @@
       "OPC Unified Architecture"
     ],
     "order": 1,
-    "verification": "live",
+    "verification": "native",
     "verifiedAgainst": [
       "Ignition, secured and signed in",
       "Independent OPC UA servers in two languages",
@@ -74,7 +74,7 @@
       "Modbus"
     ],
     "order": 2,
-    "verification": "live",
+    "verification": "native",
     "verifiedAgainst": [
       "Real Modbus servers over TCP",
       "Bare metal (2026-11-17)"
@@ -145,7 +145,7 @@
       "Sparkplug B"
     ],
     "order": 3,
-    "verification": "live",
+    "verification": "native",
     "verifiedAgainst": [
       "Eclipse Mosquitto, with crafted Sparkplug frames",
       "Bare metal (2026-11-17)"
@@ -213,7 +213,7 @@
       "Common Industrial Protocol"
     ],
     "order": 4,
-    "verification": "decode",
+    "verification": "native",
     "verifiedAgainst": [
       "Address, batching, and type-mapping tests on CIP frames",
       "Run on a bare-metal host (2026-11-17)"
@@ -277,7 +277,7 @@
       "ISO-on-TCP"
     ],
     "order": 5,
-    "verification": "decode",
+    "verification": "native",
     "verifiedAgainst": [
       "Frame-level decode and encode tests",
       "Run on a bare-metal host (2026-11-17)"
@@ -342,7 +342,7 @@
       "Machine tool telemetry"
     ],
     "order": 6,
-    "verification": "decode",
+    "verification": "native",
     "verifiedAgainst": [
       "Golden MTConnect agent documents, served by a test HTTP server"
     ],
@@ -365,7 +365,7 @@
       "JSON over HTTP"
     ],
     "order": 7,
-    "verification": "decode",
+    "verification": "native",
     "verifiedAgainst": [
       "Recorded JSON documents, served by a test HTTP server"
     ],
@@ -387,7 +387,7 @@
       "Ubiquiti UniFi"
     ],
     "order": 8,
-    "verification": "live",
+    "verification": "native",
     "verifiedAgainst": [
       "Real UniFi consoles, logged in as a view-only account",
       "Real UniFi switches and a backup WAN"
@@ -401,7 +401,7 @@
       "One login per console, reused for every read, and never more than one read every ten seconds whatever the poll interval says. Make a local account on the console, because a Ubiquiti cloud account can't sign in from a script. View-only is enough to read, and commands need a local Administrator.",
       "The console's certificate is pinned. You confirm its identity once, and a console with a different key is refused before the password goes anywhere.",
       "Switches, ports, PoE draw, WAN links, clients, and the site's health come in as tags that create themselves as gear is adopted, and go bad quality instead of vanishing. A switch dropping off is in the logbook when it happens.",
-      "It reads the whole network and it acts on it. Restart a device, power-cycle a PoE port, set a port's PoE mode, or block a client and let it back in. Each command is created read-only and is sent only after a person arms it through the write gate. A port is power-cycled at most once in 15 minutes, and an uplink port is never cycled. The screens, the topology map and the events are on the UniFi page."
+      "It reads the whole network and it acts on it. Restart a device, power-cycle a PoE port, set a port's PoE mode, or block a client and let it back in. Each command is created read-only and is sent only after a person arms it through Safe writes. A port is power-cycled at most once in 15 minutes, and an uplink port is never cycled. The screens, the topology map and the events are on the UniFi page."
     ]
   },
   {
@@ -414,7 +414,7 @@
       "SNMPv3"
     ],
     "order": 9,
-    "verification": "live",
+    "verification": "native",
     "verifiedAgainst": [
       "A standard SNMP agent, read over v1, v2c, and v3 at every security level, on UDP and TCP",
       "Bare metal (2026-11-17)"
@@ -439,7 +439,7 @@
       "ASHRAE 135"
     ],
     "order": 10,
-    "verification": "live",
+    "verification": "native",
     "verifiedAgainst": [
       "An independent BACnet stack serving every object type HotLoop reads",
       "Frames recorded off that device",
@@ -468,7 +468,7 @@
       "IEC 61131-3 symbols"
     ],
     "order": 11,
-    "verification": "live",
+    "verification": "native",
     "verifiedAgainst": [
       "A real CODESYS Control for Linux runtime running a lab program, plus a program of over a hundred thousand variables read in about two seconds, reads and writes",
       "Bare metal (2026-11-17)"
@@ -495,7 +495,7 @@
       "PubSub"
     ],
     "order": 12,
-    "verification": "live",
+    "verification": "native",
     "verifiedAgainst": [
       "An independent OPC UA stack, in both directions over multicast, in both encodings and with key and delta frames",
       "HotLoop Transmitter, publishing from inside a CODESYS PLC"
@@ -550,6 +550,146 @@
     }
   },
   {
+    "id": "shelly",
+    "name": "Shelly",
+    "aka": [
+      "Shelly Gen1",
+      "Shelly Gen2",
+      "Shelly RPC"
+    ],
+    "order": 13,
+    "verification": "native",
+    "verifiedAgainst": [
+      "Recorded messages from a real Shelly Plus 1, Plug S and Vintage bulb"
+    ],
+    "summary": "A Shelly of any generation, with no broker in between. Every switch, meter, cover and sensor it reports becomes a tag.",
+    "vendors": [],
+    "addressExamples": [],
+    "trap": "",
+    "configKeys": [],
+    "body": [
+      "Add a Shelly by its address and HotLoop reads every component it reports, over Gen1 HTTP or Gen2 and later RPC and websocket, and files a button press in the logbook. Tags start read-only until you arm them, so a relay switches only when you say so."
+    ],
+    "notVerifiedNote": "",
+    "notVerifiedHeading": ""
+  },
+  {
+    "id": "firmata",
+    "name": "Firmata",
+    "aka": [
+      "Arduino",
+      "StandardFirmata"
+    ],
+    "order": 14,
+    "verification": "native",
+    "verifiedAgainst": [
+      "StandardFirmata 2.5.9 running on a simulated ATmega328P"
+    ],
+    "summary": "An Arduino, or any board running Firmata, over USB serial or TCP, with no host program in between.",
+    "vendors": [],
+    "addressExamples": [],
+    "trap": "",
+    "configKeys": [],
+    "body": [
+      "Every digital pin and analog input becomes a tag, and the tag's address says what the pin does: input, pull-up, output, PWM, servo, or an I2C device. A pin you do not mention is never touched."
+    ],
+    "notVerifiedNote": "",
+    "notVerifiedHeading": ""
+  },
+  {
+    "id": "onvif",
+    "name": "ONVIF",
+    "aka": [
+      "IP cameras",
+      "ONVIF Profile S",
+      "ONVIF PTZ"
+    ],
+    "order": 15,
+    "verification": "native",
+    "verifiedAgainst": [
+      "An independent ONVIF stack, with every request checked against ONVIF's own WSDL and XSD files"
+    ],
+    "summary": "IP cameras, encoders and NVRs: profiles, stream and snapshot addresses, PTZ and events as tags.",
+    "vendors": [],
+    "addressExamples": [],
+    "trap": "",
+    "configKeys": [],
+    "body": [
+      "HotLoop reads each profile's encoder, resolution, stream address and snapshot address, adds pan, tilt and zoom status for PTZ cameras, and turns camera events into tags with every change in the logbook. Move, go to a preset, stop and go home are commands you arm."
+    ],
+    "notVerifiedNote": "",
+    "notVerifiedHeading": ""
+  },
+  {
+    "id": "unifi-protect",
+    "name": "UniFi Protect",
+    "aka": [
+      "Protect NVR",
+      "UniFi cameras"
+    ],
+    "order": 16,
+    "verification": "native",
+    "verifiedAgainst": [
+      "Ubiquiti's published Protect Integration API, as its OpenAPI document for 7.4.102 describes it"
+    ],
+    "summary": "A Protect NVR's cameras, sensors, lights and sirens as tags: motion, smart detections, door and leak sensors, and a siren you arm.",
+    "vendors": [],
+    "addressExamples": [],
+    "trap": "",
+    "configKeys": [],
+    "body": [
+      "Connect with an API key from the console's Integrations page. Motion and smart detections for person, vehicle, package, license plate, face and animal arrive from the console's event stream, and every event lands in the logbook under the device. A siren's play command and the alarm manager trigger are armed for writing, so a HotLoop alarm can make the cameras record."
+    ],
+    "notVerifiedNote": "",
+    "notVerifiedHeading": ""
+  },
+  {
+    "id": "unifi-access",
+    "name": "UniFi Access",
+    "aka": [
+      "Access console",
+      "UniFi doors"
+    ],
+    "order": 17,
+    "verification": "native",
+    "verifiedAgainst": [
+      "Ubiquiti's Access developer API, as its maintained open client speaks it"
+    ],
+    "summary": "An Access console's doors as tags: position, lock state, and an unlock command you arm.",
+    "vendors": [],
+    "addressExamples": [],
+    "trap": "",
+    "configKeys": [],
+    "body": [
+      "Connect with an API token from the console's Advanced settings. Each door gets an open tag from its position sensor, an unlocked tag from its lock relay, and an unlock command that goes through Safe writes and the audit like every other write. Every change, opened or unlocked, is in the logbook under the device."
+    ],
+    "notVerifiedNote": "",
+    "notVerifiedHeading": ""
+  },
+  {
+    "id": "box-health",
+    "name": "Box health",
+    "aka": [
+      "Box health",
+      "Host health"
+    ],
+    "order": 18,
+    "verification": "native",
+    "verifiedAgainst": [
+      "CPU, memory, disk and data volume read live from the lab's own hosts"
+    ],
+    "summary": "The machine HotLoop runs on, as a device: CPU, memory, disk and data volume use as tags.",
+    "vendors": [],
+    "addressExamples": [],
+    "trap": "",
+    "configKeys": [],
+    "body": [
+      "Box health reads CPU, memory, disk and data volume use from the host, and real-time jitter per core when a real-time agent writes the file. A value that cannot be read is bad quality with the reason, never zero."
+    ],
+    "notVerifiedNote": "",
+    "notVerifiedHeading": ""
+  },
+  {
     "id": "gateway-mode",
     "name": "Everything else",
     "aka": [
@@ -562,7 +702,7 @@
       "CANopen",
       "FANUC FOCAS"
     ],
-    "order": 13,
+    "order": 19,
     "verification": "gateway-mode",
     "verifiedAgainst": [],
     "summary": "Eight protocols with no driver, by choice, reached through the gateway a site already has.",

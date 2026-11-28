@@ -85,6 +85,7 @@ const { locale, t, rich, to } = forPage(Astro.url.pathname);
       <div class="section-head">
         <span class="label">{t('edge.l4')}</span>
         <h2>{t('edge.h2d')}</h2>
+        <p class="tagline"><strong>{t('edge.tagline')}</strong></p>
         <p class="lede">{t('edge.lede4')}</p>
       </div>
       <div class="grid grid-2 split">
@@ -165,6 +166,9 @@ helm install hotloop hotloop/hotloop-edge --version {CURRENT} \
       </div>
     </div>
   </section>
+  <AlsoSee heading="Edge HMI and panel PC HMI software, free to use" intro={[
+    'HotLoop Edge is edge HMI and panel PC HMI software in one box: Glass screens bound to a physical display, with the symbol library, faceplates and PIN or badge sign-in built in, and it keeps running with the uplink down. Looking for an Ignition Edge alternative? Edge is free to use with no license keys.',
+  ]} items={[{ label: "Free HMI software and a SCADA alternative", href: "/scada-alternative/" }, { label: "Convert CODESYS WebVisu to HTML5", href: "/codesys/" }]} />
   <AlsoSee heading="Looking for an edge gateway with an OPC UA server?" items={[{ label: "An OPC UA gateway and Kepware alternative", href: "/opc-ua-gateway/" }, { label: "Modbus to MQTT, step by step", href: "/modbus-to-mqtt/" }]} />
 </Base>
 
@@ -173,6 +177,7 @@ helm install hotloop hotloop/hotloop-edge --version {CURRENT} \
   .page-hero h1 { max-width: 20ch; }
   .page-hero .notice { max-width: 68ch; }
   .after { margin-top: var(--hl-s6); }
+  .tagline { font-size: var(--hl-fs-lg); color: var(--hl-ink); margin: 0; }
   .split { align-items: start; gap: var(--hl-s8); }
   .cta { display: flex; flex-wrap: wrap; gap: var(--hl-s6); justify-content: space-between; align-items: center; padding: clamp(var(--hl-s6), 5vw, var(--hl-s8)); }
   .cta .stack { max-width: 62ch; }
