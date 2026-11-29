@@ -45,6 +45,7 @@ const protocols = defineCollection({
           description: z.string(),
           h1: z.string(),
           intro: z.array(z.string()),
+          sections: z.array(z.object({ h: z.string(), p: z.string(), c: z.string(), href: z.string() })).default([]),
           faq: z.array(z.object({ q: z.string(), a: z.string() })),
           links: z.array(z.object({ label: z.string(), href: z.string() })),
         })

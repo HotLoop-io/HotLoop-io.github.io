@@ -3,6 +3,7 @@
 // catalogs (fp.*) in all fourteen languages; the order, anchors, products and buttons are in src/lib/features.ts
 // and the product-by-feature matrix is src/data/features-matrix.json.
 import Base from '../layouts/Base.astro';
+import AlsoSee from '../components/AlsoSee.astro';
 import JsonLd from '../components/JsonLd.astro';
 import { forPage } from '../i18n/page';
 import { GROUPS, SECTIONS, START } from '../lib/features';
@@ -138,6 +139,7 @@ const url = `https://hotloop.io${to('/features/')}`;
       </div>
     </div>
   </section>
+  <AlsoSee heading="Alternatives that start where you are" items={[{ label: "LabVIEW alternatives", href: "/labview-alternative/" }, { label: "Node-RED alternatives", href: "/node-red-alternative/" }, { label: "Node-RED HMI", href: "/glass/" }, { label: "Open source SCADA and SCADA alternatives", href: "/scada-alternative/" }]} />
 </Base>
 
 <style>

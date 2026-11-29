@@ -91,17 +91,25 @@
       "Writing a single bit of a holding register keeps the other fifteen bits intact, because Modbus has no atomic bit-set there."
     ],
     "seo": {
-      "title": "Modbus TCP gateway and RTU driver | HotLoop",
-      "description": "A Modbus TCP gateway and RTU driver for PLCs, drives and meters: all four word orders, 40001-style numbering, merged reads, and publishing to MQTT.",
-      "h1": "Modbus TCP gateway: read PLCs, drives and meters without the word-order guesswork",
+      "title": "Modbus TCP Gateway and Modbus to MQTT | HotLoop",
+      "description": "A Modbus TCP gateway for PLCs, drives and meters: four word orders, 40001 numbering, and Modbus to MQTT in one step. Free, no license keys.",
+      "h1": "Modbus TCP gateway that reads the right number the first time",
       "intro": [
-        "HotLoop reads Modbus TCP and RTU devices and puts the values on OPC UA, MQTT and Sparkplug B, so a 1979 protocol feeds a modern plant. Pick the word order your manual prints and the float you read is the float the device holds.",
+        "A float read in the wrong word order looks like a real number and is wrong. HotLoop is a Modbus TCP gateway for PLCs, drives and meters: pick the word order your manual prints and the value you read is the value the device holds. Free to use, no license keys.",
         "Want the values on a broker? <a href=\"/modbus-to-mqtt/\">Modbus to MQTT, step by step</a>."
       ],
       "faq": [
         {
           "q": "What is a Modbus TCP gateway?",
-          "a": "A Modbus TCP gateway reads the registers of PLCs, drives and meters and passes them on to the systems that need them. HotLoop does it with a native Modbus driver and serves the values over OPC UA, MQTT and Sparkplug B."
+          "a": "A Modbus TCP gateway reads the registers of PLCs, drives and meters and passes the values to the systems that need them. HotLoop does it with a native Modbus driver and serves the values over OPC UA, MQTT and Sparkplug B."
+        },
+        {
+          "q": "How do I get Modbus to MQTT?",
+          "a": "HotLoop polls Modbus TCP and RTU devices and publishes them to an MQTT broker as plain topics or as Sparkplug B. The headless Edge Relay does the same job on a low-cost box next to the machine and queues readings to disk until the uplink returns."
+        },
+        {
+          "q": "Is HotLoop a PLC gateway for more than Modbus?",
+          "a": "Yes. HotLoop ships eighteen native drivers, including OPC UA, Modbus TCP and RTU, MQTT and Sparkplug B, EtherNet/IP, S7comm, MTConnect, BACnet/IP and SNMP. Each driver lists what it was tested against."
         },
         {
           "q": "Which word orders does the Modbus driver support?",
@@ -132,6 +140,46 @@
         {
           "label": "Every integration and how far it has been proven",
           "href": "/integrations/"
+        },
+        {
+          "label": "PLC gateway",
+          "href": "/gateway/"
+        },
+        {
+          "label": "MQTT Sparkplug B",
+          "href": "/integrations/mqtt-sparkplug/"
+        }
+      ],
+      "sections": [
+        {
+          "h": "Modbus TCP gateway: pick the word order your manual prints",
+          "p": "Vendors disagree about which register comes first in a float32. HotLoop supports all four word orders under the names vendor manuals print: ABCD, CDAB, BADC and DCBA. Set a device default and override it per tag. The result is the float the device holds, on the first read.",
+          "c": "Type your own two registers into the word-order demo below.",
+          "href": "/integrations/modbus/#wo-title"
+        },
+        {
+          "h": "Addressing that follows your drawings",
+          "p": "Write the register numbers straight from your drawings: one setting switches HotLoop to traditional 40001-style numbering, and the off-by-one bug disappears. Reads merge into blocks, so neighboring registers become one request and a busy serial line gets room to breathe. Writing a single bit of a holding register keeps the other fifteen bits intact.",
+          "c": "Start free and read your first register.",
+          "href": "https://docs.hotloop.io/iot/install/"
+        },
+        {
+          "h": "Modbus to MQTT in one step",
+          "p": "HotLoop reads Modbus TCP and RTU devices and publishes the values to your MQTT broker as plain topics or as Sparkplug B. It serves the same values on OPC UA. Put the headless Edge Relay on any low-cost box next to the machine: readings queue to disk when the uplink dies and replay when it returns. You keep the data, and you lose the glue code.",
+          "c": "Follow Modbus to MQTT step by step.",
+          "href": "/modbus-to-mqtt/"
+        },
+        {
+          "h": "A PLC gateway for the whole plant",
+          "p": "Modbus is the 1979 workhorse of plant data. HotLoop is a PLC gateway with eighteen native drivers, so the same box reads OPC UA, EtherNet/IP, S7comm, MTConnect and more beside Modbus. The Modbus driver is verified against real Modbus servers over TCP on bare metal, tested 2026-11-17, and every driver lists what it was tested against. Add the history and the alarms in the HotLoop Gateway and one tool covers the site.",
+          "c": "See the HotLoop Gateway.",
+          "href": "/gateway/"
+        },
+        {
+          "h": "A Modbus TCP gateway without a license per connection",
+          "p": "Hardware converters own this SERP. HotLoop is the software gateway that reads Modbus TCP and publishes the data you need, on any low-cost box next to a machine.",
+          "c": "Try HotLoop free.",
+          "href": "https://docs.hotloop.io/iot/install/"
         }
       ]
     }
@@ -160,21 +208,29 @@
       "Edge nodes can see the host drop instead of guessing from a timeout. The host tracks every node's sequence, asks a node to re-announce itself when it skips or after the host's own reconnect, and matches a death to the right birth, so a stale death certificate from a previous session can't kill the current one."
     ],
     "seo": {
-      "title": "Sparkplug B gateway: MQTT primary host | HotLoop",
-      "description": "A Sparkplug B gateway and MQTT driver: HotLoop acts as a full primary host, keeps message order, and publishes Sparkplug B from the Edge Relay.",
-      "h1": "Sparkplug B gateway: a primary host that keeps your nodes honest",
+      "title": "MQTT Sparkplug B Primary Host and Gateway | HotLoop",
+      "description": "MQTT Sparkplug B done to the spec: HotLoop is a full primary host that keeps message order and shows a dropped node as dropped. Free to use.",
+      "h1": "MQTT Sparkplug B that shows a dropped node as a dropped node",
       "intro": [
-        "Bring plain MQTT topics and Sparkplug B nodes into one place, with the history and the alarms next to them. HotLoop plays the primary host the way the spec says, so a dropped node shows as a dropped node, not a quiet one.",
+        "A node that drops quietly looks the same as a node that is fine. HotLoop plays the MQTT Sparkplug B primary host the way the spec says, so a dropped node shows as dropped, with the history and the alarms right beside it. Free to use, no license keys.",
         "Publishing from the machine instead? The <a href=\"/edge-relay/\">Edge Relay</a> polls equipment and forwards it as Sparkplug B."
       ],
       "faq": [
         {
-          "q": "What is a Sparkplug B gateway?",
-          "a": "A Sparkplug B gateway moves plant data on and off an MQTT broker in the Sparkplug B format, with births, deaths and sequence numbers. HotLoop reads Sparkplug B as a primary host, and the Edge Relay publishes it from the machine."
+          "q": "What is MQTT Sparkplug B?",
+          "a": "Sparkplug B puts a structure on MQTT topics and payloads. Births announce what a node has, deaths announce that it went away, and sequence numbers let a host notice a gap and ask for a rebirth. HotLoop implements both sides."
         },
         {
           "q": "Does HotLoop work as a Sparkplug B primary host?",
-          "a": "It tracks every node's sequence, asks a node to re-announce itself when it skips or after the host's own reconnect, and matches a death to the right birth."
+          "a": "Yes. HotLoop acts as a full primary host application. It publishes a retained STATE birth with a matching will, tracks every node's sequence, requests rebirths and matches each death to the right birth."
+        },
+        {
+          "q": "Is HotLoop unified namespace software?",
+          "a": "HotLoop gives you the parts of a unified namespace: the Edge Relay as the Sparkplug B edge node, an MQTT broker as the hub, and the Gateway as the primary host that keeps the history and the alarms."
+        },
+        {
+          "q": "What is a Sparkplug B gateway?",
+          "a": "A Sparkplug B gateway moves plant data on and off an MQTT broker in the Sparkplug B format, with births, deaths and sequence numbers. HotLoop reads Sparkplug B as a primary host, and the Edge Relay publishes it from the machine."
         },
         {
           "q": "Does it keep message order?",
@@ -201,6 +257,50 @@
         {
           "label": "Every integration and how far it has been proven",
           "href": "/integrations/"
+        },
+        {
+          "label": "Unified namespace software",
+          "href": "/unified-namespace/"
+        },
+        {
+          "label": "Modbus TCP gateway",
+          "href": "/integrations/modbus/"
+        },
+        {
+          "label": "OPC UA gateway",
+          "href": "/opc-ua-gateway/"
+        }
+      ],
+      "sections": [
+        {
+          "h": "MQTT Sparkplug B primary host, done to the spec",
+          "p": "HotLoop does the things the specification asks for and most integrations skip. It publishes a retained STATE birth with a matching will, so edge nodes see the host drop instead of guessing from a timeout. It tracks every node's sequence and asks a node to re-announce itself when it skips or after the host reconnects. It matches each death to the right birth, so a stale death certificate from a previous session leaves the current session alive.",
+          "c": "Start free and connect your first node.",
+          "href": "https://docs.hotloop.io/iot/install/"
+        },
+        {
+          "h": "Message order kept, so a healthy node looks healthy",
+          "p": "Delivering Sparkplug messages concurrently reorders them. A healthy node then looks like it is dropping messages and provokes a storm of re-announcements. HotLoop keeps message order, so your broker stays quiet and your alarms mean something. The driver is verified against Eclipse Mosquitto with crafted Sparkplug frames, tested 2026-11-17.",
+          "c": "Talk to an engineer about your broker.",
+          "href": "/talk-to-an-engineer/"
+        },
+        {
+          "h": "Unified namespace software from parts that ship today",
+          "p": "A unified namespace is one place where every machine's data lands with a name and a state. HotLoop gives you the pieces: Edge Relays that publish from the machine, an MQTT broker as the hub, and a Gateway that acts as the Sparkplug primary host with the history and the alarms. Run the embedded broker, or point everything at Mosquitto, EMQX or any other broker. Install with Helm or Podman Quadlet.",
+          "c": "Build your unified namespace, step by step.",
+          "href": "/unified-namespace/"
+        },
+        {
+          "h": "Plain MQTT and Sparkplug B in one driver",
+          "p": "The same driver reads plain MQTT topics and Sparkplug B metrics, so one place holds both. Publishing from the machine instead? The Edge Relay polls the equipment and forwards it as Sparkplug B. It queues readings to disk when the broker disappears and replays them in order, each marked historical, so the gap backfills itself.",
+          "c": "See the Edge Relay.",
+          "href": "/edge-relay/"
+        },
+        {
+          "h": "MQTT Sparkplug B, ready for a unified namespace",
+          "p": "Sparkplug B stays a pile of broker demos until a gateway owns the payload. HotLoop is the Sparkplug B gateway: it speaks MQTT Sparkplug B and writes it into one namespace you own.",
+          "c": "Try HotLoop free.",
+          "href": "https://docs.hotloop.io/iot/install/"
         }
       ]
     }
@@ -233,9 +333,9 @@
     ],
     "notVerifiedNote": "Check a value you already know on the controller at commissioning before trusting a screen.",
     "seo": {
-      "title": "EtherNet/IP gateway for Allen-Bradley | HotLoop",
+      "title": "EtherNet/IP Gateway | HotLoop",
       "description": "An EtherNet/IP gateway for ControlLogix, CompactLogix and Micro820: read tags by name, batched reads, and the values on OPC UA and MQTT.",
-      "h1": "EtherNet/IP gateway: read Allen-Bradley tags by name",
+      "h1": "EtherNet/IP gateway into one data stream",
       "intro": [
         "Ask the controller what it holds and read the tags by the names your programmers gave them. HotLoop batches the reads and falls back to single reads, so one bad tag path never blinds the other nineteen."
       ],
@@ -265,6 +365,18 @@
         {
           "label": "Every integration and how far it has been proven",
           "href": "/integrations/"
+        },
+        {
+          "label": "Unified namespace software",
+          "href": "/unified-namespace/"
+        }
+      ],
+      "sections": [
+        {
+          "h": "EtherNet/IP gateway software for the plant floor",
+          "p": "Bring EtherNet/IP tags into the same namespace as Modbus, OPC UA and MQTT.",
+          "c": "Try HotLoop free.",
+          "href": "https://docs.hotloop.io/iot/install/"
         }
       ]
     }
@@ -513,9 +625,9 @@
       "The subscriber is read-only. HotLoop Transmitter is the publisher that runs inside a CODESYS PLC, and this is the driver that listens to it."
     ],
     "seo": {
-      "title": "OPC UA PubSub subscriber and publisher | HotLoop",
+      "title": "OPC UA PubSub | HotLoop",
       "description": "OPC UA PubSub (UADP) in HotLoop: subscribe as a device, publish chosen tags, and pair it with HotLoop Transmitter inside a CODESYS PLC.",
-      "h1": "OPC UA PubSub: subscribe to a PLC's UADP stream, publish your own",
+      "h1": "OPC UA PubSub into your namespace",
       "intro": [
         "Listen to a publisher's DataSets over UDP, unicast or multicast, and keep them with their quality. A lost message marks the tags uncertain, and a silent writer reads bad. Pair it with <a href=\"/transmitter/\">HotLoop Transmitter</a> to publish straight from inside a CODESYS PLC."
       ],
@@ -545,6 +657,14 @@
         {
           "label": "Every integration and how far it has been proven",
           "href": "/integrations/"
+        }
+      ],
+      "sections": [
+        {
+          "h": "OPC UA PubSub, next to your OPC UA gateway",
+          "p": "Keep PubSub in the same stream as the rest of the plant.",
+          "c": "Try HotLoop free.",
+          "href": "https://docs.hotloop.io/iot/install/"
         }
       ]
     }

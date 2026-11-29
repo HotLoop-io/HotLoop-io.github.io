@@ -3,7 +3,10 @@
 // The copy is in the catalogs (gl.*, and the Glass entry of the features page, fp.s.glass.*), the same keys in all fourteen languages.
 import Base from '../layouts/Base.astro';
 import JsonLd from '../components/JsonLd.astro';
+import KeywordBlock from '../components/KeywordBlock.astro';
 import { forPage } from '../i18n/page';
+import { DEFAULT } from '../i18n/locales';
+import { GLASS_HERO, GLASS_SECTIONS, GLASS_FAQ, GLASS_LINKS } from '../lib/glass-seo';
 
 const { locale, t, to } = forPage(Astro.url.pathname);
 const url = `https://hotloop.io${to('/glass/')}`;
@@ -40,6 +43,7 @@ const FREE = 'https://docs.hotloop.io/iot/install/';
       <span class="label">{t('gl.eyebrow')}</span>
       <h1>{t('gl.h1')}</h1>
       <p class="tagline">{t('fp.glassTag')}</p>
+      {locale === DEFAULT && <p class="lede">{GLASS_HERO}</p>}
       <p class="lede">{t('fp.s.glass.does')}</p>
       <p class="muted terms">{t('fp.glassTerms')}</p>
       <p class="ships"><strong>{t('fp.lblPr')}:</strong> IoT, Edge, Gateway, HotLoop for CODESYS</p>
@@ -94,9 +98,12 @@ const FREE = 'https://docs.hotloop.io/iot/install/';
         <li><a href={to('/scada-alternative/')}>{t('gl.l2')}</a></li>
         <li><a href={to('/node-red-alternative/')}>{t('gl.l3')}</a></li>
         <li><a href={to('/features/#glass')}>{t('fp.nav')}</a></li>
+        {locale === DEFAULT && GLASS_LINKS.map((l) => <li><a href={l.href}>{l.label}</a></li>)}
       </ul>
     </div>
   </section>
+
+  <KeywordBlock sections={GLASS_SECTIONS} faq={GLASS_FAQ} />
 
   <section class="block">
     <div class="wrap">

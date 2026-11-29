@@ -1,9 +1,14 @@
 // English-only search copy: titles, descriptions and a few headings written around the words people
 // type. Translations keep their own catalogs, so nothing here changes a key in any other language.
 export const EN_SEO: Record<string, string> = {
-  'gw.title': 'MQTT Historian and PLC Historian Software | HotLoop Gateway',
-  'gw.desc': 'MQTT historian and industrial historian software with industrial alarm management software and a PLC gateway. ISA-18.2 alarms, OPC UA, Modbus and MQTT.',
-  'gw.h1': 'Industrial alarm management software and industrial historian software: a PLC gateway with a PLC historian and MQTT historian in one box',
+  'edge.title': 'Edge HMI | HotLoop',
+  'edge.h1': 'Edge HMI on any low-cost box next to a machine',
+  'gl.title': 'High Performance HMI and Web HMI Software | HotLoop Glass',
+  'gl.desc': 'High performance HMI and web HMI software in a browser. HotLoop Glass runs on a panel, a wall and a phone. Free, no license keys.',
+  'gl.h1': 'High performance HMI and web HMI for every screen in your plant',
+  'gw.title': 'PLC Gateway, PLC Historian and MQTT Historian | HotLoop Gateway',
+  'gw.desc': 'PLC historian and MQTT historian in one box, with ISA-18.2 alarm management and a PLC gateway. Eighteen native drivers. Free to use.',
+  'gw.h1': 'A PLC gateway with a PLC historian and MQTT historian in one box',
   'iot.title': 'HotLoop IoT: low-cost PLC gateway, built in Go for OT',
   'iot.desc': 'HotLoop IoT runs on any low-cost box next to your PLC: it reads it, keeps the history, and raises alarms. Written in Go. {version} is out. Free for home and lab.',
   'tx.desc': 'OPC UA PubSub from your PLC: HotLoop Transmitter is a CODESYS library that publishes UADP over UDP, written in Structured Text.',

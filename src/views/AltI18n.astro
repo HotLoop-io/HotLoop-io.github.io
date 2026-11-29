@@ -1,0 +1,114 @@
+---
+// One layout for the pages that sell a search phrase (a Node-RED alternative, open source SCADA, Modbus to MQTT
+// and the rest), in all fourteen languages. The words are in the catalogs under <id>.* and the places the buttons
+// and links go are in src/lib/alt.ts. The English page can add what only it carries (a table, more questions and
+// links) through the extra slot and the extraFaq and extraMore props, so a translated page never shows English copy.
+import Base from '../layouts/Base.astro';
+import JsonLd from '../components/JsonLd.astro';
+import { forPage } from '../i18n/page';
+import { DEFAULT } from '../i18n/locales';
+import { ALT, href as norm } from '../lib/alt';
+
+interface Props {
+  id: string;
+  extraFaq?: { q: string; a: string }[];
+  extraMore?: { label: string; href: string }[];
+  // English only: markup that goes right after section n (1 is the first section).
+  extraAfter?: Record<number, string>;
+}
+const { id, extraFaq = [], extraMore = [], extraAfter = {} } = Astro.props;
+const A = ALT[id];
+const { locale, t, rich, to } = forPage(Astro.url.pathname);
+const en = locale === DEFAULT;
+// The historian anchor is on the English Gateway page only, so a translated page links to the Gateway page itself.
+const dest = (h: string) => (h.startsWith('http') ? h : en ? to(norm(h)) : to(norm(h)).replace('#historian', ''));
+const key = (k: string) => `${id}.${k}`;
+const plain = (s: string) => s.replace(/<[^>]+>/g, '');
+const url = `https://hotloop.io${to(A.path)}`;
+const faq = [
+  ...Array.from({ length: A.faq }, (_, i) => ({ q: t(key(`q${i + 1}`)), a: t(key(`a${i + 1}`)) })),
+  ...(en ? extraFaq : []),
+];
+const hasProof = (() => { try { t(key('proof')); return true; } catch { return false; } })();
+const secs = A.sections.map((c, i) => ({ h: t(key(`s${i + 1}.h`)), p: rich(key(`s${i + 1}.p`)), c: c ? t(key(`s${i + 1}.c`)) : null, href: c ? dest(c) : '' }));
+const more = [...A.links.map((l) => ({ label: t(key(l.k)), href: dest(l.href) })), ...(en ? extraMore : [])];
+---
+
+<Base title={t(key('title'))} description={t(key('desc'))} ogAlt={t(key('h1'))}>
+  <JsonLd
+    slot="head"
+    data={[
+      {
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        mainEntity: faq.map((f) => ({ '@type': 'Question', name: plain(f.q), acceptedAnswer: { '@type': 'Answer', text: plain(f.a) } })),
+      },
+      {
+        '@context': 'https://schema.org',
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'HotLoop', item: 'https://hotloop.io/' },
+          { '@type': 'ListItem', position: 2, name: t(key('eyebrow')), item: url },
+        ],
+      },
+    ]}
+  />
+  <section class="page-hero">
+    <div class="wrap stack">
+      <span class="label">{t(key('eyebrow'))}</span>
+      <h1>{t(key('h1'))}</h1>
+      <p class="lede">{t(key('lede'))}</p>
+      {hasProof && <p class="proof"><strong>{t(key('proof'))}</strong></p>}
+      <div class="cluster">
+        <a class="btn primary" href={A.cta}>{t(key('cta'))}</a>
+        <a class="btn" href={to('/products/')}>{t('alt.compare')}</a>
+      </div>
+    </div>
+  </section>
+  <article class="wrap body stack">
+    {secs.map((s, i) => (
+      <>
+        <h2>{s.h}</h2>
+        <p set:html={s.p} />
+        {s.c && <p class="cta-line"><a href={s.href}>{s.c}</a></p>}
+        {en && extraAfter[i + 1] && <Fragment set:html={extraAfter[i + 1]} />}
+      </>
+    ))}
+    <slot />
+    <h2>{t('alt.faq')}</h2>
+    {faq.map((f) => (
+      <details class="faq">
+        <summary set:html={f.q} />
+        <p set:html={f.a} />
+      </details>
+    ))}
+    <h2>{t('alt.more')}</h2>
+    <ul class="more">
+      {more.map((m) => <li><a href={m.href}>{m.label}</a></li>)}
+    </ul>
+    <div class="cluster asks">
+      <a class="btn primary" href={to('/contact/')}>{t('c.quote')}</a>
+      <a class="btn" href={to('/talk-to-an-engineer/')}>{t('c.talk')}</a>
+    </div>
+    <p class="family">{t('f.family')} <Fragment set:html={rich('alt.seeAll')} /> <Fragment set:html={rich('alt.free')} /></p>
+  </article>
+</Base>
+
+<style>
+  .page-hero { padding-block: clamp(var(--hl-s7), 7vw, var(--hl-s9)) var(--hl-s6); }
+  .body { max-width: 860px; padding-bottom: var(--hl-s8); }
+  .body :global(h2) { font-size: var(--hl-fs-xl); margin-top: var(--hl-s6); }
+  .body :global(h3) { font-size: var(--hl-fs-lg); margin-top: var(--hl-s5); }
+  .body :global(table) { width: 100%; border-collapse: collapse; font-size: var(--hl-fs-sm); }
+  .body :global(th), .body :global(td) { text-align: start; vertical-align: top; padding: var(--hl-s2) var(--hl-s3); border-bottom: 1px solid var(--hl-border); }
+  .body :global(th) { font-size: var(--hl-fs-2xs); letter-spacing: var(--hl-ls-label); text-transform: uppercase; }
+  .body :global(pre) { overflow-x: auto; padding: var(--hl-s3); background: var(--hl-sunken); border-radius: 6px; font-size: var(--hl-fs-sm); direction: ltr; text-align: left; }
+  .cta-line { margin-top: calc(var(--hl-s2) * -1); font-weight: 600; }
+  .faq { border-bottom: 1px solid var(--hl-border); padding-block: var(--hl-s3); }
+  .faq summary { cursor: pointer; font-weight: 600; }
+  .faq p { margin-top: var(--hl-s2); }
+  .more { display: grid; gap: var(--hl-s2); padding-inline-start: var(--hl-s4); }
+  .proof { max-width: 68ch; }
+  .asks { margin-top: var(--hl-s5); }
+  .family { margin-top: var(--hl-s6); color: var(--hl-ink-soft); }
+</style>
