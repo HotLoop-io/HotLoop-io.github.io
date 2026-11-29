@@ -663,7 +663,7 @@
   "cy.b1p": "El driver CODESYS de HotLoop: lee y descubre por símbolo, con arrays y estructuras recorridos hasta un punto por campo.",
   "cy.b1l": "Lista lo que la aplicación exporta con los tipos que tiene: un STRING es una cadena, un TIME son milisegundos, una enumeración es un entero. Un array lista sus primeros elementos, y cualquier elemento sigue pudiendo direccionarse por su símbolo. Ajusta cada petición a los límites que publica el runtime, así que un programa grande nunca lo abruma. Se probó contra un runtime CODESYS real y en hardware físico (2026-11-17).",
   "cy.b2h": "El chart",
-  "cy.b2p": "HotLoop Edge con valores por defecto para un runtime en un nodo: SQLite, y las partes que no hacen falta junto a un PLC desactivadas.",
+  "cy.b2p": "HotLoop Edge con valores por defecto para un runtime en un nodo: SQLite, y el servidor OPC UA, el broker MQTT, almacenar y reenviar y la copia de seguridad, todo activado y listo sin configurar nada.",
   "cy.b3h": "El aprovisionador",
   "cy.b3p": "Un programa pequeño que aplica un perfil a HotLoop y lo mantiene correcto: el dispositivo, las variables, las alarmas y una pantalla.",
   "cy.b3l": "El perfil es un archivo que aporta quien instala, nunca parte del chart ni de la imagen, así que ambos son genéricos. Una variable que el PLC ha ganado desde entonces se añade, una que ha perdido se lee como errónea con el motivo del servidor, y la pantalla y las alarmas se sustituyen solo cuando la revisión del perfil es mayor, de modo que un cambio hecho por una persona sobrevive hasta que se entrega a propósito un perfil más nuevo.",
