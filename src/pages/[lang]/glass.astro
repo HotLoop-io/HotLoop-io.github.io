@@ -1,0 +1,11 @@
+---
+// HotLoop Glass in each of the other thirteen languages, at /<language>/glass/.
+import Glass from '../../views/Glass.astro';
+import { OTHERS } from '../../i18n/locales';
+
+export function getStaticPaths() {
+  return OTHERS.map((l) => ({ params: { lang: l.path } }));
+}
+---
+
+<Glass />
