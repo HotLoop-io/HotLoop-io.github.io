@@ -20,7 +20,8 @@ const { id, extraFaq = [], extraMore = [], extraAfter = {} } = Astro.props;
 const A = ALT[id];
 const { locale, t, rich, to } = forPage(Astro.url.pathname);
 const en = locale === DEFAULT;
-const dest = (h: string) => (h.startsWith('http') ? h : to(norm(h)));
+// The historian anchor is on the English Gateway page only, so a translated page links to the Gateway page itself.
+const dest = (h: string) => (h.startsWith('http') ? h : en ? to(norm(h)) : to(norm(h)).replace('#historian', ''));
 const key = (k: string) => `${id}.${k}`;
 const plain = (s: string) => s.replace(/<[^>]+>/g, '');
 const url = `https://hotloop.io${to(A.path)}`;

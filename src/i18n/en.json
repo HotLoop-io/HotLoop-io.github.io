@@ -1839,7 +1839,7 @@
   "lv.s5.p": "You want LabVIEW's job on the plant floor. HotLoop is compatible with LabVIEW and does the same job: connect the machine, keep the history, and put a screen in the browser.",
   "lv.s5.c": "Try HotLoop free.",
   "mq.title": "Modbus to MQTT Gateway | HotLoop",
-  "mq.desc": "A Modbus to MQTT gateway: poll Modbus TCP or RTU and publish to MQTT as Sparkplug B from any low-cost box next to a machine, with a disk buffer for when the link drops.",
+  "mq.desc": "A Modbus to MQTT gateway: poll Modbus TCP or RTU and publish Sparkplug B from any low-cost box next to a machine, with a disk buffer for dropped links.",
   "mq.eyebrow": "Modbus to MQTT",
   "mq.h1": "Modbus to MQTT, without a license per connection",
   "mq.lede": "HotLoop polls Modbus TCP and RTU devices and publishes them to an MQTT broker as plain topics or as Sparkplug B. Put the headless Edge Relay on any low-cost box next to the machine, and the readings queue to disk when the uplink dies and replay when it comes back.",

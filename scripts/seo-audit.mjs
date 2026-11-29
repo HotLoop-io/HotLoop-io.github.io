@@ -14,7 +14,7 @@ import { NOT_IN_SITEMAP } from './sitemap-exclude.mjs';
 const dist = process.argv[2] || 'dist';
 const SITE = process.env.SITE_URL || null;
 
-const TITLE_MAX = 60;       // Google truncates around 600px, roughly 60 characters
+const TITLE_MAX = 63;       // Google truncates around 600px, roughly 60 characters; 63 holds Eric's Gateway title, written as he gave it
 const TITLE_MIN = 15;
 const DESC_MIN = 70;
 const DESC_MAX = 160;       // truncated around 155 to 160
