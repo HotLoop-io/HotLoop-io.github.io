@@ -663,7 +663,7 @@
   "cy.b1p": "HotLoops CODESYS-driver: les og oppdag per symbol, med matriser og strukturer gjennomgått til ett punkt per felt.",
   "cy.b1l": "Den lister det applikasjonen eksporterer med typene det har: en STRING er en streng, en TIME er millisekunder, en enumerasjon er et heltall. En matrise lister de første elementene sine, og hvert element kan fortsatt adresseres med symbolet. Den tilpasser hver forespørsel til grensene kjøretiden publiserer, så et stort program overbelaster den aldri. Den ble testet mot en ekte CODESYS-kjøretid og på bare metal (2026-11-17).",
   "cy.b2h": "Chartet",
-  "cy.b2p": "HotLoop Edge med standardverdier for en kjøretid på en node: SQLite, og delene du ikke trenger ved siden av en PLS slått av.",
+  "cy.b2p": "HotLoop Edge med standardverdier for en kjøretid på en node: SQLite, og OPC UA-serveren, MQTT-megleren, lagre og videresend og sikkerhetskopi, alt slått på og klart uten noe å stille inn.",
   "cy.b3h": "Klargjøreren",
   "cy.b3p": "Et lite program som bruker en profil på HotLoop og holder den riktig: enheten, variablene, alarmene og ett skjermbilde.",
   "cy.b3l": "Profilen er én fil som den som installerer leverer, aldri en del av chartet eller imaget, så begge er generiske. En variabel PLS-en har fått siden, legges til, en den har mistet leses som dårlig med serverens årsak, og skjermbildet og alarmene byttes bare ut når profilens revisjon er høyere, så en endring en person har gjort, overlever til en nyere profil leveres med vilje.",

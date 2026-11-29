@@ -663,7 +663,7 @@
   "cy.b1p": "Der CODESYS-Treiber von HotLoop: Lesen und Entdecken per Symbol, mit Arrays und Strukturen, die bis zu einem Punkt je Feld aufgelöst werden.",
   "cy.b1l": "Er listet auf, was die Anwendung exportiert, mit den Typen, die es hat: ein STRING ist eine Zeichenkette, ein TIME sind Millisekunden, eine Enumeration ist eine Ganzzahl. Ein Array listet seine ersten Elemente, und jedes Element lässt sich weiterhin über sein Symbol ansprechen. Er passt jede Anfrage an die Grenzen an, die die Runtime veröffentlicht, sodass ein großes Programm sie nie überfordert. Getestet wurde er gegen eine echte CODESYS-Runtime und auf Bare Metal (2026-11-17).",
   "cy.b2h": "Das Chart",
-  "cy.b2p": "HotLoop Edge mit Voreinstellungen für eine Runtime auf einem Knoten: SQLite, und die Teile, die neben einer SPS nicht gebraucht werden, ausgeschaltet.",
+  "cy.b2p": "HotLoop Edge mit Voreinstellungen für eine Runtime auf einem Knoten: SQLite, und der OPC-UA-Server, der MQTT-Broker, Store-and-Forward und die Sicherung, alle eingeschaltet und ohne Einstellungen sofort einsatzbereit.",
   "cy.b3h": "Der Provisioner",
   "cy.b3p": "Ein kleines Programm, das ein Profil auf HotLoop anwendet und es richtig hält: das Gerät, die Variablen, die Alarme und einen Bildschirm.",
   "cy.b3l": "Das Profil ist eine Datei, die der Installateur liefert, nie Teil des Charts oder des Images, beide sind also generisch. Eine Variable, die die SPS inzwischen dazubekommen hat, wird ergänzt, eine verlorene wird mit der Begründung des Servers als schlecht gelesen, und Bildschirm und Alarme werden nur ersetzt, wenn die Revision des Profils höher ist, sodass eine von einer Person gemachte Änderung erhalten bleibt, bis absichtlich ein neueres Profil ausgeliefert wird.",

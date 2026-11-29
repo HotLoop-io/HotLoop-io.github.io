@@ -663,7 +663,7 @@
   "cy.b1p": "Trình điều khiển CODESYS của HotLoop: đọc và khám phá theo ký hiệu, với mảng và cấu trúc được trải ra thành một điểm cho mỗi trường.",
   "cy.b1l": "Nó liệt kê những gì ứng dụng xuất ra với đúng kiểu của chúng: STRING là chuỗi, TIME là mili giây, kiểu liệt kê là số nguyên. Một mảng liệt kê các phần tử đầu, và phần tử nào cũng vẫn có thể được địa chỉ hóa bằng ký hiệu của nó. Nó điều chỉnh mọi yêu cầu theo giới hạn mà runtime công bố, nên một chương trình lớn không bao giờ làm runtime quá tải. Nó đã được thử nghiệm với một runtime CODESYS thật và trên phần cứng thật (2026-11-17).",
   "cy.b2h": "Chart",
-  "cy.b2p": "HotLoop Edge với mặc định cho runtime trên một nút: SQLite, và các phần không cần cạnh PLC được tắt.",
+  "cy.b2p": "HotLoop Edge với mặc định cho runtime trên một nút: SQLite, cùng máy chủ OPC UA, broker MQTT, lưu và chuyển tiếp và sao lưu, tất cả đều bật và sẵn sàng mà không cần cài đặt gì.",
   "cy.b3h": "Bộ cấp phát hồ sơ",
   "cy.b3p": "Một chương trình nhỏ áp hồ sơ vào HotLoop và giữ cho nó đúng: thiết bị, các biến, báo động và một màn hình.",
   "cy.b3l": "Hồ sơ là một tệp do người cài đặt cung cấp, không bao giờ nằm trong chart hay image, nên cả hai đều chung. Biến mà PLC có thêm sau đó sẽ được thêm vào, biến đã mất sẽ đọc là xấu kèm lý do của máy chủ, và màn hình cùng báo động chỉ bị thay khi bản sửa đổi của hồ sơ cao hơn, nên thay đổi do một người thực hiện được giữ cho đến khi có chủ ý phát hành hồ sơ mới hơn.",
