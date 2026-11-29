@@ -1,0 +1,50 @@
+# HotLoop
+
+> HotLoop is plant-floor automation software that sits beside your PLCs. It connects every PLC, collects the data, moves it where it needs to go and automates on it, from any low-cost box next to a machine to a gateway that runs a whole site. It is free to use with no license keys, it comes included with EmberNet at no extra cost, and it runs in production at Shepherd Boy Farms, DayGlo and Trane Technologies. Eight products, one family, written in Go.
+
+## Products
+
+- [HotLoop products](https://hotloop.io/products/): compare all eight, from the box beside one machine to the gateway for the whole site.
+- [HotLoop IoT](https://hotloop.io/iot/): reads the PLC, keeps the history and raises alarms on any low-cost box.
+- [HotLoop Edge](https://hotloop.io/edge/): IoT plus the machine layer, with store-and-forward that survives a dead WAN and an OPC UA server for your SCADA.
+- [HotLoop Gateway](https://hotloop.io/gateway/): PLC historian and MQTT historian in one box, with ISA-18.2 alarm management and eighteen native drivers.
+- [HotLoop Edge Relay](https://hotloop.io/edge-relay/): polls equipment and forwards it over Sparkplug B, buffering to disk when the uplink is down.
+- [HotLoop Glass](https://hotloop.io/glass/): high performance HMI and web HMI software in a browser, on a panel, a wall and a phone.
+- [HotLoop Flow](https://hotloop.io/flow/): a Node-RED alternative in Go that runs your flows, with a ceiling on every queue.
+- [HotLoop Cascade](https://hotloop.io/cascade/): workflows that survive a reboot, started by an alarm, a webhook, a schedule or MQTT.
+- [HotLoop for CODESYS](https://hotloop.io/codesys/): HMI screens and alarms for a CODESYS PLC over OPC UA, with nothing installed in CODESYS.
+- [HotLoop Transmitter](https://hotloop.io/transmitter/): OPC UA PubSub from the PLC, a CODESYS library that publishes UADP over UDP.
+- [Features](https://hotloop.io/features/): every feature, which products carry it and the problem each one removes.
+
+## Solutions
+
+- [OPC UA gateway and Kepware alternative](https://hotloop.io/opc-ua-gateway/): eighteen native drivers, an OPC UA server for your SCADA, safe writes, ISA-18.2 alarms and a historian.
+- [Modbus to MQTT gateway](https://hotloop.io/modbus-to-mqtt/): poll Modbus TCP or RTU and publish Sparkplug B with a disk buffer for dropped links.
+- [Unified namespace software](https://hotloop.io/unified-namespace/): Edge Relays publish from the machines, an MQTT broker is the hub and Gateway is the primary host.
+- [Node-RED alternatives that run your flows](https://hotloop.io/node-red-alternative/): HotLoop Flow runs your flows.json and adds deploy records and tracing.
+- [Open source SCADA and Ignition alternatives](https://hotloop.io/scada-alternative/): 18 drivers, a historian, ISA-18.2 alarms and Glass screens.
+- [CODESYS WebVisu alternative](https://hotloop.io/codesys-webvisu-alternative/): a CODESYS HMI outside the runtime, over its own OPC UA server.
+- [LabVIEW alternatives](https://hotloop.io/labview-alternative/): HotLoop FlowLab reads your VIs, runs the bench and opens the panel on a phone.
+- [UniFi in HotLoop](https://hotloop.io/unifi/): the plant network as a device, with commands you arm.
+
+## Integrations
+
+- [Integrations](https://hotloop.io/integrations/): eighteen native Gateway drivers and 117 Flow nodes, each listed with what it was tested against.
+- [Modbus TCP](https://hotloop.io/integrations/modbus/), [OPC UA](https://hotloop.io/integrations/opc-ua/), [MQTT Sparkplug B](https://hotloop.io/integrations/mqtt-sparkplug/), [OPC UA PubSub](https://hotloop.io/integrations/opcua-pubsub/), [EtherNet/IP](https://hotloop.io/integrations/ethernet-ip/), [Siemens S7](https://hotloop.io/integrations/s7comm/), [CODESYS](https://hotloop.io/integrations/codesys/), [BACnet/IP](https://hotloop.io/integrations/bacnet/), [SNMP](https://hotloop.io/integrations/snmp/), [MTConnect](https://hotloop.io/integrations/mtconnect/).
+
+## EmberNet
+
+- [EmberNet App Store](https://embernet.ai/app-store.html): install HotLoop on a node from the App Store, with a free Pilot to start. HotLoop comes included at no extra cost.
+- [EmberNet](https://embernet.ai/): the industrial edge platform HotLoop runs on.
+
+## Docs and releases
+
+- [Documentation](https://docs.hotloop.io): install guides, roadmaps and reference for every product.
+- [Release notes](https://hotloop.io/releases/): what changed in HotLoop core, Flow, Cascade, HotLoop for CODESYS and Transmitter, version by version.
+- [About HotLoop](https://hotloop.io/about/)
+- [Request a quote](https://hotloop.io/contact/)
+- [Talk to an engineer](https://hotloop.io/talk-to-an-engineer/)
+
+## Languages
+
+HotLoop.io is also published in Spanish, French, Italian, German, Norwegian Bokmål, Bulgarian, Greek, Korean, Japanese, Vietnamese, Hindi, Simplified Chinese and Arabic, each under its own folder such as https://hotloop.io/de/.
