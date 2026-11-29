@@ -1742,7 +1742,7 @@
   "gl.l1": "HotLoop Edge: Glass asociado a un panel junto a la máquina",
   "gl.l2": "Una alternativa a SCADA con las pantallas incluidas",
   "gl.l3": "Una alternativa a Node-RED para pantallas de producción",
-  "gl.endH": "Pantallas de operador serenas, en cualquier dispositivo.",
+  "gl.endH": "HotLoop Glass lleva pantallas de operador serenas al navegador, al teléfono y a cualquier dispositivo.",
   "gl.card": "Glass tiene su propia página: HMI de alto rendimiento y HMI web para cualquier dispositivo, con pantallas ISA-101, modo panel y un único diseño que se pliega hasta un teléfono.",
   "gl.cardBtn": "Ver HotLoop Glass"
 }

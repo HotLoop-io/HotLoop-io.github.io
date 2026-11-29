@@ -1742,7 +1742,7 @@
   "gl.l1": "HotLoop Edge : Glass lié à un panneau à la machine",
   "gl.l2": "Une alternative à SCADA avec les écrans intégrés",
   "gl.l3": "Une alternative à Node-RED pour les écrans de production",
-  "gl.endH": "Des écrans d'opérateur sereins, sur tous les appareils.",
+  "gl.endH": "HotLoop Glass met des écrans d'opérateur sereins dans le navigateur, sur téléphone et sur tout appareil.",
   "gl.card": "Glass a sa propre page : IHM haute performance et IHM web pour tous vos appareils, avec des écrans ISA-101, le mode panneau et une seule mise en page qui se replie jusqu'au téléphone.",
   "gl.cardBtn": "Voir HotLoop Glass"
 }

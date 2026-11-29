@@ -1742,7 +1742,7 @@
   "gl.l1": "HotLoop Edge: Glass gắn với bảng điều khiển cạnh máy",
   "gl.l2": "Một giải pháp thay thế SCADA có sẵn màn hình",
   "gl.l3": "Một giải pháp thay thế Node-RED cho màn hình sản xuất",
-  "gl.endH": "Màn hình vận hành điềm tĩnh trên mọi thiết bị.",
+  "gl.endH": "HotLoop Glass đưa màn hình vận hành điềm tĩnh vào trình duyệt, điện thoại và mọi thiết bị.",
   "gl.card": "Glass có trang riêng: HMI hiệu năng cao và HMI web cho mọi thiết bị, với màn hình ISA-101, chế độ bảng điều khiển và một bố cục thu gọn xuống tận điện thoại.",
   "gl.cardBtn": "Xem HotLoop Glass"
 }

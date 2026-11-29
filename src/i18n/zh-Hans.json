@@ -1742,7 +1742,7 @@
   "gl.l1": "HotLoop Edge:绑定到机器旁面板的 Glass",
   "gl.l2": "内置画面的 SCADA 替代方案",
   "gl.l3": "面向生产画面的 Node-RED 替代方案",
-  "gl.endH": "每种设备上都是沉稳的操作员画面。",
+  "gl.endH": "HotLoop Glass 把沉稳的操作员画面带到浏览器、手机和每一种设备上。",
   "gl.card": "Glass 有自己的页面:适用于每种设备的高性能 HMI 与 Web HMI,含 ISA-101 画面、面板模式,以及一直折叠到手机的一套布局。",
   "gl.cardBtn": "查看 HotLoop Glass"
 }

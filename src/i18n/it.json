@@ -1742,7 +1742,7 @@
   "gl.l1": "HotLoop Edge: Glass collegato a un pannello accanto alla macchina",
   "gl.l2": "Un'alternativa a SCADA con le schermate incluse",
   "gl.l3": "Un'alternativa a Node-RED per le schermate di produzione",
-  "gl.endH": "Schermate operatore calme, su ogni dispositivo.",
+  "gl.endH": "HotLoop Glass porta schermate operatore calme nel browser, sul telefono e su ogni dispositivo.",
   "gl.card": "Glass ha la sua pagina: HMI ad alte prestazioni e HMI web per ogni dispositivo, con schermate ISA-101, modalità pannello e un unico layout che si ripiega fino a un telefono.",
   "gl.cardBtn": "Scopri HotLoop Glass"
 }

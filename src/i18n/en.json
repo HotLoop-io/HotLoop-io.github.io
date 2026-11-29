@@ -1742,7 +1742,7 @@
   "gl.l1": "HotLoop Edge: Glass bound to a panel at the machine",
   "gl.l2": "A SCADA alternative with the screens built in",
   "gl.l3": "A Node-RED alternative for production screens",
-  "gl.endH": "Calm operator screens, on every device.",
+  "gl.endH": "HotLoop Glass puts calm operator screens in the browser, on a phone, and on every device.",
   "gl.card": "Glass has its own page: high performance HMI and web HMI for every device, with ISA-101 screens, panel mode and one layout that folds down to a phone.",
   "gl.cardBtn": "See HotLoop Glass"
 }

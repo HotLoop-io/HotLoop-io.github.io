@@ -1742,7 +1742,7 @@
   "gl.l1": "HotLoop Edge: 기계 옆 패널에 연결된 Glass",
   "gl.l2": "화면이 내장된 SCADA 대안",
   "gl.l3": "생산 화면을 위한 Node-RED 대안",
-  "gl.endH": "모든 기기에서 차분한 운영자 화면.",
+  "gl.endH": "HotLoop Glass는 차분한 운영자 화면을 브라우저, 휴대폰, 모든 기기에 제공합니다.",
   "gl.card": "Glass는 별도의 페이지가 있습니다. 모든 기기를 위한 고성능 HMI와 웹 HMI, ISA-101 화면, 패널 모드, 휴대폰까지 접히는 하나의 레이아웃.",
   "gl.cardBtn": "HotLoop Glass 보기"
 }

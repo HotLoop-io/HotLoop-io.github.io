@@ -1742,7 +1742,7 @@
   "gl.l1": "HotLoop Edge: Glass an ein Panel an der Maschine gebunden",
   "gl.l2": "Eine SCADA-Alternative mit eingebauten Bildschirmen",
   "gl.l3": "Eine Node-RED-Alternative für Produktionsbildschirme",
-  "gl.endH": "Ruhige Bedienerbilder auf jedem Gerät.",
+  "gl.endH": "HotLoop Glass bringt ruhige Bedienerbilder in den Browser, aufs Telefon und auf jedes Gerät.",
   "gl.card": "Glass hat eine eigene Seite: High-Performance-HMI und Web-HMI für jedes Gerät, mit ISA-101-Bildschirmen, Panelmodus und einem Layout, das sich bis zum Telefon zusammenfaltet.",
   "gl.cardBtn": "HotLoop Glass ansehen"
 }
