@@ -42,6 +42,7 @@ const FREE = 'https://docs.hotloop.io/iot/install/';
       <p class="tagline">{t('fp.glassTag')}</p>
       <p class="lede">{t('fp.s.glass.does')}</p>
       <p class="muted terms">{t('fp.glassTerms')}</p>
+      <p class="ships"><strong>{t('fp.lblPr')}:</strong> IoT, Edge, Gateway, HotLoop for CODESYS</p>
       <div class="cluster">
         <a class="btn primary" href={FREE}>{t('gl.ctaMain')}</a>
         <a class="btn" href={to('/talk-to-an-engineer/')}>{t('c.talk')}</a>
@@ -79,8 +80,6 @@ const FREE = 'https://docs.hotloop.io/iot/install/';
         <figcaption>{t('gl.c2')}</figcaption>
       </figure>
 
-      <h2>{t('gl.h2f')}</h2>
-      <p>{t('gl.pf')}</p>
       <figure>
         <img class="shot light" src="/glass/flow-glass.png" width="1440" height="900" loading="lazy" alt={t('gl.c4')} />
         <img class="shot dark" src="/glass/flow-glass-dark.png" width="1440" height="900" loading="lazy" alt={t('gl.c4')} />
@@ -118,6 +117,7 @@ const FREE = 'https://docs.hotloop.io/iot/install/';
   .page-hero { padding-block: clamp(var(--hl-s7), 7vw, var(--hl-s9)) var(--hl-s6); }
   .page-hero h1 { max-width: 22ch; }
   .page-hero .lede, .terms { max-width: 76ch; }
+  .ships { margin: 0; }
   .tagline { font-weight: 700; margin: 0; }
   .body { max-width: 860px; }
   .body :global(h2) { font-size: var(--hl-fs-xl); margin-top: var(--hl-s6); }
