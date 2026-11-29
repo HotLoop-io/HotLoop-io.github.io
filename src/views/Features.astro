@@ -68,23 +68,26 @@ const url = `https://hotloop.io${to('/features/')}`;
         </div>
         <div class="features">
           {SECTIONS.filter((s) => s.group === g).map((s) => {
-            const b = btn(s.cta, g);
+            const b = s.slug === 'glass' ? { label: t('gl.cardBtn'), href: to('/glass/') } : btn(s.cta, g);
             const k = `fp.s.${s.slug}`;
             return (
               <article class="feature" id={s.slug === g ? undefined : s.slug}>
                 {en && s.kw && <span class="label">{s.kw}</span>}
                 <h3>{t(`${k}.n`)}</h3>
                 {s.slug === 'glass' && <p class="tagline">{t('fp.glassTag')}</p>}
+                {s.slug === 'glass' ? (
+                  <p>{t('gl.card')}</p>
+                ) : (
                 <dl>
                   <div><dt>{t('fp.lblPain')}</dt><dd>{t(`${k}.pain`)}</dd></div>
                   <div><dt>{t('fp.lblDoes')}</dt><dd>{t(`${k}.does`)}</dd></div>
-                  {s.slug === 'glass' && <div><dt>{t('fp.s.glass.n')}</dt><dd>{t('fp.glassTerms')}</dd></div>}
                   <div><dt>{t('fp.lblPay')}</dt><dd>{t(`${k}.pay`)}</dd></div>
                   <div><dt>{t('fp.lblPr')}</dt><dd>{s.products ?? t(`${k}.pr`)}</dd></div>
                 </dl>
+                )}
                 <div class="cluster ask">
                   <a class={`btn ${s.cta === 'free' ? 'primary' : ''}`} href={b.href}>{b.label}</a>
-                  <span class="muted">{t(`${k}.cta`)}</span>
+                  {s.slug !== 'glass' && <span class="muted">{t(`${k}.cta`)}</span>}
                 </div>
               </article>
             );

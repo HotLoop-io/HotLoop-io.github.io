@@ -1,0 +1,142 @@
+---
+// HotLoop Glass, the screen feature, on its own page: high performance HMI and web HMI for every device.
+// The copy is in the catalogs (gl.*, and the Glass entry of the features page, fp.s.glass.*), the same keys in all fourteen languages.
+import Base from '../layouts/Base.astro';
+import JsonLd from '../components/JsonLd.astro';
+import { forPage } from '../i18n/page';
+
+const { locale, t, to } = forPage(Astro.url.pathname);
+const url = `https://hotloop.io${to('/glass/')}`;
+const FREE = 'https://docs.hotloop.io/iot/install/';
+---
+
+<Base title={t('gl.title')} description={t('gl.desc')} ogAlt={t('gl.h1')}>
+  <JsonLd
+    slot="head"
+    data={[
+      {
+        '@context': 'https://schema.org',
+        '@type': 'WebPage',
+        name: t('gl.title'),
+        url,
+        description: t('gl.desc'),
+        inLanguage: locale.tag,
+        isPartOf: { '@id': 'https://hotloop.io/#website' },
+        publisher: { '@id': 'https://hotloop.io/#organization' },
+      },
+      {
+        '@context': 'https://schema.org',
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'HotLoop', item: 'https://hotloop.io/' },
+          { '@type': 'ListItem', position: 2, name: t('fp.nav'), item: `https://hotloop.io${to('/features/')}` },
+          { '@type': 'ListItem', position: 3, name: 'HotLoop Glass', item: url },
+        ],
+      },
+    ]}
+  />
+  <section class="page-hero">
+    <div class="wrap stack">
+      <span class="label">{t('gl.eyebrow')}</span>
+      <h1>{t('gl.h1')}</h1>
+      <p class="tagline">{t('fp.glassTag')}</p>
+      <p class="lede">{t('fp.s.glass.does')}</p>
+      <p class="muted terms">{t('fp.glassTerms')}</p>
+      <p class="ships"><strong>{t('fp.lblPr')}:</strong> IoT, Edge, Gateway, HotLoop for CODESYS</p>
+      <div class="cluster">
+        <a class="btn primary" href={FREE}>{t('gl.ctaMain')}</a>
+        <a class="btn" href={to('/talk-to-an-engineer/')}>{t('c.talk')}</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap stack body">
+      <h2>{t('gl.h2a')}</h2>
+      <p>{t('gl.pa')} <a href={to('/talk-to-an-engineer/')}>{t('c.talk')}</a></p>
+      <h2>{t('gl.h2b')}</h2>
+      <p>{t('gl.pb')} <a href={FREE}>{t('gl.ctaFree')}</a></p>
+      <figure>
+        <img class="shot" src="/glass/high-performance.png" width="1440" height="900" loading="lazy" alt={t('gl.c3')} />
+        <figcaption>{t('gl.c3')}</figcaption>
+      </figure>
+
+      <h2>{t('gl.h2c')}</h2>
+      <p>{t('gl.pc')} <a href={FREE}>{t('gl.ctaFree')}</a></p>
+      <figure>
+        <img class="shot light" src="/glass/glass-full.png" width="1440" height="1250" loading="lazy" alt={t('gl.c1')} />
+        <img class="shot dark" src="/glass/glass-full-dark.png" width="1440" height="1250" loading="lazy" alt={t('gl.c1')} />
+        <figcaption>{t('gl.c1')}</figcaption>
+      </figure>
+
+      <h2>{t('gl.h2d')}</h2>
+      <p>{t('gl.pd')} {t('gl.resp')} <a href={FREE}>{t('gl.ctaPhone')}</a></p>
+
+      <h2>{t('gl.h2e')}</h2>
+      <p>{t('gl.pe')}</p>
+      <figure>
+        <img class="shot light" src="/glass/panel-mode.png" width="1440" height="900" loading="lazy" alt={t('gl.c2')} />
+        <img class="shot dark" src="/glass/panel-mode-dark.png" width="1440" height="900" loading="lazy" alt={t('gl.c2')} />
+        <figcaption>{t('gl.c2')}</figcaption>
+      </figure>
+
+      <figure>
+        <img class="shot light" src="/glass/flow-glass.png" width="1440" height="900" loading="lazy" alt={t('gl.c4')} />
+        <img class="shot dark" src="/glass/flow-glass-dark.png" width="1440" height="900" loading="lazy" alt={t('gl.c4')} />
+        <figcaption>{t('gl.c4')}</figcaption>
+      </figure>
+
+      <p class="pay">{t('fp.s.glass.pay')}</p>
+
+      <h2>{t('gl.kr')}</h2>
+      <ul class="more">
+        <li><a href={to('/edge/')}>{t('gl.l1')}</a></li>
+        <li><a href={to('/scada-alternative/')}>{t('gl.l2')}</a></li>
+        <li><a href={to('/node-red-alternative/')}>{t('gl.l3')}</a></li>
+        <li><a href={to('/features/#glass')}>{t('fp.nav')}</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <div class="card cta reveal">
+        <div class="stack">
+          <h2>{t('gl.endH')}</h2>
+        </div>
+        <div class="cluster">
+          <a class="btn primary" href={FREE}>{t('gl.ctaMain')}</a>
+          <a class="btn" href={to('/contact/')}>{t('c.quote')}</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .page-hero { padding-block: clamp(var(--hl-s7), 7vw, var(--hl-s9)) var(--hl-s6); }
+  .page-hero h1 { max-width: 22ch; }
+  .page-hero .lede, .terms { max-width: 76ch; }
+  .ships { margin: 0; }
+  .tagline { font-weight: 700; margin: 0; }
+  .body { max-width: 860px; }
+  .body :global(h2) { font-size: var(--hl-fs-xl); margin-top: var(--hl-s6); }
+  .body figure { margin: 0; display: grid; gap: var(--hl-s2); }
+  .body figcaption { color: var(--hl-ink-soft); font-size: var(--hl-fs-sm); }
+  .shot { width: 100%; height: auto; border: 1px solid var(--hl-border); border-radius: var(--hl-r-card); }
+  .shot.dark { display: none; }
+  .pay { font-weight: 600; margin-top: var(--hl-s5); }
+  .more { display: grid; gap: var(--hl-s2); padding-inline-start: var(--hl-s4); }
+  .cta { display: flex; flex-wrap: wrap; gap: var(--hl-s6); justify-content: space-between; align-items: center; padding: clamp(var(--hl-s6), 5vw, var(--hl-s8)); }
+  .cta .stack { max-width: 62ch; }
+</style>
+<style is:global>
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) .shot.light { display: none; }
+    :root:not([data-theme="light"]) .shot.dark { display: block; }
+  }
+  :root[data-theme="dark"] .shot.light { display: none; }
+  :root[data-theme="dark"] .shot.dark { display: block; }
+  :root[data-theme="light"] .shot.light { display: block; }
+  :root[data-theme="light"] .shot.dark { display: none; }
+</style>
