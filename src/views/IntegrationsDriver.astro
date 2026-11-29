@@ -107,6 +107,7 @@ const breadcrumbs = {
 
     {seo && (
       <>
+        {seo.sections.map((s) => (<><h2>{s.h}</h2><p>{s.p}</p><p class="cta-line"><a href={s.href}>{s.c}</a></p></>))}
         <h2>Questions people ask</h2>
         {seo.faq.map((f) => (<details class="faq"><summary>{f.q}</summary><p>{f.a}</p></details>))}
         <h2>Keep reading</h2>
@@ -142,6 +143,7 @@ const breadcrumbs = {
   .faq summary { cursor: pointer; font-weight: 600; }
   .faq p { margin-top: var(--hl-s2); }
   .more { display: grid; gap: var(--hl-s2); padding-left: var(--hl-s4); }
+  .cta-line { font-weight: 600; margin-top: calc(var(--hl-s2) * -1); }
   .keys { display: flex; flex-wrap: wrap; gap: var(--hl-s2); }
   .pager { display: flex; justify-content: space-between; margin-top: var(--hl-s8); padding-top: var(--hl-s5); border-top: 1px solid var(--hl-border); font-weight: 600; }
 </style>

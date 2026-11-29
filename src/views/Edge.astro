@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import AlsoSee from '../components/AlsoSee.astro';
+import KeywordBlock from '../components/KeywordBlock.astro';
 import CardDetail from '../components/CardDetail.astro';
 import FamilyLine from '../components/FamilyLine.astro';
 import JsonLd from '../components/JsonLd.astro';
@@ -166,9 +167,12 @@ helm install hotloop hotloop/hotloop-edge --version {CURRENT} \
       </div>
     </div>
   </section>
+  <KeywordBlock sections={[
+    { h2: 'Edge HMI, right at the machine', body: ['You need a screen next to the machine. HotLoop Glass is edge HMI in a browser, on any low-cost box next to a machine. Use it as panel PC HMI software with HMI kiosk mode: bind a screen to a physical display and it opens full bleed.'], cta: { text: 'Try HotLoop free.', href: 'https://docs.hotloop.io/iot/install/' } },
+  ]} />
   <AlsoSee heading="Edge HMI and panel PC HMI software, free to use" intro={[
     'HotLoop Edge is edge HMI and panel PC HMI software in one box: Glass screens bound to a physical display, with the symbol library, faceplates and PIN or badge sign-in built in, and it keeps running with the uplink down. Looking for an Ignition Edge alternative? Edge is free to use with no license keys.',
-  ]} items={[{ label: "Free HMI software and a SCADA alternative", href: "/scada-alternative/" }, { label: "Convert CODESYS WebVisu to HTML5", href: "/codesys/" }]} />
+  ]} items={[{ label: "Free HMI software and a SCADA alternative", href: "/scada-alternative/" }, { label: "HotLoop Glass", href: "/glass/" }, { label: "PLC gateway", href: "/gateway/" }, { label: "Convert CODESYS WebVisu to HTML5", href: "/codesys/" }]} />
   <AlsoSee heading="Looking for an edge gateway with an OPC UA server?" items={[{ label: "An OPC UA gateway and Kepware alternative", href: "/opc-ua-gateway/" }, { label: "Modbus to MQTT, step by step", href: "/modbus-to-mqtt/" }]} />
 </Base>
 

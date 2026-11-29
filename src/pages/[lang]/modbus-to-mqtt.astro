@@ -1,0 +1,11 @@
+---
+// This page in each of the other thirteen languages, at /<language>/modbus-to-mqtt/.
+import AltI18n from '../../views/AltI18n.astro';
+import { OTHERS } from '../../i18n/locales';
+
+export function getStaticPaths() {
+  return OTHERS.map((l) => ({ params: { lang: l.path } }));
+}
+---
+
+<AltI18n id="mq" />
