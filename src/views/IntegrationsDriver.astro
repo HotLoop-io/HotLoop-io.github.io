@@ -6,11 +6,12 @@ import { forPage } from '../i18n/page';
 import { DEFAULT } from '../i18n/locales';
 
 const { entry, prev, next } = Astro.props;
-const { locale, t, to } = forPage(Astro.url.pathname);
+const { locale, t, tx, txr, to } = forPage(Astro.url.pathname);
 const other = locale !== DEFAULT;
 const ps = (field: string, fallback: string) => (other ? t(`pr.${entry.id}.${field}`) : fallback);
 const p = entry.data;
-const seo = other ? undefined : p.seo;
+const seo = p.seo;
+const go = (h: string) => (h.startsWith('/') ? to(h) : h);
 
 // The description is the summary of the driver.
 const summary = ps('sum', p.summary);
@@ -28,11 +29,11 @@ const fit = (s: string) => {
   const sp = cut.lastIndexOf(' ');
   return (sp > dMin ? cut.slice(0, sp) : cut).replace(/[,;:、，]$/, '') + '...';
 };
-const description = seo ? seo.description : fit(summary);
+const description = seo ? tx(seo.description) : fit(summary);
 
 // "Everything else" is not a useful page title, so the gateway-mode page says what it covers.
 const title = seo
-  ? seo.title
+  ? tx(seo.title)
   : entry.id === 'gateway-mode'
     ? t('int.pTitleGm')
     : t('int.pTitle', { name: p.name });
@@ -49,17 +50,17 @@ const breadcrumbs = {
 ---
 
 <Base title={title} description={description} ogAlt={t('int.pOgAlt', { name: p.name })}>
-  <JsonLd slot="head" data={seo ? [breadcrumbs, { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: seo.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }] : breadcrumbs} />
+  <JsonLd slot="head" data={seo ? [breadcrumbs, { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: seo.faq.map((f) => ({ '@type': 'Question', name: tx(f.q), acceptedAnswer: { '@type': 'Answer', text: tx(f.a) } })) }] : breadcrumbs} />
   <section class="page-hero">
     <div class="wrap stack">
       <p class="crumb"><a href={to('/integrations/')}>{t('int.crumb')}</a> <span aria-hidden="true">/</span> {p.name}</p>
       <div class="cluster">
-        <h1>{seo ? seo.h1 : p.name}</h1>
+        <h1>{seo ? tx(seo.h1) : p.name}</h1>
         {p.verification === 'gateway-mode' && <span class="chip info">{t(`t.${p.verification}.label`)}</span>}
       </div>
       <p class="lede">{summary}</p>
-      {seo && seo.intro.map((x) => <p class="lede" set:html={x} />)}
-      {!other && <p class="lede"><strong>Eighteen native drivers, each listed with what it was tested against. Free to use, no license keys.</strong></p>}
+      {seo && seo.intro.map((x) => <p class="lede" set:html={txr(x)} />)}
+      {<p class="lede"><strong>{tx('Eighteen native drivers, each listed with what it was tested against. Free to use, no license keys.')}</strong></p>}
 
       {p.notVerifiedNote.trim() !== '' && (
         <div class="notice">
@@ -107,14 +108,14 @@ const breadcrumbs = {
 
     {seo && (
       <>
-        {seo.sections.map((s) => (<><h2>{s.h}</h2><p>{s.p}</p><p class="cta-line"><a href={s.href}>{s.c}</a></p></>))}
-        <h2>Questions people ask</h2>
-        {seo.faq.map((f) => (<details class="faq"><summary>{f.q}</summary><p>{f.a}</p></details>))}
-        <h2>Keep reading</h2>
-        <ul class="more">{seo.links.map((m) => <li><a href={m.href}>{m.label}</a></li>)}</ul>
+        {seo.sections.map((s) => (<><h2>{tx(s.h)}</h2><p>{tx(s.p)}</p><p class="cta-line"><a href={go(s.href)}>{tx(s.c)}</a></p></>))}
+        <h2>{t('alt.faq')}</h2>
+        {seo.faq.map((f) => (<details class="faq"><summary>{tx(f.q)}</summary><p>{tx(f.a)}</p></details>))}
+        <h2>{t('alt.more')}</h2>
+        <ul class="more">{seo.links.map((m) => <li><a href={go(m.href)}>{tx(m.label)}</a></li>)}</ul>
         <div class="cluster">
-          <a class="btn primary" href="/contact/">Request a quote</a>
-          <a class="btn" href="/talk-to-an-engineer/">Talk to an engineer</a>
+          <a class="btn primary" href={to('/contact/')}>{t('c.quote')}</a>
+          <a class="btn" href={to('/talk-to-an-engineer/')}>{t('c.talk')}</a>
         </div>
       </>
     )}

@@ -1,0 +1,11 @@
+---
+// The OPC UA gateway page in each of the other thirteen languages, at /<language>/opc-ua-gateway/.
+import OpcUa from '../../views/OpcUa.astro';
+import { OTHERS } from '../../i18n/locales';
+
+export function getStaticPaths() {
+  return OTHERS.map((l) => ({ params: { lang: l.path } }));
+}
+---
+
+<OpcUa />
