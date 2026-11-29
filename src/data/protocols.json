@@ -27,7 +27,7 @@
       "h1": "OPC UA gateway driver: it subscribes instead of polling",
       "intro": [
         "Point the HotLoop Gateway at any OPC UA server and it takes values when they change, not on every scan. That is less polling traffic on your network. Ignition 8.3.9 was run in both directions with a user name and password over a secured channel.",
-        "Edge and the Gateway also run a read-only, secured OPC UA server of their own, so the SCADA you already own reads everything the Gateway collects from Modbus, S7 and EtherNet/IP devices. <a href=\"/opc-ua-gateway/\">See the full OPC UA gateway and Kepware alternative page</a>."
+        "Edge and the Gateway also run a secured OPC UA server of their own, so the SCADA you already own reads everything the Gateway collects from Modbus, S7 and EtherNet/IP devices, and writes the tags you mark writable through the same write gate. <a href=\"/opc-ua-gateway/\">See the full OPC UA gateway and Kepware alternative page</a>."
       ],
       "faq": [
         {
@@ -44,7 +44,7 @@
         },
         {
           "q": "Can HotLoop serve OPC UA to my SCADA?",
-          "a": "Edge and the Gateway run a read-only, secured OPC UA server, and Ignition reads it end to end."
+          "a": "Edge and the Gateway run a secured OPC UA server, and Ignition reads it end to end. It writes the tags you mark writable through the same write gate."
         }
       ],
       "links": [
@@ -531,13 +531,13 @@
       "A standard SNMP agent, read over v1, v2c, and v3 at every security level, on UDP and TCP",
       "Bare metal (2026-11-17)"
     ],
-    "summary": "Switches, UPSs, PDUs, power meters, and any Linux box running snmpd, read-only. HotLoop never sends a SET.",
+    "summary": "Switches, UPSs, PDUs, power meters, and any Linux box running snmpd. HotLoop reads them and, for the tags you arm, writes them with an SNMP SET.",
     "vendors": [],
     "addressExamples": [],
     "trap": "A wrong community answers with nothing. An SNMPv1 or v2c agent drops a request carrying a community it does not know, so a wrong community, a wrong port, a firewall, and an agent that is down all look like a timeout. HotLoop's message names all four. SNMPv3 does tell them apart.",
     "configKeys": [],
     "body": [
-      "Read-only, always. HotLoop never sends an SNMP SET, because a SET can change a switch's configuration, and the point of this driver is to see the plant network, not to run it.",
+      "Read and write. A tag you arm is written with an SNMP SET through the write gate, as the type the agent holds there, and the agent's own access control still decides: a read-only community is refused by the agent itself.",
       "There is no default community, because \"public\" is how a plant's switches get read by whoever asks. The community and the v3 passphrases are stored encrypted like every other device secret.",
       "Counters report what the agent sent, and uptime is scaled to seconds for you. An object the agent does not have is a bad reading with the reason, and the others in the same request still read.",
       "Point HotLoop at a device and it asks what it needs, looks at the real device, and keeps the points you choose, with nothing armed."
@@ -559,13 +559,13 @@
     ],
     "notVerifiedHeading": "Tested against an independent BACnet stack, and on bare metal.",
     "notVerifiedNote": "A controller on an MS/TP trunk behind a BACnet router can't be reached directly. Address the router's own BACnet/IP side, or put a gateway in front. Vendors differ about their object lists and how they answer a request that is too big, so a new controller is still a commissioning job.",
-    "summary": "Building controllers, meters, and thermostats on the IP network, read-only. HotLoop never writes a BACnet property.",
+    "summary": "Building controllers, meters, and thermostats on the IP network. HotLoop reads them and, for the tags you arm, writes them with WriteProperty.",
     "vendors": [],
     "addressExamples": [],
     "trap": "Status flags are part of the reading. An object whose fault flag is set reads bad, with the reason. One that is out of service or overridden reads uncertain, because its present value is something a person or a program put there, not a measurement.",
     "configKeys": [],
     "body": [
-      "Read-only, on purpose. A BACnet write lands on a commandable output through a priority array, and a priority left set holds the equipment where it was put after whoever set it has gone home. That is a feature to design deliberately, not one to leave lying around.",
+      "Read and write. A tag you arm is written at the priority its address names, and writing relinquish releases that priority, so the output falls back to the next one down or its default and nothing is left holding the equipment.",
       "Connecting asks the device who it is. Set the device instance and a different device answering at a reused address, or a swapped controller, is refused instead of read.",
       "A device whose answer will not fit one frame is asked for fewer objects at a time, and an object that is not there fails its own tag and no other.",
       "Point HotLoop at a device and nothing it makes is armed."
