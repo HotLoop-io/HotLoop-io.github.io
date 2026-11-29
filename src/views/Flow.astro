@@ -12,7 +12,7 @@ import { forPage } from '../i18n/page';
 const { t, rich, to } = forPage(Astro.url.pathname);
 
 // The Flow version the page announces.
-const FLOW_VERSION = '2.18.3';
+const FLOW_VERSION = '2.18.4';
 
 const nodes = await getCollection('nodes');
 const helmFlow = `helm repo add hotloop-flow https://hotloop.io/hotloop-flow/
