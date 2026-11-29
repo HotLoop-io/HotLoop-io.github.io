@@ -1,20 +1,19 @@
 ---
-// A short block of links to the "alternative to" and how-to pages, which exist in English only.
-// It renders on the English page and nowhere else, so a translated page never links to a page that
-// has no translation.
+// A short block of links to the "alternative to" and how-to pages. The words are English in the view and come out
+// in the reader's language through the catalogs (tx), and an internal link follows the reader's language.
 import { forPage } from '../i18n/page';
 interface Props { id?: string; heading: string; items: { label: string; href: string }[]; intro?: string[] }
 const { id, heading, items, intro = [] } = Astro.props;
-const { locale } = forPage(Astro.url.pathname);
+const { to, tx, txr } = forPage(Astro.url.pathname);
 ---
 
-{locale.tag === 'en' && (
+{(
   <section class="block also" id={id}>
     <div class="wrap">
-      <h2>{heading}</h2>
-      {intro.map((p) => <p class="muted" set:html={p} />)}
+      <h2>{tx(heading)}</h2>
+      {intro.map((p) => <p class="muted" set:html={txr(p)} />)}
       <ul>
-        {items.map((i) => <li><a href={i.href}>{i.label}</a></li>)}
+        {items.map((i) => <li><a href={i.href.startsWith('/') ? to(i.href) : i.href}>{tx(i.label)}</a></li>)}
       </ul>
     </div>
   </section>
