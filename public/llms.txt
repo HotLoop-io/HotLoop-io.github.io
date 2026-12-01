@@ -41,6 +41,7 @@
 
 - [Documentation](https://docs.hotloop.io): install guides, roadmaps and reference for every product.
 - [Release notes](https://hotloop.io/releases/): what changed in HotLoop core, Flow, Cascade, HotLoop for CODESYS and Transmitter, version by version.
+- [FAQ](https://hotloop.io/faq/): straight answers on PLC data, the Gateway, alarms, licensing and plant-floor automation software.
 - [About HotLoop](https://hotloop.io/about/)
 - [Request a quote](https://hotloop.io/contact/)
 - [Talk to an engineer](https://hotloop.io/talk-to-an-engineer/)

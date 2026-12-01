@@ -148,6 +148,7 @@ const pages = [
   ['license', 'Which license applies to you?', 'One license for every HotLoop product, free for home and lab, AGPL after four years.', 'License'],
   ['contact', 'Request a quote', 'Tell us what you run. Sales sends you a quote.', 'Contact'],
   ['talk-to-an-engineer', 'Talk to an engineer', 'A question or a stuck install. A person who works on HotLoop answers by email.', 'Support'],
+  ['faq', 'Get the data out of every PLC, without a long project', 'The HotLoop FAQ: PLC data, the Gateway, alarms and plant-floor automation software.', 'FAQ'],
   ['about', 'About HotLoop', 'Automation software that closes the loop between what a sensor says and what a machine does.', 'About'],
   ['node-red-alternative', 'A Node-RED alternative for plants', 'HotLoop Flow runs your flows.json with a ceiling on every queue and a record of every deploy.', 'Flow'],
   ['labview-alternative', 'A LabVIEW alternative for test benches', 'FlowLab draws the diagram, runs the bench, and reads your VIs.', 'FlowLab'],
