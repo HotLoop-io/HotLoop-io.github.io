@@ -1,0 +1,91 @@
+{
+ "meta": {
+  "Live URL": "https://hotloop.io/faq/",
+  "Title tag": "Plant-Floor Automation Software FAQ | HotLoop",
+  "Meta description": "Get answers on the HotLoop Gateway, PLC data, alarms and plant-floor automation software at hotloop.io. Then talk to an engineer.",
+  "H1": "Get the data out of every PLC, without a long project",
+  "Hero": "Your readings are stuck in PLCs that each speak a different language. HotLoop connects them and keeps the history. Start on one machine today.",
+  "Lede": "This is the FAQ for HotLoop, plant-floor automation software at hotloop.io.",
+  "Questions": "12 questions, grouped by buyer topic"
+ },
+ "groups": [
+  {
+   "h": "What HotLoop is",
+   "qs": [
+    {
+     "q": "What is HotLoop?",
+     "a": "HotLoop is plant-floor automation software at hotloop.io. It connects every PLC, keeps the history and automates on that data. Put it on a low-cost box next to a machine today. See the HotLoop products.",
+     "html": "HotLoop is plant-floor automation software at hotloop.io. It connects every PLC, keeps the history and automates on that data. Put it on a low-cost box next to a machine today. See the [[HotLoop products|/products/]]."
+    },
+    {
+     "q": "What is this thing even for?",
+     "a": "HotLoop is for getting data out of every PLC without starting a new integration project each time. It is for the engineer who is tired of readings that stay locked in the cabinet. Start with the features page.",
+     "html": "HotLoop is for getting data out of every PLC without starting a new integration project each time. It is for the engineer who is tired of readings that stay locked in the cabinet. Start with the [[features page|/features/]]."
+    },
+    {
+     "q": "Isn't this just another historian?",
+     "a": "No. HotLoop connects every PLC, keeps the history and automates on that data. The Gateway includes a built-in MQTT historian and ISA-18.2 alarm management, on hardware you already have. See the HotLoop Gateway.",
+     "html": "No. HotLoop connects every PLC, keeps the history and automates on that data. The Gateway includes a built-in MQTT historian and ISA-18.2 alarm management, on hardware you already have. See the [[HotLoop Gateway|/gateway/]]."
+    }
+   ],
+   "cta": true
+  },
+  {
+   "h": "What it connects, and what it keeps",
+   "qs": [
+    {
+     "q": "What PLC protocols does HotLoop speak?",
+     "a": "HotLoop talks to PLCs in the protocols they already speak. That includes OPC UA, Modbus, EtherNet/IP, Siemens S7, MQTT, Sparkplug B, CODESYS and more. You do not need custom drivers or rewiring. See HotLoop integrations.",
+     "html": "HotLoop talks to PLCs in the protocols they already speak. That includes OPC UA, Modbus, EtherNet/IP, Siemens S7, MQTT, Sparkplug B, CODESYS and more. You do not need custom drivers or rewiring. See [[HotLoop integrations|/integrations/]]."
+    },
+    {
+     "q": "What is the HotLoop Gateway?",
+     "a": "The HotLoop Gateway is the plant-floor product that connects PLCs, stores the history and manages alarms on one box. It includes ISA-18.2 alarm management and a built-in MQTT historian. See the Gateway page.",
+     "html": "The HotLoop Gateway is the plant-floor product that connects PLCs, stores the history and manages alarms on one box. It includes ISA-18.2 alarm management and a built-in MQTT historian. See the [[Gateway page|/gateway/]]."
+    },
+    {
+     "q": "Does HotLoop include ISA-18.2 alarm management?",
+     "a": "Yes. ISA-18.2 alarm management is built into the HotLoop Gateway. See the Gateway page.",
+     "html": "Yes. ISA-18.2 alarm management is built into the HotLoop Gateway. See the [[Gateway page|/gateway/]]."
+    },
+    {
+     "q": "Is the HotLoop historian an MQTT historian?",
+     "a": "Yes. It stores PLC tags and MQTT topics in one built-in historian. See the HotLoop Gateway.",
+     "html": "Yes. It stores PLC tags and MQTT topics in one built-in historian. See the [[HotLoop Gateway|/gateway/]]."
+    }
+   ],
+   "cta": true
+  },
+  {
+   "h": "When the network dies, trust, and how to start",
+   "qs": [
+    {
+     "q": "What happens when the network goes down?",
+     "a": "HotLoop keeps running on the box next to the machine when the network does not. Edge keeps the screen, writes, scripts, recipes, automations and alarms working through an outage. See HotLoop Edge.",
+     "html": "HotLoop keeps running on the box next to the machine when the network does not. Edge keeps the screen, writes, scripts, recipes, automations and alarms working through an outage. See [[HotLoop Edge|/edge/]]."
+    },
+    {
+     "q": "Why should I trust it next to my PLCs?",
+     "a": "HotLoop is built to keep running when the network does not, and Fireball provides commercial support, SLAs and warranties. It already runs in production at Shepherd Boy Farms, DayGlo and Trane Technologies. Talk to an engineer.",
+     "html": "HotLoop is built to keep running when the network does not, and Fireball provides commercial support, SLAs and warranties. It already runs in production at Shepherd Boy Farms, DayGlo and Trane Technologies. [[Talk to an engineer|/talk-to-an-engineer/]]."
+    },
+    {
+     "q": "Is HotLoop included with EmberNet?",
+     "a": "Yes. HotLoop comes included with EmberNet at no extra cost. Business use through EmberNet is free too. See the license page for which terms apply.",
+     "html": "Yes. HotLoop comes included with EmberNet at no extra cost. Business use through EmberNet is free too. See the [[license page|/license/]] for which terms apply."
+    },
+    {
+     "q": "How is HotLoop licensed?",
+     "a": "Home and lab use is free, and so is use by schools, nonprofits and government bodies. Business use through EmberNet is free too. See the license page for which terms apply.",
+     "html": "Home and lab use is free, and so is use by schools, nonprofits and government bodies. Business use through EmberNet is free too. See the [[license page|/license/]] for which terms apply."
+    },
+    {
+     "q": "What is HotLoop Flow?",
+     "a": "HotLoop Flow runs your existing Node-RED flows on a low-cost box next to the machine. See the Flow page.",
+     "html": "HotLoop Flow runs your existing Node-RED flows on a low-cost box next to the machine. See the [[Flow page|/flow/]]."
+    }
+   ],
+   "cta": true
+  }
+ ]
+}

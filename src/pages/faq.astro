@@ -1,0 +1,70 @@
+---
+// The FAQ, English only like about, contact and the other pages that sit outside the thirteen translated
+// product pages. The words are Eric's, in src/data/faq.json, shipped as written. An answer marks its one link as
+// [[words|/path/]]; the page prints it as a link and the FAQPage data carries the same sentence without the markup,
+// so the visible answer and the structured answer are the same text.
+import Base from '../layouts/Base.astro';
+import JsonLd from '../components/JsonLd.astro';
+import faq from '../data/faq.json';
+
+const { meta, groups } = faq;
+const escape = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const plain = (s: string) => s.replace(/\[\[([^|\]]+)\|[^\]]+\]\]/g, '$1');
+const html = (s: string) => escape(s).replace(/\[\[([^|\]]+)\|([^\]]+)\]\]/g, '<a href="$2">$1</a>');
+const entries = groups.flatMap((g) => g.qs);
+---
+
+<Base title={meta['Title tag']} description={meta['Meta description']} ogAlt={meta.H1}>
+  <JsonLd
+    slot="head"
+    data={[
+      {
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        mainEntity: entries.map((e) => ({ '@type': 'Question', name: e.q, acceptedAnswer: { '@type': 'Answer', text: plain(e.html) } })),
+      },
+      {
+        '@context': 'https://schema.org',
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'HotLoop', item: 'https://hotloop.io/' },
+          { '@type': 'ListItem', position: 2, name: 'FAQ', item: 'https://hotloop.io/faq/' },
+        ],
+      },
+    ]}
+  />
+  <section class="page-hero">
+    <div class="wrap stack">
+      <span class="label">FAQ</span>
+      <h1>{meta.H1}</h1>
+      <p class="lede">{meta.Hero}</p>
+      <p class="intro">{meta.Lede}</p>
+    </div>
+  </section>
+  <article class="wrap body stack">
+    {groups.map((g) => (
+      <section class="group stack">
+        <h2>{g.h}</h2>
+        {g.qs.map((e) => (
+          <div class="qa">
+            <h3>{e.q}</h3>
+            <p set:html={html(e.html)} />
+          </div>
+        ))}
+        <p class="ask"><a class="btn primary" href="/talk-to-an-engineer/">Talk to an engineer</a></p>
+      </section>
+    ))}
+  </article>
+</Base>
+
+<style>
+  .page-hero { padding-block: clamp(var(--hl-s7), 7vw, var(--hl-s9)) var(--hl-s6); }
+  .body { max-width: 860px; padding-bottom: var(--hl-s8); }
+  .group { margin-top: var(--hl-s6); }
+  .group h2 { font-size: var(--hl-fs-xl); }
+  .qa { border-bottom: 1px solid var(--hl-border); padding-block: var(--hl-s3); }
+  .qa h3 { font-size: var(--hl-fs-lg); }
+  .qa p { margin-top: var(--hl-s2); }
+  .intro { color: var(--hl-ink-soft); }
+  .ask { margin-top: var(--hl-s4); }
+</style>
