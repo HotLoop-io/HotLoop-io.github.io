@@ -8,7 +8,7 @@ export const GLASS_SECTIONS = [
       "A screen that colors everything hides the alarm. The Glass high-performance view draws ISA-101-style grey pages: grey equipment and pipes, a darker fill for running, and color only on what is in alarm or painted by a rule. Your team sees the problem the moment it appears. That is ISA-101 HMI styling, built into the screen you already have."
     ],
     "cta": {
-      "text": "Start free and switch a screen to the high-performance view.",
+      "text": "Build your first Glass screen",
       "href": "https://docs.hotloop.io/iot/install/"
     }
   },
@@ -18,7 +18,7 @@ export const GLASS_SECTIONS = [
       "Glass is web-based HMI software, so every screen is a URL. You build it from cards: gauges, numbers, trends, entity lists, write buttons, script and recipe buttons, alarm lists, cameras and a floor plan. Hand a screen to the roles that need it, or bind it to one physical display. A screen travels as a file, so you export it from one install and import it into the next. Browser-based HMI means no client to install and no download to a PLC for every change."
     ],
     "cta": {
-      "text": "Build your first screen today.",
+      "text": "Build your first Glass screen",
       "href": "https://docs.hotloop.io/iot/install/"
     }
   },

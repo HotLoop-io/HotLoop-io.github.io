@@ -1,0 +1,194 @@
+{
+  "about": {
+    "Grade": 0,
+    "SentenceLength": 1
+  },
+  "cascade": {
+    "Grade": 0,
+    "SentenceLength": 13
+  },
+  "codesys": {
+    "Grade": 0,
+    "SentenceLength": 20
+  },
+  "codesys-webvisu-alternative": {
+    "Grade": 0,
+    "SentenceLength": 12
+  },
+  "edge": {
+    "Grade": 0,
+    "SentenceLength": 34
+  },
+  "edge-relay": {
+    "Grade": 0,
+    "SentenceLength": 20
+  },
+  "features": {
+    "Grade": 0,
+    "SentenceLength": 1
+  },
+  "flow": {
+    "Grade": 0,
+    "SentenceLength": 67
+  },
+  "gateway": {
+    "Grade": 0,
+    "SentenceLength": 60
+  },
+  "glass": {
+    "Grade": 0,
+    "SentenceLength": 17
+  },
+  "home": {
+    "Grade": 0,
+    "SentenceLength": 14
+  },
+  "integrations": {
+    "Grade": 1,
+    "SentenceLength": 11
+  },
+  "integrations/bacnet": {
+    "Grade": 0,
+    "SentenceLength": 5
+  },
+  "integrations/box-health": {
+    "Grade": 0,
+    "SentenceLength": 1
+  },
+  "integrations/codesys": {
+    "Grade": 1,
+    "SentenceLength": 5
+  },
+  "integrations/ethernet-ip": {
+    "Grade": 0,
+    "SentenceLength": 2
+  },
+  "integrations/firmata": {
+    "Grade": 0,
+    "SentenceLength": 1
+  },
+  "integrations/gateway-mode": {
+    "Grade": 1,
+    "SentenceLength": 4
+  },
+  "integrations/http-rest": {
+    "Grade": 1,
+    "SentenceLength": 2
+  },
+  "integrations/modbus": {
+    "Grade": 0,
+    "SentenceLength": 14
+  },
+  "integrations/mqtt-sparkplug": {
+    "Grade": 0,
+    "SentenceLength": 12
+  },
+  "integrations/mtconnect": {
+    "Grade": 1,
+    "SentenceLength": 0
+  },
+  "integrations/onvif": {
+    "Grade": 1,
+    "SentenceLength": 1
+  },
+  "integrations/opc-ua": {
+    "Grade": 0,
+    "SentenceLength": 6
+  },
+  "integrations/opcua-pubsub": {
+    "Grade": 0,
+    "SentenceLength": 6
+  },
+  "integrations/s7comm": {
+    "Grade": 0,
+    "SentenceLength": 4
+  },
+  "integrations/shelly": {
+    "Grade": 0,
+    "SentenceLength": 1
+  },
+  "integrations/snmp": {
+    "Grade": 0,
+    "SentenceLength": 5
+  },
+  "integrations/unifi": {
+    "Grade": 0,
+    "SentenceLength": 4
+  },
+  "integrations/unifi-access": {
+    "Grade": 1,
+    "SentenceLength": 1
+  },
+  "integrations/unifi-protect": {
+    "Grade": 1,
+    "SentenceLength": 3
+  },
+  "iot": {
+    "Grade": 0,
+    "SentenceLength": 59
+  },
+  "labview-alternative": {
+    "Grade": 0,
+    "SentenceLength": 20
+  },
+  "modbus-to-mqtt": {
+    "Grade": 0,
+    "SentenceLength": 14
+  },
+  "node-red-alternative": {
+    "Grade": 0,
+    "SentenceLength": 14
+  },
+  "opc-ua-gateway": {
+    "Grade": 0,
+    "SentenceLength": 14
+  },
+  "products": {
+    "Grade": 0,
+    "SentenceLength": 6
+  },
+  "releases": {
+    "Grade": 0,
+    "SentenceLength": 669
+  },
+  "releases/cascade": {
+    "Grade": 0,
+    "SentenceLength": 94
+  },
+  "releases/codesys": {
+    "Grade": 1,
+    "SentenceLength": 54
+  },
+  "releases/core": {
+    "Grade": 1,
+    "SentenceLength": 236
+  },
+  "releases/flow": {
+    "Grade": 0,
+    "SentenceLength": 298
+  },
+  "releases/gateway": {
+    "Grade": 1,
+    "SentenceLength": 0
+  },
+  "releases/transmitter": {
+    "Grade": 1,
+    "SentenceLength": 29
+  },
+  "scada-alternative": {
+    "Grade": 0,
+    "SentenceLength": 25
+  },
+  "transmitter": {
+    "Grade": 0,
+    "SentenceLength": 14
+  },
+  "unifi": {
+    "Grade": 0,
+    "SentenceLength": 21
+  },
+  "unified-namespace": {
+    "Grade": 0,
+    "SentenceLength": 10
+  }
+}
