@@ -24,6 +24,10 @@ Node 22.12 or newer is required, and `.nvmrc` pins the version CI uses.
 
 `astro build` fails if a protocol claims to be verified live and names nothing it was verified against, if one claims decode-tested and does not say what is unverified, or if a Flow node is anything short of full compatibility and does not say what is different. The site cannot claim more than the repositories behind it do.
 
+## Sales-voice gate
+
+`node scripts/voice-gate.mjs dist` runs every English page's copy through the sales-voice rules in `sales-voice-gate/vale-gate` (Vale, pinned in the script and fetched on first run) as the last step of the build. A hedge on our claims, a dead CTA, a disclaimer, "aligned" on a standard, a banned word, Raspberry Pi in HotLoop copy or a speed claim buyers argue with fails the build. The reading rules (grade 8, sentences of 20 words) are a ratchet against `sales-voice-gate/baseline.json`: a page may go down and never up. After a copy change that lowers a count, `node scripts/voice-gate.mjs dist --write-baseline` records the new floor.
+
 ## Writing
 
 No em-dashes as connectors, Oxford commas, American spelling. The reasoning is in the [brand standard](https://github.com/HotLoop-io/HotLoop-io/blob/main/brand/BRAND.md).

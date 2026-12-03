@@ -5,7 +5,7 @@ const EMAIL = 'info@hotloop.ai';
 ---
 
 <Base
-  title="Talk to a HotLoop engineer"
+  title="Talk to an Engineer About Your PLC Data | HotLoop"
   description="Ask about HotLoop or get help with an install. Tell us what you run and a person who builds HotLoop answers by email."
   ogAlt="Talk to a HotLoop engineer."
 >
@@ -14,6 +14,7 @@ const EMAIL = 'info@hotloop.ai';
       <span class="label">Support</span>
       <h1>Talk to an engineer</h1>
       <p class="lede">A question or a stuck install. Write it down, we file it with support, and a person who works on HotLoop answers by email.</p>
+      <p class="lede">HotLoop runs in production at Shepherd Boy Farms, DayGlo and Trane Technologies.</p>
     </div>
   </section>
   <section class="wrap body stack">
@@ -22,6 +23,7 @@ const EMAIL = 'info@hotloop.ai';
       kind="support"
       fallback={EMAIL}
       button="Talk to an engineer"
+      phoneRequired
       messageLabel="What do you need help with? *"
       messagePlaceholder="What you run, what you are trying to do, and what you see instead."
       kinds={[

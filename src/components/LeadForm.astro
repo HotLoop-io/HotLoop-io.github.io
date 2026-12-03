@@ -5,8 +5,8 @@
 // Request to Thoth flow makes the requester and the ticket in Thoth (help.fireballz.ai), where support answers by email. `source` names the
 // site so the lead lands sorted. Each is its own lead event, quote_request (a quote also sends generate_lead) and support_request.
 // Without JavaScript the plain post is refused, so the address beside the form is the way in.
-interface Props { source: string; kind: 'quote' | 'support'; kinds: { value: string; label: string }[]; button: string; fallback: string; messageLabel?: string; messagePlaceholder?: string; }
-const { source, kind, kinds, button, fallback, messageLabel = 'Tell us about it *', messagePlaceholder = 'What you run, what has to work, and when.' } = Astro.props;
+interface Props { source: string; kind: 'quote' | 'support'; kinds: { value: string; label: string }[]; button: string; fallback: string; messageLabel?: string; messagePlaceholder?: string; phoneRequired?: boolean; }
+const { source, kind, kinds, button, fallback, messageLabel = 'Tell us about it *', messagePlaceholder = 'What you run, what has to work, and when.', phoneRequired = false } = Astro.props;
 const CASCADE = 'https://flows.fireballz.ai/hook';
 const FLOW = {
   quote: `${CASCADE}/01a21e13-3cfc-7e71-b336-2acf0d5a7c29/quote-request`,
@@ -21,6 +21,7 @@ const CHALLENGE = `${CASCADE}/01a199f8-6eff-7e78-ad13-47f40f2fc025/altcha-challe
   <div class="lf-field"><label for="lf-name">Name *</label><input type="text" id="lf-name" name="name" required autocomplete="name" /></div>
   <div class="lf-field"><label for="lf-email">Work email *</label><input type="email" id="lf-email" name="email" required autocomplete="email" /></div>
   <div class="lf-field"><label for="lf-company">Company *</label><input type="text" id="lf-company" name="company" required autocomplete="organization" /></div>
+  {phoneRequired && <div class="lf-field"><label for="lf-phone">Phone *</label><input type="tel" id="lf-phone" name="phone" required autocomplete="tel" inputmode="tel" /></div>}
   <div class="lf-field"><label for="lf-kind">What do you need? *</label>
     <select id="lf-kind" name="kind" required>
       <option value="" disabled selected>Choose one</option>
@@ -106,8 +107,10 @@ const CHALLENGE = `${CASCADE}/01a199f8-6eff-7e78-ad13-47f40f2fc025/altcha-challe
     form.addEventListener('submit', async (e) => {
       e.preventDefault();
       if (f('lf-website').value) return;
-      const v = { name: f('lf-name').value.trim(), email: f('lf-email').value.trim(), company: f('lf-company').value.trim(), kind: f('lf-kind').value, message: f('lf-message').value.trim() };
+      const phoneEl = document.getElementById('lf-phone') as HTMLInputElement | null;
+      const v = { name: f('lf-name').value.trim(), email: f('lf-email').value.trim(), company: f('lf-company').value.trim(), kind: f('lf-kind').value, message: f('lf-message').value.trim(), phone: phoneEl ? phoneEl.value.trim() : '' };
       const ids: [string, string][] = [['lf-name', v.name], ['lf-email', v.email], ['lf-company', v.company], ['lf-kind', v.kind], ['lf-message', v.message]];
+      if (phoneEl) ids.splice(3, 0, ['lf-phone', v.phone]);
       let first: string | null = null;
       for (const [id, val] of ids) { bad(id, !val); if (!val && !first) first = id; }
       if (first) { f(first).focus(); return; }
@@ -117,7 +120,7 @@ const CHALLENGE = `${CASCADE}/01a199f8-6eff-7e78-ad13-47f40f2fc025/altcha-challe
       if (!altcha) { fail(); return; }
       fetch(form.action, {
         method: 'POST', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ full_name: v.name, work_email: v.email, company: v.company, topic: v.kind, message: `[${form.dataset.source}] ${v.message}`, site: 'hotloop.io', website: f('lf-website').value, altcha }),
+        body: JSON.stringify({ full_name: v.name, work_email: v.email, company: v.company, topic: v.kind, ...(phoneEl ? { phone: v.phone } : {}), message: `[${form.dataset.source}] ${v.message}`, site: 'hotloop.io', website: f('lf-website').value, altcha }),
       }).then((r) => {
         if (!r.ok) throw new Error('server');
         const done = document.createElement('div');
