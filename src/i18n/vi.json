@@ -1260,7 +1260,7 @@
   "ft.mqtt-discovery.n": "Khám phá MQTT",
   "ft.mqtt-discovery.d": "Các thiết bị ESPHome, Zigbee2MQTT, Tasmota và Shelly tự xuất hiện, ở dạng chỉ đọc. Không có gì được kích hoạt cho đến khi một người chấp nhận thiết bị và kích hoạt từng điểm, nên một thiết bị tự báo danh không bao giờ giành được quyền bật tắt một rơ le.",
   "ft.network-discovery.n": "Khám phá mạng",
-  "ft.network-discovery.d": "HotLoop lắng nghe các thiết bị tự báo danh trên mạng và liệt kê từng cái là gì cùng cách HotLoop có thể nói chuyện với nó. Việc thăm dò chủ động vẫn tắt cho đến khi bạn nêu tên một mạng, vì một lần quét cổng từng làm sập PLC. Không có gì tự được thêm vào.",
+  "ft.network-discovery.d": "HotLoop lắng nghe các thiết bị tự báo danh trên mạng. HotLoop liệt kê từng thiết bị là gì và cách HotLoop nói chuyện với nó. Việc thăm dò chủ động bắt đầu trên mạng bạn nêu tên, và bạn phê duyệt từng thiết bị trước khi HotLoop thêm vào.",
   "ft.broker-logins-with-rules.n": "Đăng nhập broker có quy tắc",
   "ft.broker-logins-with-rules.d": "Tài khoản của một ổ cắm mười hai đô không thể xuất bản lên topic lệnh của nồi hơi. Tài khoản mang các quy tắc xuất bản và đăng ký, được kiểm tra ở mỗi thông điệp.",
   "ft.historian-targets.n": "Đích của historian",

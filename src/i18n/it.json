@@ -1260,7 +1260,7 @@
   "ft.mqtt-discovery.n": "Rilevamento MQTT",
   "ft.mqtt-discovery.d": "I dispositivi ESPHome, Zigbee2MQTT, Tasmota e Shelly compaiono da soli, in sola lettura. Nulla viene armato finché una persona non accetta il dispositivo e arma ogni punto, così un dispositivo che si annuncia non guadagna mai il diritto di far scattare un relè.",
   "ft.network-discovery.n": "Rilevamento di rete",
-  "ft.network-discovery.d": "HotLoop ascolta i dispositivi che si annunciano sulla rete ed elenca che cos'è ciascuno e come HotLoop potrebbe parlarci. Il sondaggio attivo resta disattivato finché non indichi una rete, perché una scansione di porte ha già mandato in tilt dei PLC. Nulla viene aggiunto da solo.",
+  "ft.network-discovery.d": "HotLoop ascolta i dispositivi che si annunciano sulla rete. Elenca che cos'è ciascuno e come HotLoop gli parla. Il sondaggio attivo parte sulla rete che indichi, e approvi ogni dispositivo prima che HotLoop lo aggiunga.",
   "ft.broker-logins-with-rules.n": "Accessi del broker con regole",
   "ft.broker-logins-with-rules.d": "L'accesso di una presa da dodici dollari non può pubblicare sul topic dei comandi della caldaia. Gli accessi portano regole di pubblicazione e sottoscrizione, controllate a ogni messaggio.",
   "ft.historian-targets.n": "Destinazioni dello storico",

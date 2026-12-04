@@ -1260,7 +1260,7 @@
   "ft.mqtt-discovery.n": "Découverte MQTT",
   "ft.mqtt-discovery.d": "Les appareils ESPHome, Zigbee2MQTT, Tasmota et Shelly apparaissent d'eux-mêmes, en lecture seule. Rien n'est armé tant qu'une personne n'a pas accepté l'appareil et armé chaque point, si bien qu'un appareil qui s'annonce ne gagne jamais le droit de basculer un relais.",
   "ft.network-discovery.n": "Découverte réseau",
-  "ft.network-discovery.d": "HotLoop écoute les appareils qui s'annoncent sur le réseau et liste ce qu'est chacun et comment HotLoop pourrait lui parler. L'exploration active reste coupée tant que vous ne nommez pas un réseau, car un balayage de ports a déjà fait tomber des automates. Rien n'est ajouté tout seul.",
+  "ft.network-discovery.d": "HotLoop écoute les appareils qui s'annoncent sur le réseau. Il liste ce qu'est chacun et comment HotLoop lui parle. L'exploration active démarre sur le réseau que vous nommez, et vous approuvez chaque appareil avant que HotLoop l'ajoute.",
   "ft.broker-logins-with-rules.n": "Connexions du broker avec règles",
   "ft.broker-logins-with-rules.d": "La connexion d'une prise à douze dollars ne peut pas publier sur le sujet de commande de la chaudière. Les connexions portent des règles de publication et d'abonnement, vérifiées à chaque message.",
   "ft.historian-targets.n": "Cibles de l'historien",

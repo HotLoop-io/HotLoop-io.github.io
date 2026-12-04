@@ -1260,7 +1260,7 @@
   "ft.mqtt-discovery.n": "MQTT discovery",
   "ft.mqtt-discovery.d": "ESPHome, Zigbee2MQTT, Tasmota, and Shelly devices show up on their own, as read-only. Nothing is armed until a person accepts the device and arms each point, so a device announcing itself never earns the right to flip a relay.",
   "ft.network-discovery.n": "Network discovery",
-  "ft.network-discovery.d": "HotLoop listens for devices announcing themselves on the network and lists what each one is and how HotLoop could talk to it. Active probing stays off until you name a network, because a port sweep has knocked over PLCs. Nothing is added by itself.",
+  "ft.network-discovery.d": "HotLoop listens for devices announcing themselves on the network. It lists what each one is and how HotLoop talks to it. Active probing starts on the network you name, and you approve every device before HotLoop adds it.",
   "ft.broker-logins-with-rules.n": "Broker logins with rules",
   "ft.broker-logins-with-rules.d": "A twelve dollar plug's login can't publish to the boiler's command topic. Logins carry publish and subscribe rules, checked on every message.",
   "ft.historian-targets.n": "Historian targets",
