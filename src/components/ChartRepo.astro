@@ -1,0 +1,47 @@
+---
+// The page a person lands on at a Helm chart repository's address (hotloop.io/hotloop/ and its siblings). The address itself
+// answers as a Helm repository (nginx proxies index.yaml and the chart files there), and a browser pointed at the bare address
+// used to get a 404. This page answers that one address for people, with the command that adds the repository.
+// It is out of the sitemap: the address is for helm, and the product pages are what search should find.
+import Base from '../layouts/Base.astro';
+
+interface Props {
+  repo: string;
+  product: string;
+  productHref: string;
+  charts: string[];
+}
+const { repo, product, productHref, charts } = Astro.props;
+const url = `https://hotloop.io/${repo}`;
+---
+
+<Base
+  title={`${product} Helm repository`}
+  description={`Add the ${product} Helm repository and install the chart with one command. Charts are versioned with each release and update themselves.`}
+  ogImage="/og/home.png"
+  ogAlt={`${product} Helm repository`}
+>
+  <section class="wrap stack repo">
+    <span class="label">Helm repository</span>
+    <h1>{product} charts, one command away</h1>
+    <p class="lede">This address is the {product} Helm repository. Add it once, and every release is a chart you can install.</p>
+    <pre><code>helm repo add {repo} {url}
+helm repo update
+helm install {charts[0]} {repo}/{charts[0]}</code></pre>
+    {charts.length > 1 && (
+      <>
+        <h2>Charts in this repository</h2>
+        <ul>{charts.map((c) => <li><code>{c}</code></li>)}</ul>
+      </>
+    )}
+    <div class="cluster">
+      <a class="btn primary" href={productHref}>See {product}</a>
+      <a class="btn" href="/releases/">Release notes</a>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .repo { padding-block: clamp(var(--hl-s7), 7vw, var(--hl-s9)); max-width: 860px; }
+  pre { overflow-x: auto; }
+</style>
