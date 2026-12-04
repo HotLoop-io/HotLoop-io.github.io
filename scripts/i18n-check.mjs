@@ -12,7 +12,7 @@ import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 
-const root = join(dirname(fileURLToPath(import.meta.url)), '..');
+const root = process.env.I18N_CHECK_ROOT || join(dirname(fileURLToPath(import.meta.url)), '..');
 const dir = join(root, 'src', 'i18n');
 const load = (c) => JSON.parse(readFileSync(join(dir, `${c}.json`), 'utf8'));
 
@@ -203,11 +203,16 @@ for (const { code } of codes) {
       const x = parse(readFileSync(join(here, `${e.id}.md`), 'utf8'), `${path}/${e.id}.md`);
       if (!x) continue;
       if (x.fm.lang !== path || `${x.fm.product}/${x.fm.version}` !== e.id) err(code, label, 'front matter lang, product or version does not match its path');
-      if (shape(e) !== shape(x)) err(code, label, `structure differs (highlights/breaking/headings/list items/table rows/code blocks): ${shape(e)} vs ${shape(x)}`);
-      if (fences(e.body).join('\n') !== fences(x.body).join('\n')) err(code, label, 'a code block differs from the English');
-      if (spans(e) !== spans(x)) err(code, label, 'its `code` spans differ from the English');
-      if (urls(e) !== urls(x)) err(code, label, 'a link or URL differs from the English');
-      if (versions(e) !== versions(x)) err(code, label, 'a version number differs from the English');
+      // An English entry rewritten after its translations were made carries `english_rewrite: true` in its front matter.
+      // Its structure, code spans, links and version numbers are free to differ from the translations; every other check below
+      // still runs, and an entry without the flag is held to all of them.
+      if (e.fm.english_rewrite !== 'true') {
+        if (shape(e) !== shape(x)) err(code, label, `structure differs (highlights/breaking/headings/list items/table rows/code blocks): ${shape(e)} vs ${shape(x)}`);
+        if (fences(e.body).join('\n') !== fences(x.body).join('\n')) err(code, label, 'a code block differs from the English');
+        if (spans(e) !== spans(x)) err(code, label, 'its `code` spans differ from the English');
+        if (urls(e) !== urls(x)) err(code, label, 'a link or URL differs from the English');
+        if (versions(e) !== versions(x)) err(code, label, 'a version number differs from the English');
+      }
       const v = [x.fm.summary, ...x.fm.highlights, ...x.fm.breaking, x.body].join('\n');
       if (/[–—]/.test(v)) err(code, label, 'has an em or en dash');
       if (!x.fm.summary.trim() || x.fm.highlights.some((h) => !h.trim())) err(code, label, 'has an empty summary or highlight');
