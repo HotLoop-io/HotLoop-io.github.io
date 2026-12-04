@@ -149,7 +149,7 @@
   },
   "releases": {
     "Grade": 0,
-    "SentenceLength": 669
+    "SentenceLength": 670
   },
   "releases/cascade": {
     "Grade": 0,
@@ -160,8 +160,8 @@
     "SentenceLength": 54
   },
   "releases/core": {
-    "Grade": 1,
-    "SentenceLength": 236
+    "Grade": 0,
+    "SentenceLength": 237
   },
   "releases/flow": {
     "Grade": 0,
