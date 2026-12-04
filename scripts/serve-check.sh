@@ -63,6 +63,13 @@ if [ -n "${WWW_BASE:-}" ]; then
   [ "$code" = 301 ] && [ "$loc" = "https://hotloop.io/releases/core/?a=b" ] && ok || bad "www forward: $code $loc"
 fi
 
+# 4b. a chart repository's bare address is a page for people, with the add command (helm reads index.yaml under it)
+for r in hotloop hotloop-flow hotloop-cascade hotloop-codesys; do
+  code=$(c -o /tmp/serve-check-repo.$$ -w '%{http_code}' "$@" "$base/$r/")
+  [ "$code" = 200 ] && grep -q "helm repo add $r https://hotloop.io/$r" /tmp/serve-check-repo.$$ && ok || bad "/$r/ -> $code (want the chart repository page)"
+done
+rm -f /tmp/serve-check-repo.$$
+
 # 5. an unknown path is a real 404 with the branded page
 code=$(c -o /tmp/serve-check-404.$$ -w '%{http_code}' "$@" "$base/no-such-page-$$/")
 [ "$code" = 404 ] && grep -q 'Page not found' /tmp/serve-check-404.$$ && ok || bad "unknown path -> $code"
