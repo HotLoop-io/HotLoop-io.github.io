@@ -84,6 +84,9 @@ const releases = defineCollection({
     summary: z.string().min(20),
     highlights: z.array(z.string()).min(1),
     breaking: z.array(z.string()).default([]),
+    // Set on an English entry rewritten after its translations were made: i18n-check then skips the structure, code span,
+    // link and version comparisons for that entry. The page never shows it.
+    english_rewrite: z.boolean().optional(),
   }),
 });
 
