@@ -1260,7 +1260,7 @@
   "ft.mqtt-discovery.n": "MQTT 发现",
   "ft.mqtt-discovery.d": "ESPHome、Zigbee2MQTT、Tasmota 和 Shelly 设备会自己出现，且为只读。在有人接受设备并启用每个点之前，不会启用任何东西，所以自报家门的设备永远得不到切换继电器的权利。",
   "ft.network-discovery.n": "网络发现",
-  "ft.network-discovery.d": "HotLoop 监听在网络上自报家门的设备，并列出每个设备是什么、HotLoop 可以怎样与它通信。在您指定一个网络之前，主动探测保持关闭，因为端口扫描曾经让 PLC 宕机。不会自动添加任何东西。",
+  "ft.network-discovery.d": "HotLoop 监听在网络上自报家门的设备。它列出每个设备是什么、HotLoop 怎样与它通信。主动探测从您指定的网络开始，每个设备在 HotLoop 添加之前都由您批准。",
   "ft.broker-logins-with-rules.n": "带规则的代理登录",
   "ft.broker-logins-with-rules.d": "一个十二美元的插座的登录，无法向锅炉的命令主题发布。登录带有发布和订阅规则，每条消息都会检查。",
   "ft.historian-targets.n": "历史库目标",

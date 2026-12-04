@@ -1260,7 +1260,7 @@
   "ft.mqtt-discovery.n": "Descubrimiento MQTT",
   "ft.mqtt-discovery.d": "Los dispositivos ESPHome, Zigbee2MQTT, Tasmota y Shelly aparecen solos, como de solo lectura. Nada se arma hasta que una persona acepta el dispositivo y arma cada punto, así que un dispositivo que se anuncia nunca gana el derecho a accionar un relé.",
   "ft.network-discovery.n": "Descubrimiento de red",
-  "ft.network-discovery.d": "HotLoop escucha a los dispositivos que se anuncian en la red y lista qué es cada uno y cómo podría hablar HotLoop con él. El sondeo activo sigue desactivado hasta que usted nombre una red, porque un barrido de puertos ha tumbado PLC. Nada se añade solo.",
+  "ft.network-discovery.d": "HotLoop escucha a los dispositivos que se anuncian en la red. Lista qué es cada uno y cómo habla HotLoop con él. El sondeo activo empieza en la red que usted nombre, y usted aprueba cada dispositivo antes de que HotLoop lo añada.",
   "ft.broker-logins-with-rules.n": "Inicios de sesión del broker con reglas",
   "ft.broker-logins-with-rules.d": "El inicio de sesión de un enchufe de doce dólares no puede publicar en el tema de órdenes de la caldera. Los inicios de sesión llevan reglas de publicación y suscripción, comprobadas en cada mensaje.",
   "ft.historian-targets.n": "Destinos del historiador",

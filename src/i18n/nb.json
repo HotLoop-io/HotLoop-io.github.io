@@ -1260,7 +1260,7 @@
   "ft.mqtt-discovery.n": "MQTT-oppdagelse",
   "ft.mqtt-discovery.d": "ESPHome-, Zigbee2MQTT-, Tasmota- og Shelly-enheter dukker opp av seg selv, som skrivebeskyttede. Ingenting armeres før et menneske godtar enheten og armerer hvert punkt, så en enhet som melder seg selv aldri tjener retten til å slå om et relé.",
   "ft.network-discovery.n": "Nettverksoppdagelse",
-  "ft.network-discovery.d": "HotLoop lytter etter enheter som melder seg på nettverket og lister hva hver enkelt er og hvordan HotLoop kan snakke med den. Aktiv sondering forblir av til du navngir et nettverk, fordi en portskanning har veltet PLS-er. Ingenting legges til av seg selv.",
+  "ft.network-discovery.d": "HotLoop lytter etter enheter som melder seg på nettverket. Det lister hva hver enkelt er og hvordan HotLoop snakker med den. Aktiv sondering starter på nettverket du navngir, og du godkjenner hver enhet før HotLoop legger den til.",
   "ft.broker-logins-with-rules.n": "Brokerinnlogginger med regler",
   "ft.broker-logins-with-rules.d": "Innloggingen til en plugg til tolv dollar kan ikke publisere til kommando-topicen til kjelen. Innlogginger bærer publiserings- og abonnementsregler, kontrollert på hver melding.",
   "ft.historian-targets.n": "Historian-mål",

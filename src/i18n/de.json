@@ -1260,7 +1260,7 @@
   "ft.mqtt-discovery.n": "MQTT-Erkennung",
   "ft.mqtt-discovery.d": "ESPHome-, Zigbee2MQTT-, Tasmota- und Shelly-Geräte tauchen von selbst auf, schreibgeschützt. Nichts wird scharfgestellt, bis eine Person das Gerät annimmt und jeden Punkt scharfstellt, sodass ein Gerät, das sich selbst ankündigt, nie das Recht erwirbt, ein Relais umzulegen.",
   "ft.network-discovery.n": "Netzwerkerkennung",
-  "ft.network-discovery.d": "HotLoop hört auf Geräte, die sich im Netz ankündigen, und listet, was jedes ist und wie HotLoop mit ihm sprechen könnte. Aktives Abtasten bleibt aus, bis Sie ein Netz nennen, denn ein Portscan hat schon SPSen umgeworfen. Nichts wird von selbst hinzugefügt.",
+  "ft.network-discovery.d": "HotLoop hört auf Geräte, die sich im Netz ankündigen. Es listet, was jedes ist und wie HotLoop mit ihm spricht. Aktives Abtasten startet in dem Netz, das Sie nennen, und Sie genehmigen jedes Gerät, bevor HotLoop es hinzufügt.",
   "ft.broker-logins-with-rules.n": "Broker-Anmeldungen mit Regeln",
   "ft.broker-logins-with-rules.d": "Die Anmeldung eines Zwölf-Dollar-Steckers kann nicht auf das Befehls-Topic des Heizkessels veröffentlichen. Anmeldungen tragen Veröffentlichen- und Abonnieren-Regeln, bei jeder Nachricht geprüft.",
   "ft.historian-targets.n": "Historian-Ziele",
