@@ -1,7 +1,9 @@
 // English-only search copy: titles, descriptions and a few headings written around the words people
 // type. Translations keep their own catalogs, so nothing here changes a key in any other language.
 export const EN_SEO: Record<string, string> = {
-  'edge.title': 'Edge HMI | HotLoop',
+  'edge.title': 'Edge HMI on a box by the machine | HotLoop',
+  'mq.title': 'Modbus to MQTT, no license per connection | HotLoop',
+  'un.title': 'Unified namespace for the protocols you run | HotLoop',
   'edge.h1': 'Edge HMI on any low-cost box next to a machine',
   'gw.title': 'PLC Gateway, PLC Historian and MQTT Historian | HotLoop Gateway',
   'gw.desc': 'PLC historian and MQTT historian in one box, with ISA-18.2 alarm management and a PLC gateway. Eighteen native drivers. Free to use.',
