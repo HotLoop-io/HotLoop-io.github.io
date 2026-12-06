@@ -33,7 +33,7 @@ const description = seo ? tx(seo.description) : fit(summary);
 
 // "Everything else" is not a useful page title, so the gateway-mode page says what it covers.
 const title = seo
-  ? tx(seo.title)
+  ? (!other && p.enTitle ? p.enTitle : tx(seo.title))
   : entry.id === 'gateway-mode'
     ? t('int.pTitleGm')
     : t('int.pTitle', { name: p.name });
@@ -55,7 +55,7 @@ const breadcrumbs = {
     <div class="wrap stack">
       <p class="crumb"><a href={to('/integrations/')}>{t('int.crumb')}</a> <span aria-hidden="true">/</span> {p.name}</p>
       <div class="cluster">
-        <h1>{seo ? tx(seo.h1) : p.name}</h1>
+        <h1>{seo ? tx(seo.h1) : !other && p.h1 ? p.h1 : p.name}</h1>
         {p.verification === 'gateway-mode' && <span class="chip info">{t(`t.${p.verification}.label`)}</span>}
       </div>
       <p class="lede">{summary}</p>

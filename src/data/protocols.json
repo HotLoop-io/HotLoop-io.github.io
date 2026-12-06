@@ -379,7 +379,8 @@
           "href": "https://docs.hotloop.io/iot/install/"
         }
       ]
-    }
+    },
+    "enTitle": "EtherNet/IP gateway into one stream | HotLoop"
   },
   {
     "id": "s7comm",
@@ -541,7 +542,8 @@
       "There is no default community, because \"public\" is how a plant's switches get read by whoever asks. The community and the v3 passphrases are stored encrypted like every other device secret.",
       "Counters report what the agent sent, and uptime is scaled to seconds for you. An object the agent does not have is a bad reading with the reason, and the others in the same request still read.",
       "Point HotLoop at a device and it asks what it needs, looks at the real device, and keeps the points you choose, with nothing armed."
-    ]
+    ],
+    "h1": "Get SNMP device data into HotLoop"
   },
   {
     "id": "bacnet",
@@ -596,7 +598,8 @@
       "CODESYS documents one way for a third party to read a controller's variables, and it is the runtime's own OPC UA server, so that is what this driver uses. Nothing is installed in your PLC project beyond the Symbol Configuration.",
       "Discovery lists what the application exports, with the types and the access the programmer gave them, and walks into arrays and structures.",
       "A restart or a download drops the session. Every tag reads bad with the reason, and HotLoop reconnects by itself and reads the symbols as they are now. Requests are shaped to the limits the runtime publishes."
-    ]
+    ],
+    "h1": "Get CODESYS data into HotLoop without a new project"
   },
   {
     "id": "opcua-pubsub",
@@ -667,7 +670,8 @@
           "href": "https://docs.hotloop.io/iot/install/"
         }
       ]
-    }
+    },
+    "enTitle": "OPC UA PubSub into your namespace | HotLoop"
   },
   {
     "id": "shelly",
@@ -691,7 +695,8 @@
       "Add a Shelly by its address and HotLoop reads every component it reports, over Gen1 HTTP or Gen2 and later RPC and websocket, and files a button press in the logbook. Tags start read-only until you arm them, so a relay switches only when you say so."
     ],
     "notVerifiedNote": "",
-    "notVerifiedHeading": ""
+    "notVerifiedHeading": "",
+    "h1": "Get Shelly device data into HotLoop"
   },
   {
     "id": "firmata",
@@ -714,7 +719,8 @@
       "Every digital pin and analog input becomes a tag, and the tag's address says what the pin does: input, pull-up, output, PWM, servo, or an I2C device. A pin you do not mention is never touched."
     ],
     "notVerifiedNote": "",
-    "notVerifiedHeading": ""
+    "notVerifiedHeading": "",
+    "h1": "Get Firmata device data into HotLoop"
   },
   {
     "id": "onvif",
@@ -738,7 +744,8 @@
       "HotLoop reads each profile's encoder, resolution, stream address and snapshot address, adds pan, tilt and zoom status for PTZ cameras, and turns camera events into tags with every change in the logbook. Move, go to a preset, stop and go home are commands you arm."
     ],
     "notVerifiedNote": "",
-    "notVerifiedHeading": ""
+    "notVerifiedHeading": "",
+    "h1": "Get ONVIF camera data into HotLoop"
   },
   {
     "id": "unifi-protect",

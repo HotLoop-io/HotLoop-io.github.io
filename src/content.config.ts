@@ -36,6 +36,10 @@ const protocols = defineCollection({
         .array(z.object({ expr: z.string(), means: z.string() }))
         .default([]),
       trap: z.string().default(''),
+      // English only: the page heading, for a driver whose heading should state the outcome instead of the protocol's name.
+      h1: z.string().optional(),
+      // English only: the page title, where it should read as the buyer's outcome and the catalogs keep the title they translate.
+      enTitle: z.string().optional(),
       configKeys: z.array(z.string()).default([]),
       body: z.array(z.string()).default([]),
       // English only: the search title, description and H1, a short intro, questions and related links.
