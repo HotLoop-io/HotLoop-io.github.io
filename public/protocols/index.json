@@ -1,0 +1,357 @@
+{
+  "format": "hotloop-protocol-catalogue/1",
+  "signer": "embernet-app-store",
+  "generated": "2026-12-06T19:56:31Z",
+  "entries": [
+    {
+      "id": "anthem-mrx",
+      "version": "1.0.0",
+      "label": "Anthem MRX and AVM receivers",
+      "description": "Anthem MRX and AVM processors and receivers over their IP and RS-232 command set, power, volume in dB, mute and input for the main zone.",
+      "transport": "tcp",
+      "port": 14999,
+      "vectors": 5,
+      "script": false,
+      "file": "bundles/anthem-mrx-1.0.0.json",
+      "sha256": "415faf65affebda211dde8818509dfb09a5c5f4efdfebbdaca9e723ed4fba5df"
+    },
+    {
+      "id": "atlona-matrix",
+      "version": "1.0.0",
+      "label": "Atlona matrix and switchers (Telnet API)",
+      "description": "Atlona HDMI and HDBaseT matrix switchers over the Telnet API on TCP 23 or the master RS-232 port, power, the input routed to each output, and routing. Built from the AT-UHD-PRO3-88M API (16.1.0); other Atlona switchers use the same xXAVxY form, check the model's own API sheet for its range.",
+      "transport": "tcp",
+      "port": 23,
+      "vectors": 9,
+      "script": true,
+      "docs": [
+        "https://ts.atlona.com/pdf/AT-UHD-PRO3-88M_API.pdf"
+      ],
+      "file": "bundles/atlona-matrix-1.0.0.json",
+      "sha256": "df90b6ff142866032a5481b15a84dc0bbf8a1fa5c805bf6dee1cad1ab0e8d1f6"
+    },
+    {
+      "id": "benq-projector-rs232",
+      "version": "1.0.0",
+      "label": "BenQ projector (RS-232 or serial adapter)",
+      "description": "BenQ projectors over their RS-232 command set, power, source, mute, volume and lamp hours.",
+      "transport": "serial",
+      "vectors": 6,
+      "script": false,
+      "file": "bundles/benq-projector-rs232-1.0.0.json",
+      "sha256": "03037114f271c4d887ac1e1fa60166897c5e6c3180e7668f1af7c46bf7d9b580"
+    },
+    {
+      "id": "coolmasternet",
+      "version": "1.0.0",
+      "label": "CoolMasterNet (Daikin, Mitsubishi and other VRF through one gateway)",
+      "description": "CoolAutomation's CoolMasterNet gateway over its ASCII command set on port 10102 or RS-232, power, mode, fan speed and setpoint of every indoor unit the gateway holds, one gateway to many units.",
+      "transport": "tcp",
+      "port": 10102,
+      "vectors": 3,
+      "script": false,
+      "docs": [
+        "https://coolautomation.com/products/coolmasternet/"
+      ],
+      "file": "bundles/coolmasternet-1.0.0.json",
+      "sha256": "9114f5669045024ea95dbaddca499f62185dbd6c3a9b25eb4ee00bc3f2041189"
+    },
+    {
+      "id": "denon-avr-telnet",
+      "version": "1.0.0",
+      "label": "Denon AVR (telnet or RS-232)",
+      "description": "Denon AV receivers and the AVR-X line, power, main zone, master volume, mute, input and surround mode, with the events a receiver sends on its own when somebody uses the remote.",
+      "transport": "tcp",
+      "port": 23,
+      "vectors": 11,
+      "script": false,
+      "docs": [
+        "https://assets.denon.com/documentmaster/us/avrx4000_protocol%2810%203%200%29_v03.pdf"
+      ],
+      "file": "bundles/denon-avr-telnet-1.0.0.json",
+      "sha256": "2f9bcc360c850ee9576de805b22e3d51b0c50b42a92b5a3466fa3eacf35a45ef"
+    },
+    {
+      "id": "dsc-it100",
+      "version": "1.0.0",
+      "label": "DSC PowerSeries (IT-100 serial interface)",
+      "description": "DSC PowerSeries panels through the IT-100 interface, zones opening and closing, each partition's ready, armed, alarm and exit and entry delay state, and arm commands. Serial, or through a network serial adapter.",
+      "transport": "serial",
+      "vectors": 8,
+      "script": false,
+      "file": "bundles/dsc-it100-1.0.0.json",
+      "sha256": "d73a3a37f110d420371a5f168202554a2bf8fd52e681f14435f8e2277627780a"
+    },
+    {
+      "id": "elk-m1",
+      "version": "1.0.0",
+      "label": "Elk M1 Gold and EZ8 (ASCII over RS-232 or the network)",
+      "description": "Elk M1 security and automation controls over the ASCII string protocol, the arming status of each area, zone changes as they happen, and arm and disarm. The length and the two digit checksum are done for you, as the protocol's own examples show.",
+      "transport": "serial",
+      "vectors": 5,
+      "script": true,
+      "docs": [
+        "https://elk-manuals.s3.amazonaws.com/ELK-M1_RS232_PROTOCOL.Ver+1.88.pdf"
+      ],
+      "file": "bundles/elk-m1-1.0.0.json",
+      "sha256": "d6546d5eac2261b199e402938ecf6d0ebf377485c9f854ad6cd8f77ab3c3bf8d"
+    },
+    {
+      "id": "epson-escvp21",
+      "version": "1.0.0",
+      "label": "Epson projector (ESC/VP21)",
+      "description": "Epson projectors over ESC/VP21, on RS-232 or through a serial adapter, power, source, mute, lamp hours and error code.",
+      "transport": "serial",
+      "vectors": 9,
+      "script": false,
+      "file": "bundles/epson-escvp21-1.0.0.json",
+      "sha256": "fb5ff2ef486193d71b8e5ebdaaca8814c28ebfbf47c6ba7c00aa58142143a7af"
+    },
+    {
+      "id": "extron-sis",
+      "version": "1.0.0",
+      "label": "Extron switcher (SIS)",
+      "description": "Extron switchers and matrix products over the Simple Instruction Set on RS-232 or telnet, input selection, video and audio mute. Telnet needs the unit's password first when it has one; the device options carry it as password.",
+      "transport": "tcp",
+      "port": 23,
+      "vectors": 7,
+      "script": false,
+      "docs": [
+        "https://media.extron.com/public/download/files/userman/68-2312-01_B_SW_HDMI_UG.pdf"
+      ],
+      "file": "bundles/extron-sis-1.0.0.json",
+      "sha256": "7b4168049eb56dd5b842d9a0b51a4272ba6cc781991bd168361e81197e29c3f5"
+    },
+    {
+      "id": "globalcache-itach",
+      "version": "1.0.0",
+      "label": "Global Cache iTach (relays, IR and serial)",
+      "description": "Global Cache iTach IP2CC, IP2IR and IP2SL units over their TCP API on port 4998, relay state and control, IR sending and the unit's version.",
+      "transport": "tcp",
+      "port": 4998,
+      "vectors": 7,
+      "script": false,
+      "docs": [
+        "https://www.globalcache.com/files/docs/API-iTach.pdf"
+      ],
+      "file": "bundles/globalcache-itach-1.0.0.json",
+      "sha256": "5dcbfc79530bbfbdaa0294b34fb87a4ddd4ca526e59690456c77438bf0d3938c"
+    },
+    {
+      "id": "jandy-aqualink-rs",
+      "version": "1.0.0",
+      "label": "Jandy AquaLink RS pool and spa (RS Serial Adapter)",
+      "description": "Jandy and Zodiac AquaLink RS pool controllers through the AquaLink RS Serial Adapter's own ASCII command set, pool, spa and air temperature, heater setpoints, pump, spa and auxiliary circuits. The adapter speaks to the controller's bus; this speaks to the adapter, serial or through a network serial adapter.",
+      "transport": "serial",
+      "vectors": 8,
+      "script": false,
+      "docs": [
+        "https://www.poolsupplyunlimited.com/Products/Manuals/53002_2017112793554.pdf"
+      ],
+      "file": "bundles/jandy-aqualink-rs-1.0.0.json",
+      "sha256": "9266996ec7196281aa5a589b9655c186a6af9f46280871b0dd1ea8ed107da814"
+    },
+    {
+      "id": "kramer-protocol-3000",
+      "version": "1.0.0",
+      "label": "Kramer switcher (Protocol 3000)",
+      "description": "Kramer matrix switchers and extenders over Protocol 3000 on port 5000 or RS-232, the route of each output, and routing. Machine number 01 by default.",
+      "transport": "tcp",
+      "port": 5000,
+      "vectors": 5,
+      "script": false,
+      "file": "bundles/kramer-protocol-3000-1.0.0.json",
+      "sha256": "cff22718792dba31fa9a492649e498a3d34f8696bdf0d2d96033e5692b171fbf"
+    },
+    {
+      "id": "lg-commercial-display",
+      "version": "1.0.0",
+      "label": "LG commercial display (RS-232C and IP)",
+      "description": "LG commercial and hotel displays over their RS-232C command set, which the network port carries too, power, volume, mute and input. Commands go to Set ID 00, every display on the line.",
+      "transport": "serial",
+      "vectors": 9,
+      "script": true,
+      "file": "bundles/lg-commercial-display-1.0.0.json",
+      "sha256": "09cfc78d9740e4ed82a71683ba9c96a915d15153050f95bce4cc78162538a072"
+    },
+    {
+      "id": "lutron-integration",
+      "version": "1.0.0",
+      "label": "Lutron Integration Protocol (RadioRA 2, HomeWorks QS, Caseta Pro)",
+      "description": "Lutron lighting processors over the Integration Protocol on telnet, dimmer and switch levels by integration id, and keypad button events. The login is the one the processor ships with; give a processor its own and copy this definition to carry it.",
+      "transport": "tcp",
+      "port": 23,
+      "vectors": 6,
+      "script": false,
+      "file": "bundles/lutron-integration-1.0.0.json",
+      "sha256": "d99695d4954a543203c2bc36877a169c84c8d02a3017f8b54bb26aa7da89dafc"
+    },
+    {
+      "id": "marantz-avr-telnet",
+      "version": "1.0.0",
+      "label": "Marantz AVR (telnet or RS-232)",
+      "description": "Marantz AV receivers, which speak the same Sound United command set as Denon, power, main zone, master volume, mute, input and surround mode, with the events a receiver sends on its own.",
+      "transport": "tcp",
+      "port": 23,
+      "vectors": 11,
+      "script": false,
+      "docs": [
+        "https://assets.denon.com/documentmaster/us/avrx4000_protocol%2810%203%200%29_v03.pdf"
+      ],
+      "file": "bundles/marantz-avr-telnet-1.0.0.json",
+      "sha256": "cc14f4e1396bd01be198ec5ad707eeaf8050b2427c6410c23da3915466906a8b"
+    },
+    {
+      "id": "nuvo-grand-concerto",
+      "version": "1.0.0",
+      "label": "Nuvo Grand Concerto and Essentia (multi-zone audio)",
+      "description": "Nuvo Grand Concerto and Essentia G amplifiers over their serial protocol, power, source, volume and mute for each zone, with the changes a keypad makes pushed back. Volume is Nuvo's own scale, 0 loudest to 79 quietest.",
+      "transport": "serial",
+      "vectors": 7,
+      "script": false,
+      "docs": [
+        "https://github.com/sprocket-9/nuvo-serial"
+      ],
+      "file": "bundles/nuvo-grand-concerto-1.0.0.json",
+      "sha256": "d2bfea9bee6b7bcbb799dcb3d7b201231e130191744d9fd548a12a64ac36e9f6"
+    },
+    {
+      "id": "onkyo-eiscp",
+      "version": "1.0.0",
+      "label": "Onkyo, Integra and Pioneer AVR (eISCP)",
+      "description": "Onkyo, Integra and Pioneer receivers over ISCP on the network, power, master volume, mute and input for the main zone. A short script builds and reads the 16 byte eISCP header; everything else is the definition.",
+      "transport": "tcp",
+      "port": 60128,
+      "vectors": 9,
+      "script": true,
+      "docs": [
+        "https://community.symcon.de/uploads/short-url/7mxbIQ7qRIghfbEQrvcrEkU57ad.pdf",
+        "https://en.wikipedia.org/wiki/Integra_Serial_Control_Protocol"
+      ],
+      "file": "bundles/onkyo-eiscp-1.0.0.json",
+      "sha256": "63a8b7365c108289e4e60b6a33d6bf527b4749fa8d9e0c8c1102ebbb3846a858"
+    },
+    {
+      "id": "pentair-intellicenter",
+      "version": "1.0.0",
+      "label": "Pentair IntelliCenter (local API)",
+      "description": "Pentair IntelliCenter pool and spa controllers over their local JSON API on port 6681, body and circuit status and temperatures, and writes. Newline-delimited JSON on a plain socket, with the same driver as the serial protocols.",
+      "transport": "tcp",
+      "port": 6681,
+      "vectors": 4,
+      "script": true,
+      "file": "bundles/pentair-intellicenter-1.0.0.json",
+      "sha256": "509b05f2d09428635bf6f24ae11dbe1f1c427be222efc13c84d5e86f2f70075c"
+    },
+    {
+      "id": "pjlink",
+      "version": "1.0.0",
+      "label": "PJLink projector or display (Class 1 and 2)",
+      "description": "Any projector or display that speaks PJLink, power, input, mute, lamp hours, error status and name. Works with and without the PJLink password; put it in the device options as password.",
+      "transport": "tcp",
+      "port": 4352,
+      "vectors": 11,
+      "script": true,
+      "docs": [
+        "https://pjlink.jbmia.or.jp/english/data_cl2/PJLink_5-1.pdf"
+      ],
+      "file": "bundles/pjlink-1.0.0.json",
+      "sha256": "012b39e36efce1e946f4e9c5798928b0968e045e007555d08a442aa6537285e6"
+    },
+    {
+      "id": "rotel-ascii",
+      "version": "1.0.0",
+      "label": "Rotel amplifiers and receivers (ASCII protocol)",
+      "description": "Rotel integrated amplifiers and receivers over their ASCII control protocol, on the network or RS-232, power, volume, mute and source.",
+      "transport": "tcp",
+      "port": 9590,
+      "vectors": 6,
+      "script": false,
+      "file": "bundles/rotel-ascii-1.0.0.json",
+      "sha256": "d22fece6107d7d096f95e501a823d78b9ae2cc0a6911b8b3cc3499a91fdb351f"
+    },
+    {
+      "id": "russound-rio",
+      "version": "1.0.0",
+      "label": "Russound RIO (multi-zone audio)",
+      "description": "Russound controllers (MCA-C3, C5, MBX and XSource) over RIO on port 9621, power, volume, source and mute for each zone, with the changes a zone makes on its own pushed back.",
+      "transport": "tcp",
+      "port": 9621,
+      "vectors": 7,
+      "script": false,
+      "docs": [
+        "https://russound.com/new-api-documents-now-available/"
+      ],
+      "file": "bundles/russound-rio-1.0.0.json",
+      "sha256": "7dc722ec8a53a0355a4308e88c8d9453afa02922a464a31b7c5b89ecd2682cf9"
+    },
+    {
+      "id": "samsung-mdc",
+      "version": "1.0.0",
+      "label": "Samsung display (MDC)",
+      "description": "Samsung professional displays over Multiple Display Control, power, volume, mute and input, on RS-232 or the network port. The display's Set ID goes in the device options as id (default 254, every display).",
+      "transport": "tcp",
+      "port": 1515,
+      "vectors": 9,
+      "script": true,
+      "file": "bundles/samsung-mdc-1.0.0.json",
+      "sha256": "ae4353b999a4726c23db2c540a3d6a60ccf6cd7e97cd865b01789e45c05d273a"
+    },
+    {
+      "id": "sony-adcp-projector",
+      "version": "1.0.0",
+      "label": "Sony projector (ADCP)",
+      "description": "Sony projectors over ADCP on the network, power, input and mute. The projector must have its network control (ADCP) on, with authentication off or the key set aside.",
+      "transport": "tcp",
+      "port": 53595,
+      "vectors": 6,
+      "script": false,
+      "file": "bundles/sony-adcp-projector-1.0.0.json",
+      "sha256": "0c4bc6a600306b9e8a336e8f30e861f8582899641ae7f75526edee62f46c8ae5"
+    },
+    {
+      "id": "sony-bravia-simple-ip",
+      "version": "1.0.0",
+      "label": "Sony Bravia (Simple IP control)",
+      "description": "Sony Bravia professional and consumer displays over Simple IP control, power, volume, mute and input. Turn Simple IP control on in the display's network settings.",
+      "transport": "tcp",
+      "port": 20060,
+      "vectors": 8,
+      "script": false,
+      "docs": [
+        "https://pro-bravia.sony.net/develop/integrate/ssip/overview/index.html"
+      ],
+      "file": "bundles/sony-bravia-simple-ip-1.0.0.json",
+      "sha256": "338d36e16632a37536a3bf0ea3473a24ebb059bb51b74618aacaebd8ab5c5b70"
+    },
+    {
+      "id": "victron-vedirect",
+      "version": "1.0.0",
+      "label": "Victron VE.Direct (text mode)",
+      "description": "Victron BMV battery monitors, SmartShunts, MPPT solar chargers and Phoenix inverters over a VE.Direct cable on a USB serial adapter, or a serial adapter on the network, battery voltage and current, state of charge, panel power and charge state, the way the device sends them each second. Text mode is a stream the device sends on its own, so there is nothing to write.",
+      "transport": "serial",
+      "vectors": 4,
+      "script": false,
+      "docs": [
+        "https://www.victronenergy.com/upload/documents/VE.Direct-Protocol-3.34.pdf"
+      ],
+      "file": "bundles/victron-vedirect-1.0.0.json",
+      "sha256": "373e3bb03861d08f9fc69a687b44c9036b3383894ee528483d3c53a59b0344da"
+    },
+    {
+      "id": "yamaha-ynca",
+      "version": "1.0.0",
+      "label": "Yamaha AVR (YNCA)",
+      "description": "Yamaha RX-V and RX-A receivers over their YNCA line protocol, power, volume, mute and input for the main zone, with the events the receiver sends when somebody uses the remote.",
+      "transport": "tcp",
+      "port": 50000,
+      "vectors": 8,
+      "script": false,
+      "docs": [
+        "https://github.com/mvdwetering/ynca/blob/master/docs/PROTOCOL.md"
+      ],
+      "file": "bundles/yamaha-ynca-1.0.0.json",
+      "sha256": "6e6ecfac1a844b29f4c1b7b23fce30ec413988c36d33c1bc8290abad8337acb5"
+    }
+  ]
+}
