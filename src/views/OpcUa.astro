@@ -17,10 +17,10 @@ const proof = "Eighteen native drivers, each listed with what it was tested agai
 const cta = { label: 'Install the Gateway', href: 'https://docs.hotloop.io/gateway/install/' };
 const faq = [
     { q: 'Is there an OPC UA to MQTT gateway that also keeps history?', a: 'HotLoop reads devices with native drivers, publishes them to MQTT and Sparkplug B, serves them as OPC UA, and keeps the history, all from one Gateway binary. The Edge Relay is the headless version of the MQTT side for a small box at the machine.' },
-    { q: 'What are the Kepware alternatives for a plant that wants one binary?', a: 'HotLoop Gateway is one of the Kepware alternatives that adds the historian, the alarms, and Safe writes beside the drivers, and it has a free tier for home and lab use. Business use goes through EmberNet, where it is free as well.' },
+    { q: 'What are the Kepware alternatives for a plant that wants one binary?', a: 'HotLoop Gateway is one of the Kepware alternatives that adds the historian, the alarms, and Safe writes beside the drivers, and it has a free tier for home use. Business use goes through EmberNet, where it is free as well.' },
     { q: 'What protocols does HotLoop Gateway speak?', a: 'Eighteen natively: OPC UA, Modbus TCP and RTU, MQTT and Sparkplug B, EtherNet/IP, S7comm, MTConnect, HTTP and REST, CODESYS, BACnet/IP, SNMP, UniFi Network, OPC UA PubSub (UADP), Shelly, Firmata, ONVIF, UniFi Protect, UniFi Access, and Box health. Kafka is available as an output. Each one is listed with what it was tested against.' },
     { q: 'Is HotLoop a Kepware alternative?', a: 'If you use an OPC server to put PLC data in front of SCADA, historians, and MQTT, the Gateway does that job: native drivers on one side, an OPC UA server and MQTT on the other, with the history and the alarms in the same box.' },
-    { q: 'Is there a free OPC UA gateway?', a: 'Home and lab use of HotLoop is free, and so is use by schools, nonprofits, and government bodies. Business use goes through EmberNet, where it is free as well.' },
+    { q: 'Is there a free OPC UA gateway?', a: 'Home use of HotLoop is free, and so is use by schools, nonprofits, and government bodies. Business use goes through EmberNet, where it is free as well.' },
     { q: 'Can I read the source of an OPC UA gateway before I install it?', a: 'HotLoop\'s source is public under the HotLoop Source License Agreement 1.0, so you can read every line that touches your plant.' },
     { q: 'Does the Gateway work with Ignition?', a: 'The OPC UA driver was run against Ignition 8.3.9 in both directions with a user name and password over a secured channel.' },
     { q: 'How does the OPC UA driver read values?', a: 'It subscribes. The server sends a value when it changes, at a rate it can sustain, instead of being asked the same question every scan. If a server refuses a subscription, the driver falls back to batched reads rather than failing the device.' },
@@ -113,7 +113,7 @@ const blocks: ({ h: string } | { p: string } | { head: string[]; rows: string[][
       <a class="btn primary" href={to('/contact/')}>{t('c.quote')}</a>
       <a class="btn" href={to('/talk-to-an-engineer/')}>{t('c.talk')}</a>
     </div>
-    <p class="family">{t('f.family')} <Fragment set:html={txr('<a href="/products/">See every product</a>.')} /> <Fragment set:html={txr('Home and lab use is free, and so is use by schools, nonprofits, and government bodies. <a href="/license/">Read which license applies to you</a>.')} /></p>
+    <p class="family">{t('f.family')} <Fragment set:html={txr('<a href="/products/">See every product</a>.')} /> <Fragment set:html={txr('Home use is free, and so is use by schools, nonprofits, and government bodies. <a href="/license/">Read which license applies to you</a>.')} /></p>
   </article>
 </Base>
 
