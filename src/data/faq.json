@@ -66,8 +66,8 @@
     },
     {
      "q": "Why should I trust it next to my PLCs?",
-     "a": "HotLoop is built to keep running when the network does not, and Fireball provides commercial support, SLAs and warranties. It already runs in production at Shepherd Boy Farms, DayGlo and Trane Technologies. Talk to an engineer.",
-     "html": "HotLoop is built to keep running when the network does not, and Fireball provides commercial support, SLAs and warranties. It already runs in production at Shepherd Boy Farms, DayGlo and Trane Technologies. [[Talk to an engineer|/talk-to-an-engineer/]]."
+     "a": "HotLoop is built to keep running when the network does not, and Fireball provides commercial support, SLAs and warranties. It already runs live production lines. Talk to an engineer.",
+     "html": "HotLoop is built to keep running when the network does not, and Fireball provides commercial support, SLAs and warranties. It already runs [[live production lines|https://fireballindustries.com/case-studies/end-of-line-test-network/]]. [[Talk to an engineer|/talk-to-an-engineer/]]."
     },
     {
      "q": "Is HotLoop included with EmberNet?",

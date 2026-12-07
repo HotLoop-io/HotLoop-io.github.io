@@ -45,7 +45,7 @@ export const GLASS_SECTIONS = [
   {
     "h2": "Free to use, and in production today",
     "body": [
-      "Glass is free HMI software with no license keys. The source is public under the HotLoop Source License Agreement 1.0, home use is free, and business use through EmberNet is free too. HotLoop runs in production at Shepherd Boy Farms, DayGlo and Trane Technologies. Eighteen native drivers feed your screens, and Fireball Industries, HotLoop's commercial partner, provides support, SLAs and warranties."
+      "Glass is free HMI software with no license keys. The source is public under the HotLoop Source License Agreement 1.0, home use is free, and business use through EmberNet is free too. HotLoop already runs <a href=\"https://fireballindustries.com/case-studies/end-of-line-test-network/\">live production lines</a>. Eighteen native drivers feed your screens, and Fireball Industries, HotLoop's commercial partner, provides support, SLAs and warranties."
     ],
     "cta": {
       "text": "Read which license applies to you.",

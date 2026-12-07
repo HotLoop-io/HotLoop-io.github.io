@@ -57,7 +57,7 @@ const fmt = (d: Date) =>
           <li><strong>{t('h.b2h')}</strong> {t('h.b2p')}</li>
           <li><strong>{t('h.b3h')}</strong> {t('h.b3p')}</li>
         </ul>
-        <p class="reason">{t('h.reason')}</p>
+        <p class="reason" set:html={rich('h.reason')} />
         <div class="cluster">
           <a class="btn primary" href={to('/talk-to-an-engineer/')}>{t('h.talk')}</a>
           <a class="btn" href={to('/contact/')}>{t('c.quote')}</a>
@@ -111,13 +111,8 @@ const fmt = (d: Date) =>
     <div class="wrap">
       <div class="section-head">
         <span class="label" id="running-at">{t('h.prodLabel')}</span>
-        <p class="lede">{t('h.prodText')}</p>
+        <p class="lede" set:html={rich('h.prodText')} />
       </div>
-      <ul class="logos">
-        <li><a class="plate" href="https://shepherdboyfarms.com" rel="noopener" aria-label="Shepherd Boy Farms"><img src="/customers/shepherd-boy-farms-logo.png" alt="Shepherd Boy Farms" width="640" height="321" loading="lazy" decoding="async" /></a></li>
-        <li><a class="plate" href="https://www.dayglo.com" rel="noopener" aria-label="DayGlo"><img class="on-light" src="/customers/dayglo-logo-standard-transparent.png" alt="DayGlo" width="279" height="69" loading="lazy" decoding="async" /><img class="on-dark" src="/customers/dayglo-logo.svg" alt="DayGlo" width="648" height="180" loading="lazy" decoding="async" /></a></li>
-        <li><a class="plate" href="https://www.tranetechnologies.com" rel="noopener" aria-label="Trane Technologies"><img class="on-light" src="/customers/trane-technologies-logo.svg" alt="Trane Technologies" width="626" height="175" loading="lazy" decoding="async" /><img class="on-dark blend" src="/customers/trane-technologies-logo-reversed.png" alt="Trane Technologies" width="1310" height="730" loading="lazy" decoding="async" /></a></li>
-      </ul>
     </div>
   </section>
 

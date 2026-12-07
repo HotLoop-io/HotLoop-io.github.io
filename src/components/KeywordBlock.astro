@@ -10,6 +10,9 @@ interface Props {
 }
 const { sections = [], faq = [] } = Astro.props;
 const { t, tx, to } = forPage(Astro.url.pathname);
+// Paragraph copy is plain text with one exception: the case study link, which keeps its anchor.
+const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const html = (s: string) => esc(s).replace(/&lt;a href="(https:\/\/fireballindustries\.com\/[^"<>]*)"&gt;([^&<>]*)&lt;\/a&gt;/g, '<a href="$1">$2</a>');
 const dest = (h: string) => (h.startsWith('/') ? to(h) : h);
 const fq = faq.map((f) => ({ q: tx(f.q), a: tx(f.a) }));
 ---
@@ -18,7 +21,7 @@ const fq = faq.map((f) => ({ q: tx(f.q), a: tx(f.a) }));
   <section class="block kw">
     <div class="wrap">
       <h2>{tx(s.h2)}</h2>
-      {s.body.map((p) => <p class="muted">{tx(p)}</p>)}
+      {s.body.map((p) => <p class="muted" set:html={html(tx(p))} />)}
       <p class="kw-cta"><a class="btn primary" href={dest(s.cta.href)}>{tx(s.cta.text)}</a></p>
     </div>
   </section>
