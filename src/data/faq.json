@@ -71,8 +71,8 @@
     },
     {
      "q": "Is HotLoop included with EmberNet?",
-     "a": "Yes. HotLoop comes included with EmberNet at no extra cost. Business use through EmberNet is free too. See the license page for which terms apply.",
-     "html": "Yes. HotLoop comes included with EmberNet at no extra cost. Business use through EmberNet is free too. See the [[license page|/license/]] for which terms apply."
+     "a": "Yes. HotLoop is distributed professionally only on EmberNet, at no additional cost. Business use through EmberNet is free too. See the license page for which terms apply.",
+     "html": "Yes. HotLoop is distributed professionally only on EmberNet, at no additional cost. Business use through EmberNet is free too. See the [[license page|/license/]] for which terms apply."
     },
     {
      "q": "How is HotLoop licensed?",

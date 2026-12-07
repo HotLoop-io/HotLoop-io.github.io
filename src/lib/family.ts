@@ -4,7 +4,7 @@
 import { CURRENT, CASCADE, TRANSMITTER, CODESYS } from './products';
 
 export const FAMILY_SENTENCE =
-  'HotLoop is eight products for the plant floor: four that grow with a site (IoT, Edge, Gateway, and Edge Relay), plus Flow for wiring, Cascade for workflows, HotLoop for CODESYS for the PLC\'s own screen, and Transmitter for putting a PLC\'s values on the wire.';
+  'HotLoop is eight products for the plant floor. Four grow with a site: IoT, Edge, Gateway and Edge Relay. Flow draws logic, Cascade runs workflows, HotLoop for CODESYS adds PLC screens, and Transmitter sends PLC values out.';
 
 const DOCS = 'https://docs.hotloop.io';
 
@@ -34,10 +34,10 @@ export const LINES = [
     version: CURRENT,
     blurb: 'One codebase and one version. IoT to Edge to Gateway is the path a site grows along, and Edge Relay is the forwarder with no screen that sits beside them.',
     members: [
-      core('iot', 'HotLoop IoT', '/iot/', 'The automation base, built in Go for OT.'),
-      core('edge', 'HotLoop Edge', '/edge/', 'IoT plus the machine layer.'),
+      core('iot', 'HotLoop IoT', '/iot/', 'Collect PLC data and automate one machine on a low-cost box.'),
+      core('edge', 'HotLoop Edge', '/edge/', 'Everything in IoT, plus operator screens at the machine.'),
       core('gateway', 'HotLoop Gateway', '/gateway/', 'Everything, for the whole site.'),
-      core('edge-relay', 'HotLoop Edge Relay', '/edge-relay/', 'Poll, forward, survive.'),
+      core('edge-relay', 'HotLoop Edge Relay', '/edge-relay/', 'Reads your equipment and sends the data on, even through a dropped link.'),
     ],
   },
   {
@@ -46,7 +46,7 @@ export const LINES = [
     version: '', // filled from the releases collection by the page
     blurb: 'Its own release line, running next to HotLoop.',
     members: [
-      { id: 'flow', name: 'HotLoop Flow', href: '/flow/', tagline: 'Node-RED compatible flows on a Go runtime.', docs: `${DOCS}/flow/overview/`, install: `${DOCS}/flow/install/`, releases: '/releases/flow/', roadmap: `${DOCS}/flow/roadmap/` },
+      { id: 'flow', name: 'HotLoop Flow', href: '/flow/', tagline: 'Runs your Node-RED flows on a faster engine.', docs: `${DOCS}/flow/overview/`, install: `${DOCS}/flow/install/`, releases: '/releases/flow/', roadmap: `${DOCS}/flow/roadmap/` },
     ],
   },
   {
@@ -55,7 +55,7 @@ export const LINES = [
     version: CASCADE,
     blurb: 'Its own release line, running next to HotLoop.',
     members: [
-      { id: 'cascade', name: 'HotLoop Cascade', href: '/cascade/', tagline: 'The plant talking to everything else.', docs: `${DOCS}/cascade/overview/`, install: `${DOCS}/cascade/running/`, releases: '/releases/cascade/', roadmap: `${DOCS}/cascade/roadmap/` },
+      { id: 'cascade', name: 'HotLoop Cascade', href: '/cascade/', tagline: 'Workflows that connect your plant to your business systems.', docs: `${DOCS}/cascade/overview/`, install: `${DOCS}/cascade/running/`, releases: '/releases/cascade/', roadmap: `${DOCS}/cascade/roadmap/` },
     ],
   },
   {
@@ -73,7 +73,7 @@ export const LINES = [
     version: TRANSMITTER.version,
     blurb: 'Its own release line, running next to HotLoop.',
     members: [
-      { id: 'transmitter', name: 'HotLoop Transmitter', href: '/transmitter/', tagline: 'OPC UA PubSub from inside the PLC.', docs: `${DOCS}/transmitter/overview/`, install: `${DOCS}/transmitter/install/`, releases: '/releases/transmitter/', roadmap: `${DOCS}/transmitter/roadmap/` },
+      { id: 'transmitter', name: 'HotLoop Transmitter', href: '/transmitter/', tagline: 'Sends live PLC values out over OPC UA, straight from the PLC.', docs: `${DOCS}/transmitter/overview/`, install: `${DOCS}/transmitter/install/`, releases: '/releases/transmitter/', roadmap: `${DOCS}/transmitter/roadmap/` },
     ],
   },
 ];
