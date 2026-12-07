@@ -1586,7 +1586,7 @@
   "fp.s.message-trace.cta": "Tracez votre premier message.",
   "fp.s.durable-wires.n": "Liens durables",
   "fp.s.durable-wires.pain": "Un historian lent ou un capteur bavard fait tomber tout le boîtier.",
-  "fp.s.durable-wires.does": "Chaque boîte de réception a un plafond et une politique par nœud, et chaque message qui ne rentre pas est compté. Marquez un lien comme durable et les messages vont sur disque dans l'ordre quand le nœud derrière lui cesse de répondre, puis se vident à son retour. Nous avons arrêté un vrai InfluxDB pendant dix minutes et aucune ligne n'a manqué ni n'a été doublée.",
+  "fp.s.durable-wires.does": "Vous réglez ce que chaque étape peut contenir et ce qui se passe quand elle est pleine. Chaque message est compté. Marquez un lien comme durable et les messages vont sur disque dans l'ordre quand le nœud derrière lui cesse de répondre, puis se vident à son retour. Nous avons arrêté un vrai InfluxDB pendant dix minutes et aucune ligne n'a manqué ni n'a été doublée.",
   "fp.s.durable-wires.pay": "Un historian lent se voit comme un graphique, pas comme une panne.",
   "fp.s.durable-wires.cta": "Marquez votre premier lien comme durable.",
   "fp.s.warm-standby.n": "Secours à chaud",

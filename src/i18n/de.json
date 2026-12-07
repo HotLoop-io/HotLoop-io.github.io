@@ -1586,7 +1586,7 @@
   "fp.s.message-trace.cta": "Verfolgen Sie Ihre erste Nachricht.",
   "fp.s.durable-wires.n": "Dauerhafte Leitungen",
   "fp.s.durable-wires.pain": "Ein langsamer Historian oder ein geschwätziger Sensor reißt die ganze Box mit.",
-  "fp.s.durable-wires.does": "Jeder Eingangspuffer hat pro Knoten eine Obergrenze und eine Richtlinie, und jede Nachricht, die nicht hineinpasst, wird gezählt. Markieren Sie eine Leitung als dauerhaft, und Nachrichten gehen der Reihe nach auf die Platte, wenn der Knoten dahinter nicht mehr antwortet, und laufen ab, wenn er zurückkehrt. Wir haben ein echtes InfluxDB zehn Minuten lang gestoppt, und keine Zeile ging verloren oder wurde doppelt geschrieben.",
+  "fp.s.durable-wires.does": "Sie legen fest, wie viel jeder Schritt halten kann und was passiert, wenn er voll ist. Jede Nachricht wird gezählt. Markieren Sie eine Leitung als dauerhaft, und Nachrichten gehen der Reihe nach auf die Platte, wenn der Knoten dahinter nicht mehr antwortet, und laufen ab, wenn er zurückkehrt. Wir haben ein echtes InfluxDB zehn Minuten lang gestoppt, und keine Zeile ging verloren oder wurde doppelt geschrieben.",
   "fp.s.durable-wires.pay": "Ein langsamer Historian zeigt sich als Kurve, nicht als Ausfall.",
   "fp.s.durable-wires.cta": "Markieren Sie Ihre erste Leitung als dauerhaft.",
   "fp.s.warm-standby.n": "Warm Standby",

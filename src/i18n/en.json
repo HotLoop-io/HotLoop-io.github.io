@@ -1586,7 +1586,7 @@
   "fp.s.message-trace.cta": "Trace your first message.",
   "fp.s.durable-wires.n": "Durable wires",
   "fp.s.durable-wires.pain": "A slow historian or a chatty sensor takes the whole box down.",
-  "fp.s.durable-wires.does": "Every inbox has a ceiling and a policy per node, and every message that does not fit is counted. Mark a wire durable and messages go to disk in order when the node behind it stops answering, then drain when it returns. We stopped a real InfluxDB for ten minutes and no rows went missing or doubled.",
+  "fp.s.durable-wires.does": "You set how much each step can hold and what happens when it's full. Every message is counted. Mark a wire durable and messages go to disk in order when the node behind it stops answering, then drain when it returns. We stopped a real InfluxDB for ten minutes and no rows went missing or doubled.",
   "fp.s.durable-wires.pay": "A slow historian shows up as a graph, not an outage.",
   "fp.s.durable-wires.cta": "Mark your first wire durable.",
   "fp.s.warm-standby.n": "Warm standby",

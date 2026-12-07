@@ -1586,7 +1586,7 @@
   "fp.s.message-trace.cta": "Traccia il tuo primo messaggio.",
   "fp.s.durable-wires.n": "Collegamenti durevoli",
   "fp.s.durable-wires.pain": "Un historian lento o un sensore chiacchierone manda giù tutto il box.",
-  "fp.s.durable-wires.does": "Ogni casella in ingresso ha un tetto e una politica per nodo, e ogni messaggio che non ci sta viene contato. Segna un collegamento come durevole e i messaggi vanno su disco in ordine quando il nodo dietro smette di rispondere, poi si svuotano quando torna. Abbiamo fermato un vero InfluxDB per dieci minuti e nessuna riga è mancata o è stata duplicata.",
+  "fp.s.durable-wires.does": "Decidi quanto può contenere ogni passo e cosa succede quando è pieno. Ogni messaggio viene contato. Segna un collegamento come durevole e i messaggi vanno su disco in ordine quando il nodo dietro smette di rispondere, poi si svuotano quando torna. Abbiamo fermato un vero InfluxDB per dieci minuti e nessuna riga è mancata o è stata duplicata.",
   "fp.s.durable-wires.pay": "Un historian lento si vede come un grafico, non come un'interruzione.",
   "fp.s.durable-wires.cta": "Segna il tuo primo collegamento come durevole.",
   "fp.s.warm-standby.n": "Standby a caldo",

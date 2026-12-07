@@ -1586,7 +1586,7 @@
   "fp.s.message-trace.cta": "Trace su primer mensaje.",
   "fp.s.durable-wires.n": "Conexiones duraderas",
   "fp.s.durable-wires.pain": "Un historiador lento o un sensor charlatán tumba toda la caja.",
-  "fp.s.durable-wires.does": "Cada buzón de entrada tiene un límite y una política por nodo, y cada mensaje que no cabe se cuenta. Marque una conexión como duradera y los mensajes van a disco en orden cuando el nodo que está detrás deja de responder, y se vacían cuando vuelve. Paramos un InfluxDB real durante diez minutos y no faltó ni se duplicó ninguna fila.",
+  "fp.s.durable-wires.does": "Tú decides cuánto puede contener cada paso y qué pasa cuando se llena. Cada mensaje se cuenta. Marque una conexión como duradera y los mensajes van a disco en orden cuando el nodo que está detrás deja de responder, y se vacían cuando vuelve. Paramos un InfluxDB real durante diez minutos y no faltó ni se duplicó ninguna fila.",
   "fp.s.durable-wires.pay": "Un historiador lento aparece como una gráfica, no como una caída.",
   "fp.s.durable-wires.cta": "Marque su primera conexión como duradera.",
   "fp.s.warm-standby.n": "Reserva en caliente",
