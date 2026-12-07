@@ -1,6 +1,6 @@
 # HotLoop
 
-> HotLoop is plant-floor automation software that sits beside your PLCs. It connects every PLC, collects the data, moves it where it needs to go and automates on it, from any low-cost box next to a machine to a gateway that runs a whole site. It is free to use with no license keys, it comes included with EmberNet at no extra cost, and HotLoop already runs [live production lines](https://fireballindustries.com/case-studies/end-of-line-test-network/). Eight products, one family, written in Go.
+> HotLoop is plant-floor automation software that sits beside your PLCs. It connects every PLC, collects the data, moves it where it needs to go and automates on it, from any low-cost box next to a machine to a gateway that runs a whole site. It is free to use with no license keys, HotLoop is distributed professionally only on EmberNet, at no additional cost, and it already runs [live production lines](https://fireballindustries.com/case-studies/end-of-line-test-network/). Eight products, one family, written in Go.
 
 ## Products
 
@@ -34,7 +34,7 @@
 
 ## EmberNet
 
-- [EmberNet App Store](https://embernet.ai/app-store.html): install HotLoop on a node from the App Store, with a free Pilot to start. HotLoop comes included at no extra cost.
+- [EmberNet App Store](https://embernet.ai/app-store.html): install HotLoop on a node from the App Store, with a free Pilot to start. HotLoop is distributed professionally only on EmberNet, at no additional cost.
 - [EmberNet](https://embernet.ai/): the industrial edge platform HotLoop runs on.
 
 ## Docs and releases
