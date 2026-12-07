@@ -1,6 +1,6 @@
 # HotLoop
 
-> HotLoop is plant-floor automation software that sits beside your PLCs. It connects every PLC, collects the data, moves it where it needs to go and automates on it, from any low-cost box next to a machine to a gateway that runs a whole site. It is free to use with no license keys, it comes included with EmberNet at no extra cost, and it runs in production at Shepherd Boy Farms, DayGlo and Trane Technologies. Eight products, one family, written in Go.
+> HotLoop is plant-floor automation software that sits beside your PLCs. It connects every PLC, collects the data, moves it where it needs to go and automates on it, from any low-cost box next to a machine to a gateway that runs a whole site. It is free to use with no license keys, it comes included with EmberNet at no extra cost, and HotLoop already runs [live production lines](https://fireballindustries.com/case-studies/end-of-line-test-network/). Eight products, one family, written in Go.
 
 ## Products
 
@@ -22,7 +22,7 @@
 - [Modbus to MQTT gateway](https://hotloop.io/modbus-to-mqtt/): poll Modbus TCP or RTU and publish Sparkplug B with a disk buffer for dropped links.
 - [Unified namespace software](https://hotloop.io/unified-namespace/): Edge Relays publish from the machines, an MQTT broker is the hub and Gateway is the primary host.
 - [Node-RED alternatives that run your flows](https://hotloop.io/node-red-alternative/): HotLoop Flow runs your flows.json and adds deploy records and tracing.
-- [Open source SCADA and Ignition alternatives](https://hotloop.io/scada-alternative/): 18 drivers, a historian, ISA-18.2 alarms and Glass screens.
+- [Free SCADA software and Ignition alternatives](https://hotloop.io/scada-alternative/): 18 drivers, a historian, ISA-18.2 alarms and Glass screens.
 - [CODESYS WebVisu alternative](https://hotloop.io/codesys-webvisu-alternative/): a CODESYS HMI outside the runtime, over its own OPC UA server.
 - [LabVIEW alternatives](https://hotloop.io/labview-alternative/): HotLoop FlowLab reads your VIs, runs the bench and opens the panel on a phone.
 - [UniFi in HotLoop](https://hotloop.io/unifi/): the plant network as a device, with commands you arm.
