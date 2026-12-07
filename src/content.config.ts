@@ -14,7 +14,7 @@ import { z } from 'astro/zod';
  */
 
 const verification = z.enum([
-  'native', //       one of the eighteen drivers compiled into the program
+  'native', //       one of the nineteen drivers compiled into the program
   'gateway-mode', // no driver, by choice
 ]);
 

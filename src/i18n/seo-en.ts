@@ -6,7 +6,7 @@ export const EN_SEO: Record<string, string> = {
   'un.title': 'Unified namespace for the protocols you run | HotLoop',
   'edge.h1': 'Edge HMI on any low-cost box next to a machine',
   'gw.title': 'PLC Gateway, PLC Historian and MQTT Historian | HotLoop Gateway',
-  'gw.desc': 'PLC historian and MQTT historian in one box, with ISA-18.2 alarm management and a PLC gateway. Eighteen native drivers. Free to use.',
+  'gw.desc': 'PLC historian and MQTT historian in one box, with ISA-18.2 alarm management and a PLC gateway. Nineteen native drivers. Free to use.',
   'gw.h1': 'A PLC gateway with a PLC historian and MQTT historian in one box',
   'iot.title': 'HotLoop IoT: low-cost PLC gateway, built in Go for OT',
   'edge.desc': 'Keep the machine running when the WAN dies. HotLoop Edge stores and forwards every value and serves OPC UA to your SCADA.',
