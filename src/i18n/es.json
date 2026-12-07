@@ -2251,5 +2251,9 @@
   "x.d5fc067298": "Un historiador de PLC que conserva cada lectura, en cualquier equipo económico",
   "x.703bad95b6": "Un disparo que se borra solo desaparece al amanecer. El HotLoop Gateway conserva cada lectura y cada alarma, para que el siguiente turno vea lo que pasó. El uso en casa es gratis, sin claves de licencia.",
   "x.66b8640133": "Instale HotLoop IoT",
-  "x.b20c9c407d": "Cree su primera pantalla Glass"
+  "x.b20c9c407d": "Cree su primera pantalla Glass",
+  "pr.serial-protocols.sum": "Receptores, proyectores, pantallas y conmutadores, con un solo driver sobre un socket, un adaptador de red o un puerto serie USB.",
+  "pr.serial-protocols.va1": "ser2net 4 sobre RFC 2217, un socket simple y un dispositivo serie",
+  "pr.serial-protocols.b1": "Un solo driver habla con equipos que usan líneas de texto o tramas sencillas, y funciona igual sobre TCP, un adaptador serie RFC 2217 y un puerto serie USB. Un adaptador en modo Modbus es un dispositivo Modbus. El protocolo es una definición dentro de HotLoop: un archivo YAML corto para el entramado, un script Lua en entorno aislado para lo que una plantilla no puede decir, y vectores de prueba que deben pasar antes de guardar.",
+  "pr.serial-protocols.b2": "Unas veinticinco familias de dispositivos vienen listas para usar, desde receptores Denon y Yamaha hasta proyectores PJLink, conmutadores Extron y Kramer y controladores solares Victron. Escribe la tuya en el editor con su consola en vivo, instala más desde la biblioteca de la App Store de EmberNet con un clic, o deja que el constructor con IA redacte una definición a partir del manual del fabricante."
 }

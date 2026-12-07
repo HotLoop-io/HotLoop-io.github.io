@@ -2251,5 +2251,9 @@
   "x.d5fc067298": "Ein SPS-Historian, der jeden Messwert behält, auf jedem günstigen Gerät",
   "x.703bad95b6": "Ein Auslöser, der von selbst wieder verschwindet, ist am Morgen weg. Das HotLoop Gateway behält jeden Messwert und jeden Alarm, damit die nächste Schicht sieht, was passiert ist. Die Nutzung zu Hause ist kostenlos, ohne Lizenzschlüssel.",
   "x.66b8640133": "HotLoop IoT installieren",
-  "x.b20c9c407d": "Bauen Sie Ihren ersten Glass-Bildschirm"
+  "x.b20c9c407d": "Bauen Sie Ihren ersten Glass-Bildschirm",
+  "pr.serial-protocols.sum": "Receiver, Projektoren, Displays und Switcher, mit einem Treiber über einen Socket, einen Netzwerkadapter oder einen USB-Seriell-Port.",
+  "pr.serial-protocols.va1": "ser2net 4 über RFC 2217, einen einfachen Socket und ein serielles Gerät",
+  "pr.serial-protocols.b1": "Ein Treiber spricht mit Geräten, die Textzeilen oder einfache Frames austauschen, und er arbeitet gleich über TCP, einen seriellen RFC-2217-Adapter und einen USB-Seriell-Port. Ein Adapter im Modbus-Modus ist ein Modbus-Gerät. Das Protokoll ist eine Definition in HotLoop: eine kurze YAML-Datei für das Framing, ein abgeschottetes Lua-Skript für alles, was eine Vorlage nicht sagen kann, und Testvektoren, die bestehen müssen, bevor gespeichert wird.",
+  "pr.serial-protocols.b2": "Rund fünfundzwanzig Gerätefamilien sind sofort einsatzbereit, von Denon- und Yamaha-Receivern über PJLink-Projektoren bis zu Extron- und Kramer-Switchern und Victron-Solarreglern. Schreiben Sie Ihre eigene im Editor mit seiner Live-Konsole, installieren Sie weitere mit einem Klick aus der Bibliothek des EmberNet App Store, oder lassen Sie den KI-Builder aus dem Handbuch des Herstellers eine Definition entwerfen."
 }

@@ -723,6 +723,40 @@
     "h1": "Get Firmata device data into HotLoop"
   },
   {
+    "id": "serial-protocols",
+    "name": "Serial protocols",
+    "aka": [
+      "RS-232",
+      "RFC 2217",
+      "Text protocols",
+      "Telnet"
+    ],
+    "order": 15,
+    "verification": "native",
+    "verifiedAgainst": [
+      "ser2net 4 over RFC 2217, a plain socket and a serial device"
+    ],
+    "summary": "Receivers, projectors, displays and switchers, from one driver over a socket, a network adapter or USB serial.",
+    "vendors": [
+      "Denon",
+      "Yamaha",
+      "PJLink",
+      "Extron",
+      "Kramer",
+      "Victron"
+    ],
+    "addressExamples": [],
+    "trap": "",
+    "configKeys": [],
+    "body": [
+      "One driver speaks to equipment that talks lines of text or simple frames. It works the same over TCP, an RFC 2217 serial adapter and a USB serial port. An adapter in Modbus mode is a Modbus device. Each protocol is a definition inside HotLoop. A short YAML file sets the framing. A sandboxed Lua script covers what a template cannot say. Test vectors must pass before it is saved.",
+      "About twenty-five device families come ready to use. They run from Denon and Yamaha receivers to PJLink projectors, Extron and Kramer switchers and Victron solar controllers. Write your own in the editor with its live console. Install more from the EmberNet App Store library with a click. Or let the AI builder draft a definition from a manufacturer's manual."
+    ],
+    "notVerifiedNote": "",
+    "notVerifiedHeading": "",
+    "h1": "Get text and serial device data into HotLoop"
+  },
+  {
     "id": "onvif",
     "name": "ONVIF",
     "aka": [
@@ -730,7 +764,7 @@
       "ONVIF Profile S",
       "ONVIF PTZ"
     ],
-    "order": 15,
+    "order": 16,
     "verification": "native",
     "verifiedAgainst": [
       "An independent ONVIF stack, with every request checked against ONVIF's own WSDL and XSD files"
@@ -754,7 +788,7 @@
       "Protect NVR",
       "UniFi cameras"
     ],
-    "order": 16,
+    "order": 17,
     "verification": "native",
     "verifiedAgainst": [
       "Ubiquiti's published Protect Integration API, as its OpenAPI document for 7.4.102 describes it"
@@ -777,7 +811,7 @@
       "Access console",
       "UniFi doors"
     ],
-    "order": 17,
+    "order": 18,
     "verification": "native",
     "verifiedAgainst": [
       "Ubiquiti's Access developer API, as its maintained open client speaks it"
@@ -800,7 +834,7 @@
       "Box health",
       "Host health"
     ],
-    "order": 18,
+    "order": 19,
     "verification": "native",
     "verifiedAgainst": [
       "CPU, memory, disk and data volume read live from the lab's own hosts"
@@ -829,7 +863,7 @@
       "CANopen",
       "FANUC FOCAS"
     ],
-    "order": 19,
+    "order": 20,
     "verification": "gateway-mode",
     "verifiedAgainst": [],
     "summary": "Eight protocols with no driver, by choice, reached through the gateway a site already has.",

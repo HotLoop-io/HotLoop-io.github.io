@@ -2251,5 +2251,9 @@
   "x.d5fc067298": "A PLC historian that keeps every reading, on any low-cost box",
   "x.703bad95b6": "A trip that clears on its own is gone by morning. The HotLoop Gateway keeps every reading and every alarm, so the next shift sees what happened. Home use is free, with no license keys.",
   "x.66b8640133": "Install HotLoop IoT",
-  "x.b20c9c407d": "Build your first Glass screen"
+  "x.b20c9c407d": "Build your first Glass screen",
+  "pr.serial-protocols.sum": "Receivers, projectors, displays and switchers, from one driver over a socket, a network adapter or USB serial.",
+  "pr.serial-protocols.va1": "ser2net 4 over RFC 2217, a plain socket and a serial device",
+  "pr.serial-protocols.b1": "One driver speaks to equipment that talks lines of text or simple frames. It works the same over TCP, an RFC 2217 serial adapter and a USB serial port. An adapter in Modbus mode is a Modbus device. Each protocol is a definition inside HotLoop. A short YAML file sets the framing. A sandboxed Lua script covers what a template cannot say. Test vectors must pass before it is saved.",
+  "pr.serial-protocols.b2": "About twenty-five device families come ready to use. They run from Denon and Yamaha receivers to PJLink projectors, Extron and Kramer switchers and Victron solar controllers. Write your own in the editor with its live console. Install more from the EmberNet App Store library with a click. Or let the AI builder draft a definition from a manufacturer's manual."
 }
