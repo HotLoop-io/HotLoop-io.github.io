@@ -1408,7 +1408,7 @@
   "fp.desc": "Sehen Sie jede HotLoop-Funktion, welche Produkte sie enthalten und welches Problem sie beseitigt. Kostenlos nutzbar. Sprechen Sie mit einem Ingenieur.",
   "fp.eyebrow": "Funktionen",
   "fp.h1": "Jede HotLoop-Funktion und das Problem, das sie beseitigt",
-  "fp.intro": "Ihre SPSen halten die Daten, und jede Anbindung wird zum Projekt. HotLoop ist Automatisierungssoftware für die Fertigung, die neben Ihren SPSen läuft. Sie verbindet jede SPS, sammelt die Daten, bringt sie dorthin, wo sie gebraucht werden, und automatisiert darauf. Sie zahlen nichts: HotLoop ist kostenlos nutzbar, ohne Lizenzschlüssel, und bei EmberNet inklusive. Es betreibt bereits <a href=\"https://fireballindustries.com/case-studies/end-of-line-test-network/\">laufende Produktionslinien</a>. Wählen Sie die Funktion, die Ihr Problem löst, sehen Sie, welche Produkte sie enthalten, und legen Sie heute los.",
+  "fp.intro": "Ihre SPSen halten die Daten, und jede Anbindung wird zum Projekt. HotLoop ist Automatisierungssoftware für die Fertigung, die neben Ihren SPSen läuft. Sie verbindet jede SPS, sammelt die Daten, bringt sie dorthin, wo sie gebraucht werden, und automatisiert darauf. Sie zahlen nichts: HotLoop ist kostenlos nutzbar, ohne Lizenzschlüssel. HotLoop wird professionell nur über EmberNet vertrieben, ohne Zusatzkosten. Es betreibt bereits <a href=\"https://fireballindustries.com/case-studies/end-of-line-test-network/\">laufende Produktionslinien</a>. Wählen Sie die Funktion, die Ihr Problem löst, sehen Sie, welche Produkte sie enthalten, und legen Sie heute los.",
   "fp.matrixLink": "Vergleichen Sie jede Funktion über alle acht Produkte",
   "fp.navLabel": "Auf dieser Seite",
   "fp.lblPain": "Das Problem",
