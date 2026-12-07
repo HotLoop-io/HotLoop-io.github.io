@@ -6,7 +6,7 @@
 
 - [HotLoop products](https://hotloop.io/products/): compare all eight, from the box beside one machine to the gateway for the whole site.
 - [HotLoop IoT](https://hotloop.io/iot/): reads the PLC, keeps the history and raises alarms on any low-cost box.
-- [HotLoop Edge](https://hotloop.io/edge/): IoT plus the machine layer, with store-and-forward that survives a dead WAN and an OPC UA server for your SCADA.
+- [HotLoop Edge](https://hotloop.io/edge/): Everything in IoT, plus operator screens at the machine, with store-and-forward that survives a dead WAN and an OPC UA server for your SCADA.
 - [HotLoop Gateway](https://hotloop.io/gateway/): PLC historian and MQTT historian in one box, with ISA-18.2 alarm management and nineteen native drivers.
 - [HotLoop Edge Relay](https://hotloop.io/edge-relay/): polls equipment and forwards it over Sparkplug B, buffering to disk when the uplink is down.
 - [HotLoop Glass](https://hotloop.io/glass/): high performance HMI and web HMI software in a browser, on a panel, a wall and a phone.
