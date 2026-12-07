@@ -65,7 +65,7 @@ const products: [string, string][] = [
           <tr>
             <td>Business use</td>
             <td data-label="Cost"><span class="chip info">No charge beyond your EmberNet plan</span></td>
-            <td data-label="How to get it">Run it through <a href="https://embernet.ai">EmberNet</a>, HotLoop's Gold Licensee. A free Pilot covers evaluation and pre-production, and a production plant runs on Starter or above, as the <a href="https://embernet.ai/pricing.html">EmberNet pricing page</a> sets out</td>
+            <td data-label="How to get it">Run it on EmberNet at no additional cost.</td>
           </tr>
         </tbody>
       </table>
@@ -84,7 +84,7 @@ const products: [string, string][] = [
         <thead><tr><th>Situation</th><th>Cost</th></tr></thead>
         <tbody>
           {situations.map(([s, free]) => (
-            <tr><td>{s}</td><td class="cost">{free ? <span class="chip ok">Free</span> : <span class="chip info">Talk to us</span>}</td></tr>
+            <tr><td>{s}</td><td class="cost">{free ? <span class="chip ok">Free</span> : <span class="chip info">Run it on EmberNet at no additional cost.</span>}</td></tr>
           ))}
         </tbody>
       </table>
