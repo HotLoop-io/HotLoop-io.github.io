@@ -50,7 +50,7 @@ const url = `https://hotloop.io${to('/features/')}`;
     <div class="wrap stack">
       <span class="label">{t('fp.eyebrow')}</span>
       <h1>{t('fp.h1')}</h1>
-      <p class="lede">{t('fp.intro')}</p>
+      <p class="lede" set:html={rich('fp.intro')} />
       <div class="cluster">
         <a class="btn primary" href={to('/talk-to-an-engineer/')}>{t('c.talk')}</a>
         <a class="btn" href="#matrix">{t('fp.matrixLink')}</a>
@@ -139,7 +139,7 @@ const url = `https://hotloop.io${to('/features/')}`;
       </div>
     </div>
   </section>
-  <AlsoSee heading="Alternatives that start where you are" items={[{ label: "LabVIEW alternatives", href: "/labview-alternative/" }, { label: "Node-RED alternatives", href: "/node-red-alternative/" }, { label: "Node-RED HMI", href: "/glass/" }, { label: "Open source SCADA and SCADA alternatives", href: "/scada-alternative/" }]} />
+  <AlsoSee heading="Alternatives that start where you are" items={[{ label: "LabVIEW alternatives", href: "/labview-alternative/" }, { label: "Node-RED alternatives", href: "/node-red-alternative/" }, { label: "Node-RED HMI", href: "/glass/" }, { label: "Free SCADA and SCADA alternatives", href: "/scada-alternative/" }]} />
 </Base>
 
 <style>
