@@ -699,7 +699,7 @@
   "fw.desc": "Node-RED 플로우를 더 빠르고, 데이터베이스가 멈춰도 계속 도는 엔진에서 실행합니다. 가정에서는 무료입니다.",
   "fw.ogAlt": "HotLoop Flow, Go 정적 바이너리 하나로 된 플로 엔진.",
   "fw.chip": "라이선스: HotLoop Source 1.0",
-  "fw.h1": "공장을 연결하세요. 코드처럼 검토하세요.",
+  "fw.h1": "공장 로직을 그려서 만들고, 모든 변경 사항을 실시간 적용 전에 확인하세요.",
   "fw.lede": "플랜트 로직을 그려서 만드세요. 전용 편집기가 있는 작은 프로그램 하나면 됩니다. 모든 변경이 저장되고 어떤 변경이든 되돌릴 수 있습니다. 장애가 나도 데이터는 사라지지 않고 기다립니다. 기존 <code>flows.json</code>도 그대로 읽으니 지금 가진 것을 가져오면 됩니다.",
   "fw.nStrong": "HotLoop Flow {version}이 나왔습니다. 이상한 값 하나가 더 이상 공장의 Flow를 멈출 수 없고, function 노드가 await와 promise를 실행하며, Node-RED가 제공하는 예제 플로 62개 모두 Node-RED와 같은 결과를 냅니다. 플로, 설정, 차트는 바뀌는 것이 없습니다.",
   "fw.nBody": "코드는 <a href=\"https://github.com/HotLoop-io/hotloop-flow\">github.com/HotLoop-io/hotloop-flow</a>에 있습니다. amd64와 arm64에서 실행되어 각 장비가 자기 이미지를 받고, Kubernetes용 차트도 있습니다. 업그레이드는 이미지 교체만 하면 되고, <a href=\"/releases/flow/#flow-{version}\">릴리스 노트</a>가 버전마다 무엇이 바뀌는지 미리 알려 줍니다. Flow는 HotLoop Source License Agreement 1.0을 따르며 가정에서는 무료입니다.",

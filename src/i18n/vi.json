@@ -699,7 +699,7 @@
   "fw.desc": "Chạy các luồng Node-RED của bạn trên một động cơ nhanh hơn, vẫn chạy khi cơ sở dữ liệu bị chậm. Miễn phí khi dùng tại nhà.",
   "fw.ogAlt": "HotLoop Flow, công cụ luồng trong một tệp nhị phân Go tĩnh.",
   "fw.chip": "Giấy phép: HotLoop Source 1.0",
-  "fw.h1": "Đấu nối nhà máy. Xem xét như mã nguồn.",
+  "fw.h1": "Xây dựng logic nhà máy bằng cách vẽ, và xem mọi thay đổi trước khi nó chạy trực tiếp.",
   "fw.lede": "Xây logic nhà máy bằng cách vẽ ra, trong một chương trình nhỏ có trình soạn thảo riêng. Mỗi thay đổi đều được lưu, và bạn có thể hoàn tác bất kỳ thay đổi nào. Dữ liệu chờ qua sự cố thay vì bị mất. Nó cũng đọc được <code>flows.json</code> hiện có của bạn, nên bạn mang theo những gì đang có.",
   "fw.nStrong": "HotLoop Flow {version} đã phát hành. Một giá trị lạ không còn làm sập Flow của nhà máy bạn, các nút function chạy được await và promise, và cả 62 luồng mẫu của chính Node-RED cho kết quả giống Node-RED. Không có gì thay đổi trong các luồng, cài đặt hay chart của bạn.",
   "fw.nBody": "Mã nguồn nằm tại <a href=\"https://github.com/HotLoop-io/hotloop-flow\">github.com/HotLoop-io/hotloop-flow</a>. Nó chạy trên amd64 và arm64, nên mỗi máy tải bản của mình, và có chart cho Kubernetes. Nâng cấp chỉ là đổi image, và <a href=\"/releases/flow/#flow-{version}\">ghi chú phát hành</a> cho biết mỗi phiên bản thay đổi gì trước khi bạn làm. Flow theo HotLoop Source License Agreement 1.0, và dùng ở nhà là miễn phí.",

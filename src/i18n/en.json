@@ -699,7 +699,7 @@
   "fw.desc": "Run your Node-RED flows on a faster engine that keeps running when a database stalls. Free for home use.",
   "fw.ogAlt": "HotLoop Flow, a flow engine in one static Go binary.",
   "fw.chip": "License: HotLoop Source 1.0",
-  "fw.h1": "Wire the plant. Review it like code.",
+  "fw.h1": "Build plant logic by drawing it, and see every change before it goes live.",
   "fw.lede": "Build plant logic by drawing it, in one small program with its own editor. Every change is saved, and you can undo any one. Data waits out an outage instead of getting lost. It reads your existing <code>flows.json</code> too, so you can bring what you have.",
   "fw.nStrong": "HotLoop Flow {version} is out. One odd value can no longer take your plant's Flow down, function nodes run await and promises, and all 62 of Node-RED's own example flows give what Node-RED gives. Nothing in your flows, settings or chart changes.",
   "fw.nBody": "The code is at <a href=\"https://github.com/HotLoop-io/hotloop-flow\">github.com/HotLoop-io/hotloop-flow</a>. It runs on amd64 and arm64, so every box pulls its own, and there is a chart for Kubernetes. Upgrading is a plain image bump, and the <a href=\"/releases/flow/#flow-{version}\">release notes</a> say what each version changes before you do it. Flow is under the HotLoop Source License Agreement 1.0, and home use is free.",
