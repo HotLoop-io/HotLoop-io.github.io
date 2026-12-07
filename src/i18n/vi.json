@@ -1586,7 +1586,7 @@
   "fp.s.message-trace.cta": "Truy vết thông điệp đầu tiên của bạn.",
   "fp.s.durable-wires.n": "Dây nối bền vững",
   "fp.s.durable-wires.pain": "Một historian chậm hoặc một cảm biến lắm lời làm sập cả hộp.",
-  "fp.s.durable-wires.does": "Mỗi hộp thư đến có một mức trần và một chính sách cho từng nút, và mọi thông điệp không vừa đều được đếm. Đánh dấu một dây nối là bền vững và thông điệp được ghi xuống đĩa theo thứ tự khi nút phía sau ngừng phản hồi, rồi xả ra khi nó trở lại. Chúng tôi đã dừng một InfluxDB thật mười phút và không mất hay nhân đôi dòng nào.",
+  "fp.s.durable-wires.does": "Bạn đặt mỗi bước chứa được bao nhiêu và chuyện gì xảy ra khi đầy. Mỗi thông điệp đều được đếm. Đánh dấu một dây nối là bền vững và thông điệp được ghi xuống đĩa theo thứ tự khi nút phía sau ngừng phản hồi, rồi xả ra khi nó trở lại. Chúng tôi đã dừng một InfluxDB thật mười phút và không mất hay nhân đôi dòng nào.",
   "fp.s.durable-wires.pay": "Historian chậm hiện ra như một biểu đồ, không phải một sự cố ngừng hoạt động.",
   "fp.s.durable-wires.cta": "Đánh dấu dây nối đầu tiên của bạn là bền vững.",
   "fp.s.warm-standby.n": "Dự phòng nóng",

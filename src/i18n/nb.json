@@ -1586,7 +1586,7 @@
   "fp.s.message-trace.cta": "Spor din første melding.",
   "fp.s.durable-wires.n": "Varige koblinger",
   "fp.s.durable-wires.pain": "En treg historian eller en pratsom sensor tar ned hele boksen.",
-  "fp.s.durable-wires.does": "Hver innboks har et tak og en policy per node, og hver melding som ikke får plass blir talt. Merk en kobling som varig, og meldinger går til disk i rekkefølge når noden bak slutter å svare, og tømmes når den kommer tilbake. Vi stoppet en ekte InfluxDB i ti minutter, og ingen rader gikk tapt eller ble doblet.",
+  "fp.s.durable-wires.does": "Du bestemmer hvor mye hvert trinn kan holde og hva som skjer når det er fullt. Hver melding telles. Merk en kobling som varig, og meldinger går til disk i rekkefølge når noden bak slutter å svare, og tømmes når den kommer tilbake. Vi stoppet en ekte InfluxDB i ti minutter, og ingen rader gikk tapt eller ble doblet.",
   "fp.s.durable-wires.pay": "En treg historian vises som en graf, ikke som et driftsstopp.",
   "fp.s.durable-wires.cta": "Merk din første kobling som varig.",
   "fp.s.warm-standby.n": "Varm standby",
