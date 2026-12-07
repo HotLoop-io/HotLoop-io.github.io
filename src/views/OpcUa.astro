@@ -9,16 +9,16 @@ const { t, tx, txr, to } = forPage(Astro.url.pathname);
 const go = (h: string) => (h.startsWith('/') ? to(h) : h);
 const plain = (s: string) => s.replace(/<[^>]+>/g, '');
 const title = "OPC UA gateway and Kepware alternative | HotLoop";
-const description = "An industrial OPC UA gateway: eighteen native drivers, an OPC UA server for your SCADA, Safe writes, ISA-18.2 alarms and a historian. A Kepware alternative.";
+const description = "An industrial OPC UA gateway: nineteen native drivers, an OPC UA server for your SCADA, Safe writes, ISA-18.2 alarms and a historian. A Kepware alternative.";
 const eyebrow = "OPC UA gateway";
 const h1 = "An OPC UA gateway for the whole plant, and a Kepware alternative.";
-const lede = "HotLoop Gateway talks to your PLCs with eighteen native drivers, serves what it reads through an OPC UA server, keeps the history, raises ISA-18.2 alarms, and puts Safe writes in front of every command. Every driver says exactly what it was proven against.";
-const proof = "Eighteen native drivers, each listed with what it was tested against. Free to use, no license keys.";
+const lede = "HotLoop Gateway talks to your PLCs with nineteen native drivers, serves what it reads through an OPC UA server, keeps the history, raises ISA-18.2 alarms, and puts Safe writes in front of every command. Every driver says exactly what it was proven against.";
+const proof = "19 native drivers, each listed with what it was tested against. Free to use, no license keys.";
 const cta = { label: 'Install the Gateway', href: 'https://docs.hotloop.io/gateway/install/' };
 const faq = [
     { q: 'Is there an OPC UA to MQTT gateway that also keeps history?', a: 'HotLoop reads devices with native drivers, publishes them to MQTT and Sparkplug B, serves them as OPC UA, and keeps the history, all from one Gateway binary. The Edge Relay is the headless version of the MQTT side for a small box at the machine.' },
     { q: 'What are the Kepware alternatives for a plant that wants one binary?', a: 'HotLoop Gateway is one of the Kepware alternatives that adds the historian, the alarms, and Safe writes beside the drivers, and it has a free tier for home use. Business use goes through EmberNet, where it is free as well.' },
-    { q: 'What protocols does HotLoop Gateway speak?', a: 'Eighteen natively: OPC UA, Modbus TCP and RTU, MQTT and Sparkplug B, EtherNet/IP, S7comm, MTConnect, HTTP and REST, CODESYS, BACnet/IP, SNMP, UniFi Network, OPC UA PubSub (UADP), Shelly, Firmata, ONVIF, UniFi Protect, UniFi Access, and Box health. Kafka is available as an output. Each one is listed with what it was tested against.' },
+    { q: 'What protocols does HotLoop Gateway speak?', a: 'Nineteen natively: OPC UA, Modbus TCP and RTU, MQTT and Sparkplug B, EtherNet/IP, S7comm, MTConnect, HTTP and REST, CODESYS, BACnet/IP, SNMP, UniFi Network, OPC UA PubSub (UADP), Shelly, Firmata, text and serial protocols, ONVIF, UniFi Protect, UniFi Access, and Box health. Kafka is available as an output. Each one is listed with what it was tested against.' },
     { q: 'Is HotLoop a Kepware alternative?', a: 'If you use an OPC server to put PLC data in front of SCADA, historians, and MQTT, the Gateway does that job: native drivers on one side, an OPC UA server and MQTT on the other, with the history and the alarms in the same box.' },
     { q: 'Is there a free OPC UA gateway?', a: 'Home use of HotLoop is free, and so is use by schools, nonprofits, and government bodies. Business use goes through EmberNet, where it is free as well.' },
     { q: 'Can I read the source of an OPC UA gateway before I install it?', a: 'HotLoop\'s source is public under the HotLoop Source License Agreement 1.0, so you can read every line that touches your plant.' },
@@ -47,7 +47,7 @@ const blocks: ({ h: string } | { p: string } | { head: string[]; rows: string[][
   { p: 'HotLoop Edge and the Gateway run an OPC UA server, and the <a href="/integrations/opc-ua/">OPC UA gateway driver</a> subscribes to the servers you already have, so your SCADA reads what the Gateway collects from the Modbus, S7, and EtherNet/IP devices that never spoke OPC UA. It is the same job an OPC server does, with the historian and the alarms in the same process.' },
   { h: 'Looking for a Kepware alternative?' },
   { head: ['What you use the OPC server for', 'In HotLoop'], rows: [
-    ['Reaching PLCs and meters', 'Eighteen native drivers, each listed with what it was tested against.'],
+    ['Reaching PLCs and meters', 'Nineteen native drivers, each listed with what it was tested against.'],
     ['Feeding SCADA over OPC UA', 'An OPC UA server in Edge and the Gateway.'],
     ['Publishing to MQTT', 'MQTT and Sparkplug B, with the Edge Relay for a headless node at the machine.'],
     ['Keeping history', 'A built-in historian, plus writes out to your own database.'],

@@ -8,7 +8,7 @@ const extraFaq = [
   { q: 'Is there free HMI software that runs beside my PLCs?', a: 'Glass is free HMI software: web HMI screens for panel, wall and phone, with no license keys. One layout folds from a panel PC down to a phone. HotLoop already runs <a href="https://fireballindustries.com/case-studies/end-of-line-test-network/">live production lines</a>.' },
   { q: 'Is there open source HMI software for a plant?', a: 'HotLoop\'s source is public under the HotLoop Source License Agreement 1.0, so you can read every line behind a Glass screen. Home use is free, and business use goes through EmberNet, where it is free as well.' },
   { q: 'Is HotLoop a FUXA alternative?', a: 'FUXA is a web-based SCADA and HMI project under the MIT license. If you want the screen in the same program as the drivers, the historian, ISA-18.2 alarms and Safe writes, Glass is a FUXA alternative that comes with all of them.' },
-  { q: 'Which PLCs and protocols does it read?', a: 'Eighteen natively: OPC UA, Modbus TCP and RTU, MQTT and Sparkplug B, EtherNet/IP, S7comm, MTConnect, HTTP and REST, CODESYS, BACnet/IP, SNMP, UniFi Network, OPC UA PubSub (UADP), Shelly, Firmata, ONVIF, UniFi Protect, UniFi Access, and Box health. Each one is listed with what it was tested against.' },
+  { q: 'Which PLCs and protocols does it read?', a: 'Nineteen natively: OPC UA, Modbus TCP and RTU, MQTT and Sparkplug B, EtherNet/IP, S7comm, MTConnect, HTTP and REST, CODESYS, BACnet/IP, SNMP, UniFi Network, OPC UA PubSub (UADP), Shelly, Firmata, text and serial protocols, ONVIF, UniFi Protect, UniFi Access, and Box health. Each one is listed with what it was tested against.' },
   { q: 'Can it run more than one site?', a: 'Point one Gateway at the others and the Sites screen asks each of them the question it would answer itself. Each site keeps its own database, so a dead WAN link takes out a roll-up, never a plant.' },
 ];
 const extraMore = [{ label: 'Every integration and how far it has been proven', href: '/integrations/' }];
@@ -16,7 +16,7 @@ const table = `<h2>What your SCADA does today, and where HotLoop does it</h2>
   <table>
     <thead><tr><th>You need</th><th>In HotLoop</th></tr></thead>
     <tbody>
-      <tr><td>Talk to the PLCs</td><td>Eighteen native drivers, each listed with what it was tested against.</td></tr>
+      <tr><td>Talk to the PLCs</td><td>Nineteen native drivers, each listed with what it was tested against.</td></tr>
       <tr><td>Keep the history</td><td>A built-in historian, written out to your own PostgreSQL, TimescaleDB, SQL Server, InfluxDB, or MySQL and MariaDB as well. <a href="/gateway/#historian">See the PLC historian</a>.</td></tr>
       <tr><td>Raise the alarms</td><td>ISA-18.2 alarms, including the one that cleared before anyone saw it, with paging to ntfy, Gotify, Discord, webhook, and email.</td></tr>
       <tr><td>Show the plant</td><td>The Board for the wall, plus HotLoop Glass for a role or a physical screen.</td></tr>

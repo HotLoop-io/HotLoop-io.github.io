@@ -7,7 +7,7 @@
 - [HotLoop products](https://hotloop.io/products/): compare all eight, from the box beside one machine to the gateway for the whole site.
 - [HotLoop IoT](https://hotloop.io/iot/): reads the PLC, keeps the history and raises alarms on any low-cost box.
 - [HotLoop Edge](https://hotloop.io/edge/): IoT plus the machine layer, with store-and-forward that survives a dead WAN and an OPC UA server for your SCADA.
-- [HotLoop Gateway](https://hotloop.io/gateway/): PLC historian and MQTT historian in one box, with ISA-18.2 alarm management and eighteen native drivers.
+- [HotLoop Gateway](https://hotloop.io/gateway/): PLC historian and MQTT historian in one box, with ISA-18.2 alarm management and nineteen native drivers.
 - [HotLoop Edge Relay](https://hotloop.io/edge-relay/): polls equipment and forwards it over Sparkplug B, buffering to disk when the uplink is down.
 - [HotLoop Glass](https://hotloop.io/glass/): high performance HMI and web HMI software in a browser, on a panel, a wall and a phone.
 - [HotLoop Flow](https://hotloop.io/flow/): a Node-RED alternative in Go that runs your flows, with a ceiling on every queue.
@@ -18,18 +18,18 @@
 
 ## Solutions
 
-- [OPC UA gateway and Kepware alternative](https://hotloop.io/opc-ua-gateway/): eighteen native drivers, an OPC UA server for your SCADA, safe writes, ISA-18.2 alarms and a historian.
+- [OPC UA gateway and Kepware alternative](https://hotloop.io/opc-ua-gateway/): nineteen native drivers, an OPC UA server for your SCADA, safe writes, ISA-18.2 alarms and a historian.
 - [Modbus to MQTT gateway](https://hotloop.io/modbus-to-mqtt/): poll Modbus TCP or RTU and publish Sparkplug B with a disk buffer for dropped links.
 - [Unified namespace software](https://hotloop.io/unified-namespace/): Edge Relays publish from the machines, an MQTT broker is the hub and Gateway is the primary host.
 - [Node-RED alternatives that run your flows](https://hotloop.io/node-red-alternative/): HotLoop Flow runs your flows.json and adds deploy records and tracing.
-- [Free SCADA software and Ignition alternatives](https://hotloop.io/scada-alternative/): 18 drivers, a historian, ISA-18.2 alarms and Glass screens.
+- [Free SCADA software and Ignition alternatives](https://hotloop.io/scada-alternative/): 19 drivers, a historian, ISA-18.2 alarms and Glass screens.
 - [CODESYS WebVisu alternative](https://hotloop.io/codesys-webvisu-alternative/): a CODESYS HMI outside the runtime, over its own OPC UA server.
 - [LabVIEW alternatives](https://hotloop.io/labview-alternative/): HotLoop FlowLab reads your VIs, runs the bench and opens the panel on a phone.
 - [UniFi in HotLoop](https://hotloop.io/unifi/): the plant network as a device, with commands you arm.
 
 ## Integrations
 
-- [Integrations](https://hotloop.io/integrations/): eighteen native Gateway drivers and 117 Flow nodes, each listed with what it was tested against.
+- [Integrations](https://hotloop.io/integrations/): nineteen native Gateway drivers and 117 Flow nodes, each listed with what it was tested against.
 - [Modbus TCP](https://hotloop.io/integrations/modbus/), [OPC UA](https://hotloop.io/integrations/opc-ua/), [MQTT Sparkplug B](https://hotloop.io/integrations/mqtt-sparkplug/), [OPC UA PubSub](https://hotloop.io/integrations/opcua-pubsub/), [EtherNet/IP](https://hotloop.io/integrations/ethernet-ip/), [Siemens S7](https://hotloop.io/integrations/s7comm/), [CODESYS](https://hotloop.io/integrations/codesys/), [BACnet/IP](https://hotloop.io/integrations/bacnet/), [SNMP](https://hotloop.io/integrations/snmp/), [MTConnect](https://hotloop.io/integrations/mtconnect/).
 
 ## EmberNet
