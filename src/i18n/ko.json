@@ -1408,7 +1408,7 @@
   "fp.desc": "HotLoop의 모든 기능과 이를 포함한 제품, 각 기능이 없애 주는 문제를 확인하세요. 무료로 사용할 수 있습니다. 엔지니어와 상담하세요.",
   "fp.eyebrow": "기능",
   "fp.h1": "HotLoop의 모든 기능과 각 기능이 없애 주는 문제",
-  "fp.intro": "PLC에는 데이터가 있고, 연결할 때마다 하나의 프로젝트가 됩니다. HotLoop은 PLC 옆에 놓이는 공장 자동화 소프트웨어입니다. 모든 PLC를 연결하고, 데이터를 수집하고, 필요한 곳으로 옮기고, 그 데이터로 자동화합니다. 비용은 들지 않습니다. HotLoop은 라이선스 키 없이 무료로 사용할 수 있고 EmberNet에 포함되어 있습니다. 이미 <a href=\"https://fireballindustries.com/case-studies/end-of-line-test-network/\">실제 생산 라인</a>을 가동하고 있습니다. 문제를 해결해 주는 기능을 고르고, 어떤 제품이 포함하는지 확인하고, 오늘 바로 시작하세요.",
+  "fp.intro": "PLC에는 데이터가 있고, 연결할 때마다 하나의 프로젝트가 됩니다. HotLoop은 PLC 옆에 놓이는 공장 자동화 소프트웨어입니다. 모든 PLC를 연결하고, 데이터를 수집하고, 필요한 곳으로 옮기고, 그 데이터로 자동화합니다. 비용은 들지 않습니다. HotLoop은 라이선스 키 없이 무료로 사용할 수 있습니다. HotLoop은 업무용으로는 EmberNet에서만 배포되며, 추가 비용은 없습니다. 이미 <a href=\"https://fireballindustries.com/case-studies/end-of-line-test-network/\">실제 생산 라인</a>을 가동하고 있습니다. 문제를 해결해 주는 기능을 고르고, 어떤 제품이 포함하는지 확인하고, 오늘 바로 시작하세요.",
   "fp.matrixLink": "여덟 개 제품에서 모든 기능 비교하기",
   "fp.navLabel": "이 페이지의 내용",
   "fp.lblPain": "문제",

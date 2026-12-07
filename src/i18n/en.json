@@ -1408,7 +1408,7 @@
   "fp.desc": "See every HotLoop feature, which products carry it and the problem each one removes. Free to use. Talk to an engineer.",
   "fp.eyebrow": "Features",
   "fp.h1": "Every HotLoop feature, and the problem each one removes",
-  "fp.intro": "Your PLCs hold the data, and every connection turns into a project. HotLoop is plant-floor automation software that sits beside your PLCs. It connects every PLC, collects the data, moves it where it needs to go and automates on it. You pay nothing: HotLoop is free to use with no license keys, and it comes included with EmberNet. It already runs <a href=\"https://fireballindustries.com/case-studies/end-of-line-test-network/\">live production lines</a>. Pick the feature that fixes your problem, see which products carry it, and start today.",
+  "fp.intro": "Your PLCs hold the data, and every connection turns into a project. HotLoop is plant-floor automation software that sits beside your PLCs. It connects every PLC, collects the data, moves it where it needs to go and automates on it. You pay nothing: HotLoop is free to use with no license keys. HotLoop is distributed professionally only on EmberNet, at no additional cost. It already runs <a href=\"https://fireballindustries.com/case-studies/end-of-line-test-network/\">live production lines</a>. Pick the feature that fixes your problem, see which products carry it, and start today.",
   "fp.matrixLink": "Compare every feature across all eight products",
   "fp.navLabel": "On this page",
   "fp.lblPain": "The problem",

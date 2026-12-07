@@ -1408,7 +1408,7 @@
   "fp.desc": "查看 HotLoop 的每项功能、哪些产品包含它,以及它消除的问题。可免费使用。欢迎联系工程师。",
   "fp.eyebrow": "功能",
   "fp.h1": "HotLoop 的每项功能,以及它消除的问题",
-  "fp.intro": "您的 PLC 握有数据,而每一次连接都会变成一个项目。HotLoop 是部署在 PLC 旁边的工厂自动化软件。它连接每一台 PLC,采集数据,把数据送到需要的地方,并基于数据做自动化。您无需付费:HotLoop 免费使用,没有许可证密钥,并随 EmberNet 一起提供。它已经在运行<a href=\"https://fireballindustries.com/case-studies/end-of-line-test-network/\">在线生产线</a>。选择能解决您问题的功能,看看哪些产品包含它,今天就开始。",
+  "fp.intro": "您的 PLC 握有数据,而每一次连接都会变成一个项目。HotLoop 是部署在 PLC 旁边的工厂自动化软件。它连接每一台 PLC,采集数据,把数据送到需要的地方,并基于数据做自动化。您无需付费:HotLoop 免费使用,没有许可证密钥。HotLoop 的专业用途仅通过 EmberNet 分发，无额外费用。它已经在运行<a href=\"https://fireballindustries.com/case-studies/end-of-line-test-network/\">在线生产线</a>。选择能解决您问题的功能,看看哪些产品包含它,今天就开始。",
   "fp.matrixLink": "在全部八个产品中对比每项功能",
   "fp.navLabel": "本页内容",
   "fp.lblPain": "问题",

@@ -1408,7 +1408,7 @@
   "fp.desc": "Scopri ogni funzione di HotLoop, quali prodotti la includono e il problema che risolve. Uso gratuito. Parla con un ingegnere.",
   "fp.eyebrow": "Funzioni",
   "fp.h1": "Ogni funzione di HotLoop e il problema che risolve",
-  "fp.intro": "I tuoi PLC custodiscono i dati, e ogni collegamento diventa un progetto. HotLoop è un software di automazione di fabbrica che sta accanto ai tuoi PLC. Collega ogni PLC, raccoglie i dati, li porta dove servono e automatizza partendo da essi. Non paghi nulla: HotLoop è gratuito, senza chiavi di licenza, ed è incluso con EmberNet. Gestisce già <a href=\"https://fireballindustries.com/case-studies/end-of-line-test-network/\">linee di produzione attive</a>. Scegli la funzione che risolve il tuo problema, guarda quali prodotti la includono e parti oggi stesso.",
+  "fp.intro": "I tuoi PLC custodiscono i dati, e ogni collegamento diventa un progetto. HotLoop è un software di automazione di fabbrica che sta accanto ai tuoi PLC. Collega ogni PLC, raccoglie i dati, li porta dove servono e automatizza partendo da essi. Non paghi nulla: HotLoop è gratuito, senza chiavi di licenza. HotLoop è distribuito a livello professionale solo su EmberNet, senza costi aggiuntivi. Gestisce già <a href=\"https://fireballindustries.com/case-studies/end-of-line-test-network/\">linee di produzione attive</a>. Scegli la funzione che risolve il tuo problema, guarda quali prodotti la includono e parti oggi stesso.",
   "fp.matrixLink": "Confronta ogni funzione sugli otto prodotti",
   "fp.navLabel": "In questa pagina",
   "fp.lblPain": "Il problema",

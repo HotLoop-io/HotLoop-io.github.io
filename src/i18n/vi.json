@@ -1408,7 +1408,7 @@
   "fp.desc": "Xem mọi tính năng của HotLoop, sản phẩm nào có tính năng đó và vấn đề mà mỗi tính năng loại bỏ. Dùng miễn phí. Trao đổi với kỹ sư.",
   "fp.eyebrow": "Tính năng",
   "fp.h1": "Mọi tính năng của HotLoop và vấn đề mà mỗi tính năng loại bỏ",
-  "fp.intro": "PLC của bạn giữ dữ liệu, và mỗi kết nối lại trở thành một dự án. HotLoop là phần mềm tự động hóa nhà máy đặt cạnh PLC của bạn. Nó kết nối mọi PLC, thu thập dữ liệu, chuyển dữ liệu đến nơi cần và tự động hóa dựa trên đó. Bạn không trả đồng nào: HotLoop dùng miễn phí, không cần khóa giấy phép, và đi kèm sẵn với EmberNet. Nó đã chạy các <a href=\"https://fireballindustries.com/case-studies/end-of-line-test-network/\">dây chuyền sản xuất thực</a>. Hãy chọn tính năng giải quyết vấn đề của bạn, xem sản phẩm nào có và bắt đầu ngay hôm nay.",
+  "fp.intro": "PLC của bạn giữ dữ liệu, và mỗi kết nối lại trở thành một dự án. HotLoop là phần mềm tự động hóa nhà máy đặt cạnh PLC của bạn. Nó kết nối mọi PLC, thu thập dữ liệu, chuyển dữ liệu đến nơi cần và tự động hóa dựa trên đó. Bạn không trả đồng nào: HotLoop dùng miễn phí, không cần khóa giấy phép. HotLoop chỉ được phân phối chuyên nghiệp trên EmberNet, không tính thêm chi phí. Nó đã chạy các <a href=\"https://fireballindustries.com/case-studies/end-of-line-test-network/\">dây chuyền sản xuất thực</a>. Hãy chọn tính năng giải quyết vấn đề của bạn, xem sản phẩm nào có và bắt đầu ngay hôm nay.",
   "fp.matrixLink": "So sánh mọi tính năng trên cả tám sản phẩm",
   "fp.navLabel": "Trên trang này",
   "fp.lblPain": "Vấn đề",
