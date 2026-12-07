@@ -315,7 +315,7 @@
   "gw.btnBreak": "Prova a rompere Safe writes",
   "gw.l1": "Dove si colloca",
   "gw.h2a": "Il vertice della gamma. Tutto, per l'intero sito.",
-  "gw.p1": "HotLoop è un'unica base di codice distribuita come quattro prodotti, tutti nello stesso rilascio. <a href=\"/iot/\">IoT</a> è la base di automazione, <a href=\"/edge/\">Edge</a> aggiunge il livello macchina, e il Gateway è entrambi più ciò che serve a un intero sito: gestione della flotta, riepiloghi multisito e report pianificati. L'<a href=\"/edge-relay/\">Edge Relay</a> è quello senza schermo che legge e inoltra.",
+  "gw.p1": "HotLoop è un'unica base di codice distribuita come quattro prodotti, tutti nello stesso rilascio. <a href=\"/iot/\">IoT</a> è la base di automazione, <a href=\"/edge/\">Edge</a> aggiunge schermate operatore sulla macchina, e il Gateway è entrambi più ciò che serve a un intero sito: gestione della flotta, riepiloghi multisito e report pianificati. L'<a href=\"/edge-relay/\">Edge Relay</a> è quello senza schermo che legge e inoltra.",
   "gw.p2": "Tutti e quattro sono usciti nella {version}. Se ti serve un solo dispositivo che gestisca un intero sito, questo è il dispositivo. Se il dispositivo sta accanto a una macchina, <a href=\"/edge/\">Edge</a> è più piccolo.",
   "gw.l2": "Cosa ha solo il Gateway",
   "gw.l3": "Safe writes",

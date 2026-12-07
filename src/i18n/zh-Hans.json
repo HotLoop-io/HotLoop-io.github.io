@@ -315,7 +315,7 @@
   "gw.btnBreak": "试试打破 Safe writes",
   "gw.l1": "它的位置",
   "gw.h2a": "产品阵容的顶端。整个站点所需的一切。",
-  "gw.p1": "HotLoop 是一套代码，作为四款产品出货，全部在同一个发布里。<a href=\"/iot/\">IoT</a> 是自动化基础，<a href=\"/edge/\">Edge</a> 增加设备层，Gateway 则是这两者再加上整个站点需要的：设备群管理、多站点汇总和定时报告。<a href=\"/edge-relay/\">Edge Relay</a> 是没有界面、只轮询和转发的那一款。",
+  "gw.p1": "HotLoop 是一套代码，作为四款产品出货，全部在同一个发布里。<a href=\"/iot/\">IoT</a> 是自动化基础，<a href=\"/edge/\">Edge</a> 增加机器旁的操作员画面，Gateway 则是这两者再加上整个站点需要的：设备群管理、多站点汇总和定时报告。<a href=\"/edge-relay/\">Edge Relay</a> 是没有界面、只轮询和转发的那一款。",
   "gw.p2": "四款都已在 {version} 中发布。如果您需要一台设备运行整个站点，就是它。如果设备放在一台机器旁，<a href=\"/edge/\">Edge</a> 更小。",
   "gw.l2": "只有 Gateway 才有的",
   "gw.l3": "Safe writes",

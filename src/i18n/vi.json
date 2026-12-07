@@ -315,7 +315,7 @@
   "gw.btnBreak": "Thử phá Safe writes",
   "gw.l1": "Nó nằm ở đâu",
   "gw.h2a": "Đỉnh của dòng sản phẩm. Mọi thứ, cho cả địa điểm.",
-  "gw.p1": "HotLoop là một mã nguồn phát hành thành bốn sản phẩm, đều trong cùng một bản phát hành. <a href=\"/iot/\">IoT</a> là nền tự động hóa, <a href=\"/edge/\">Edge</a> thêm lớp máy móc, còn Gateway là cả hai cộng với những gì cả địa điểm cần: quản lý đội thiết bị, tổng hợp nhiều địa điểm và báo cáo theo lịch. <a href=\"/edge-relay/\">Edge Relay</a> là bản không có màn hình, chỉ thu thập và chuyển tiếp.",
+  "gw.p1": "HotLoop là một mã nguồn phát hành thành bốn sản phẩm, đều trong cùng một bản phát hành. <a href=\"/iot/\">IoT</a> là nền tự động hóa, <a href=\"/edge/\">Edge</a> thêm màn hình vận hành ngay tại máy, còn Gateway là cả hai cộng với những gì cả địa điểm cần: quản lý đội thiết bị, tổng hợp nhiều địa điểm và báo cáo theo lịch. <a href=\"/edge-relay/\">Edge Relay</a> là bản không có màn hình, chỉ thu thập và chuyển tiếp.",
   "gw.p2": "Cả bốn đều đã ra ở {version}. Nếu bạn cần một thiết bị chạy cả địa điểm, đây là thiết bị đó. Nếu thiết bị đặt cạnh một máy, <a href=\"/edge/\">Edge</a> nhỏ hơn.",
   "gw.l2": "Những gì chỉ Gateway có",
   "gw.l3": "Safe writes",

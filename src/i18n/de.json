@@ -315,7 +315,7 @@
   "gw.btnBreak": "Versuchen Sie, Safe writes zu knacken",
   "gw.l1": "Wo es hinpasst",
   "gw.h2a": "Die Spitze der Produktpalette. Alles, für den ganzen Standort.",
-  "gw.p1": "HotLoop ist eine Codebasis, die als vier Produkte ausgeliefert wird, alle im selben Release. <a href=\"/iot/\">IoT</a> ist die Automatisierungsbasis, <a href=\"/edge/\">Edge</a> fügt die Maschinenebene hinzu, und das Gateway ist beides plus das, was ein ganzer Standort braucht: Flottenverwaltung, standortübergreifende Zusammenfassungen und geplante Berichte. Das <a href=\"/edge-relay/\">Edge Relay</a> ist das ohne Bildschirm, das abfragt und weiterleitet.",
+  "gw.p1": "HotLoop ist eine Codebasis, die als vier Produkte ausgeliefert wird, alle im selben Release. <a href=\"/iot/\">IoT</a> ist die Automatisierungsbasis, <a href=\"/edge/\">Edge</a> fügt Bedienerbildschirme an der Maschine hinzu, und das Gateway ist beides plus das, was ein ganzer Standort braucht: Flottenverwaltung, standortübergreifende Zusammenfassungen und geplante Berichte. Das <a href=\"/edge-relay/\">Edge Relay</a> ist das ohne Bildschirm, das abfragt und weiterleitet.",
   "gw.p2": "Alle vier sind in {version} erschienen. Brauchen Sie eine Box, die einen ganzen Standort betreibt, ist dies die Box. Steht die Box neben einer Maschine, ist <a href=\"/edge/\">Edge</a> kleiner.",
   "gw.l2": "Was nur das Gateway hat",
   "gw.l3": "Safe writes",

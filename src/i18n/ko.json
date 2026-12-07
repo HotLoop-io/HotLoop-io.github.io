@@ -315,7 +315,7 @@
   "gw.btnBreak": "Safe writes를 뚫어 보세요",
   "gw.l1": "위치",
   "gw.h2a": "제품군의 정점. 사이트 전체를 위한 모든 것.",
-  "gw.p1": "HotLoop은 하나의 코드베이스를 네 가지 제품으로 내놓으며, 모두 같은 릴리스입니다. <a href=\"/iot/\">IoT</a>는 자동화 기반이고, <a href=\"/edge/\">Edge</a>는 설비 계층을 더하며, Gateway는 그 둘에 사이트 전체에 필요한 장비군 관리, 다중 사이트 집계, 예약 보고서를 더한 것입니다. <a href=\"/edge-relay/\">Edge Relay</a>는 화면 없이 수집하고 전달하는 제품입니다.",
+  "gw.p1": "HotLoop은 하나의 코드베이스를 네 가지 제품으로 내놓으며, 모두 같은 릴리스입니다. <a href=\"/iot/\">IoT</a>는 자동화 기반이고, <a href=\"/edge/\">Edge</a>는 기계 옆 운영자 화면을 더하며, Gateway는 그 둘에 사이트 전체에 필요한 장비군 관리, 다중 사이트 집계, 예약 보고서를 더한 것입니다. <a href=\"/edge-relay/\">Edge Relay</a>는 화면 없이 수집하고 전달하는 제품입니다.",
   "gw.p2": "네 가지 모두 {version}에 나와 있습니다. 장비 한 대로 사이트 전체를 운영해야 한다면 이 장비입니다. 장비가 설비 한 대 옆에 있다면 <a href=\"/edge/\">Edge</a>가 더 작습니다.",
   "gw.l2": "Gateway에만 있는 것",
   "gw.l3": "Safe writes",

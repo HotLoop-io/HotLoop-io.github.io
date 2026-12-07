@@ -315,7 +315,7 @@
   "gw.btnBreak": "Prøv å knekke Safe writes",
   "gw.l1": "Hvor den passer",
   "gw.h2a": "Toppen av produktserien. Alt, for hele lokasjonen.",
-  "gw.p1": "HotLoop er én kodebase levert som fire produkter, alle i samme utgivelse. <a href=\"/iot/\">IoT</a> er automatiseringsgrunnlaget, <a href=\"/edge/\">Edge</a> legger til maskinlaget, og Gateway er begge pluss det en hel lokasjon trenger: flåtestyring, oppsummeringer på tvers av lokasjoner og planlagte rapporter. <a href=\"/edge-relay/\">Edge Relay</a> er den uten skjerm som leser og videresender.",
+  "gw.p1": "HotLoop er én kodebase levert som fire produkter, alle i samme utgivelse. <a href=\"/iot/\">IoT</a> er automatiseringsgrunnlaget, <a href=\"/edge/\">Edge</a> legger til operatørskjermer ved maskinen, og Gateway er begge pluss det en hel lokasjon trenger: flåtestyring, oppsummeringer på tvers av lokasjoner og planlagte rapporter. <a href=\"/edge-relay/\">Edge Relay</a> er den uten skjerm som leser og videresender.",
   "gw.p2": "Alle fire er ute i {version}. Trenger du én boks som driver en hel lokasjon, er dette boksen. Står boksen ved siden av én maskin, er <a href=\"/edge/\">Edge</a> mindre.",
   "gw.l2": "Hva bare Gateway har",
   "gw.l3": "Safe writes",
