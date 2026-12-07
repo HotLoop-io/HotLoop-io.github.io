@@ -79,7 +79,7 @@
       "Real Modbus servers over TCP",
       "Bare metal (2026-11-17)"
     ],
-    "summary": "The 1979 workhorse. PLCs, VFDs, power meters, RTUs, and the fallback of every gateway that has nothing better.",
+    "summary": "The most common industrial protocol, in use since 1979. PLCs, VFDs, power meters, RTUs, and the fallback of every gateway that has nothing better.",
     "vendors": [],
     "addressExamples": [],
     "trap": "Word order is the setting people get wrong, and a float read with the wrong order is not obviously wrong on a screen. It is a plausible number that is not the truth.",

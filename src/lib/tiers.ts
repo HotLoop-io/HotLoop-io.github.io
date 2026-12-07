@@ -8,7 +8,7 @@ export const TIERS: Record<Tier, { label: string; chip: 'ok' | 'warn' | 'info' |
   native: {
     label: 'Native drivers',
     chip: 'ok',
-    blurb: 'Compiled into one program, so you install no plugin and buy no driver pack.',
+    blurb: 'All 19 drivers come built in, so there are no plugins to install and no driver packs to buy.',
   },
   'gateway-mode': {
     label: 'Gateway mode',
