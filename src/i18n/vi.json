@@ -2251,5 +2251,9 @@
   "x.d5fc067298": "Bộ lưu lịch sử PLC giữ mọi số đọc, trên bất kỳ thiết bị giá rẻ nào",
   "x.703bad95b6": "Một lần ngắt tự hết sẽ biến mất vào sáng hôm sau. HotLoop Gateway giữ mọi số đọc và mọi cảnh báo, để ca sau thấy chuyện gì đã xảy ra. Dùng tại nhà là miễn phí, không cần khóa giấy phép.",
   "x.66b8640133": "Cài HotLoop IoT",
-  "x.b20c9c407d": "Tạo màn hình Glass đầu tiên của bạn"
+  "x.b20c9c407d": "Tạo màn hình Glass đầu tiên của bạn",
+  "pr.serial-protocols.sum": "Bộ thu, máy chiếu, màn hình và bộ chuyển, chỉ với một trình điều khiển qua socket, bộ chuyển đổi mạng hoặc cổng nối tiếp USB.",
+  "pr.serial-protocols.va1": "ser2net 4 qua RFC 2217, socket thường và thiết bị nối tiếp",
+  "pr.serial-protocols.b1": "Một trình điều khiển nói chuyện với thiết bị dùng dòng văn bản hoặc khung đơn giản, và chạy giống nhau qua TCP, bộ chuyển đổi nối tiếp RFC 2217 và cổng nối tiếp USB. Bộ chuyển đổi ở chế độ Modbus là một thiết bị Modbus. Giao thức là một định nghĩa nằm trong HotLoop: một tệp YAML ngắn cho việc đóng khung, một tập lệnh Lua chạy trong hộp cát cho những gì mẫu không nói được, và các vector kiểm thử phải qua trước khi lưu.",
+  "pr.serial-protocols.b2": "Khoảng hai mươi lăm dòng thiết bị có sẵn để dùng, từ bộ thu Denon và Yamaha đến máy chiếu PJLink, bộ chuyển Extron và Kramer, và bộ điều khiển năng lượng mặt trời Victron. Hãy tự viết định nghĩa trong trình soạn thảo có bảng điều khiển trực tiếp, cài thêm từ thư viện EmberNet App Store chỉ bằng một cú nhấp, hoặc để trình dựng AI soạn định nghĩa từ sổ tay của nhà sản xuất."
 }

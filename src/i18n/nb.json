@@ -2251,5 +2251,9 @@
   "x.d5fc067298": "En PLS-historiker som beholder hver måling, på en hvilken som helst rimelig boks",
   "x.703bad95b6": "En utløsning som går tilbake av seg selv, er borte om morgenen. HotLoop Gateway beholder hver måling og hver alarm, så neste skift ser hva som skjedde. Bruk hjemme er gratis, uten lisensnøkler.",
   "x.66b8640133": "Installer HotLoop IoT",
-  "x.b20c9c407d": "Bygg din første Glass-skjerm"
+  "x.b20c9c407d": "Bygg din første Glass-skjerm",
+  "pr.serial-protocols.sum": "Mottakere, prosjektorer, skjermer og brytere, med én driver over en socket, en nettverksadapter eller en USB-seriell port.",
+  "pr.serial-protocols.va1": "ser2net 4 over RFC 2217, en vanlig socket og en seriell enhet",
+  "pr.serial-protocols.b1": "Én driver snakker med utstyr som bruker tekstlinjer eller enkle rammer, og den fungerer likt over TCP, en seriell RFC 2217-adapter og en USB-seriell port. En adapter i Modbus-modus er en Modbus-enhet. Protokollen er en definisjon inne i HotLoop: en kort YAML-fil for rammingen, et isolert Lua-skript for det en mal ikke kan si, og testvektorer som må bestå før den lagres.",
+  "pr.serial-protocols.b2": "Rundt tjuefem enhetsfamilier er klare til bruk, fra Denon- og Yamaha-mottakere til PJLink-prosjektorer, Extron- og Kramer-brytere og Victron-solregulatorer. Skriv din egen i editoren med sin levende konsoll, installer flere fra biblioteket i EmberNet App Store med ett klikk, eller la KI-byggeren skrive en definisjon ut fra produsentens håndbok."
 }

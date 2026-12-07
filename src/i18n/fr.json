@@ -2251,5 +2251,9 @@
   "x.d5fc067298": "Un historien d'automate qui garde chaque mesure, sur n'importe quel boîtier économique",
   "x.703bad95b6": "Un déclenchement qui s'efface tout seul a disparu au matin. Le HotLoop Gateway garde chaque mesure et chaque alarme, pour que l'équipe suivante voie ce qui s'est passé. L'usage à la maison est gratuit, sans clé de licence.",
   "x.66b8640133": "Installez HotLoop IoT",
-  "x.b20c9c407d": "Créez votre premier écran Glass"
+  "x.b20c9c407d": "Créez votre premier écran Glass",
+  "pr.serial-protocols.sum": "Récepteurs, projecteurs, écrans et commutateurs, avec un seul pilote sur un socket, un adaptateur réseau ou un port série USB.",
+  "pr.serial-protocols.va1": "ser2net 4 sur RFC 2217, un socket simple et un périphérique série",
+  "pr.serial-protocols.b1": "Un seul pilote parle aux équipements qui échangent des lignes de texte ou des trames simples, et il fonctionne de la même façon sur TCP, un adaptateur série RFC 2217 et un port série USB. Un adaptateur en mode Modbus est un appareil Modbus. Le protocole est une définition dans HotLoop : un court fichier YAML pour le cadrage, un script Lua isolé pour ce qu'un modèle ne peut pas dire, et des vecteurs de test qui doivent passer avant l'enregistrement.",
+  "pr.serial-protocols.b2": "Environ vingt-cinq familles d'appareils sont prêtes à l'emploi, des récepteurs Denon et Yamaha aux projecteurs PJLink, des commutateurs Extron et Kramer aux régulateurs solaires Victron. Écrivez la vôtre dans l'éditeur avec sa console en direct, installez-en d'autres depuis la bibliothèque de l'App Store EmberNet en un clic, ou laissez le constructeur IA rédiger une définition à partir du manuel du fabricant."
 }

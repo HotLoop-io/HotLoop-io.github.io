@@ -2251,5 +2251,9 @@
   "x.d5fc067298": "保存每一个读数的 PLC 历史库，任意低成本设备即可运行",
   "x.703bad95b6": "自行恢复的跳闸，到早上就没了。HotLoop Gateway 保存每一个读数和每一条报警，下一个班次能看到发生了什么。家庭使用免费，不需要许可证密钥。",
   "x.66b8640133": "安装 HotLoop IoT",
-  "x.b20c9c407d": "创建您的第一个 Glass 屏幕"
+  "x.b20c9c407d": "创建您的第一个 Glass 屏幕",
+  "pr.serial-protocols.sum": "接收机、投影仪、显示器和切换器，用一个驱动，通过套接字、网络适配器或 USB 串口连接。",
+  "pr.serial-protocols.va1": "通过 RFC 2217、普通套接字和串口设备的 ser2net 4",
+  "pr.serial-protocols.b1": "一个驱动就能与使用文本行或简单帧的设备通信，在 TCP、RFC 2217 串口适配器和 USB 串口上的工作方式完全相同。处于 Modbus 模式的适配器就是 Modbus 设备。协议是 HotLoop 里的一份定义：一个负责分帧的简短 YAML 文件，一个处理模板说不清的部分的沙箱 Lua 脚本，以及保存前必须通过的测试向量。",
+  "pr.serial-protocols.b2": "约二十五个设备系列开箱即用，从 Denon 和 Yamaha 接收机到 PJLink 投影仪、Extron 和 Kramer 切换器，再到 Victron 太阳能控制器。你可以在带实时控制台的编辑器里写自己的定义，一键从 EmberNet App Store 库安装更多，也可以让 AI 构建器根据厂商手册起草定义。"
 }
