@@ -699,7 +699,7 @@
   "fw.desc": "Kjører Node-RED-flytene dine på en raskere motor som fortsetter å gå når en database stopper opp. Gratis for hjemmebruk.",
   "fw.ogAlt": "HotLoop Flow, en flytmotor i én statisk Go-binærfil.",
   "fw.chip": "Lisens: HotLoop Source 1.0",
-  "fw.h1": "Koble anlegget. Gjennomgå det som kode.",
+  "fw.h1": "Bygg anleggslogikk ved å tegne den, og se hver endring før den går i drift.",
   "fw.lede": "Bygg anleggslogikk ved å tegne den, i et lite program med eget redigeringsverktøy. Hver endring lagres, og du kan angre hvilken som helst. Data venter ut et avbrudd i stedet for å gå tapt. Den leser også din eksisterende <code>flows.json</code>, så du tar med deg det du har.",
   "fw.nStrong": "HotLoop Flow {version} er ute. Én merkelig verdi kan ikke lenger ta ned anleggets Flow, function-nodene kjører await og promises, og alle 62 av Node-REDs egne eksempelflyter gir det Node-RED gir. Ingenting endres i flytene, innstillingene eller chartet ditt.",
   "fw.nBody": "Koden ligger på <a href=\"https://github.com/HotLoop-io/hotloop-flow\">github.com/HotLoop-io/hotloop-flow</a>. Den kjører på amd64 og arm64, så hver maskin henter sin egen, og det finnes et chart for Kubernetes. Å oppgradere er et vanlig bytte av image, og <a href=\"/releases/flow/#flow-{version}\">utgivelsesnotatene</a> sier hva hver versjon endrer før du gjør det. Flow er under HotLoop Source License Agreement 1.0, og bruk hjemme er gratis.",

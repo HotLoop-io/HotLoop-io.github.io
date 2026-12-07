@@ -699,7 +699,7 @@
   "fw.desc": "Node-RED のフローを、データベースが止まっても動き続ける、より速いエンジンで実行します。家庭では無料です。",
   "fw.ogAlt": "HotLoop Flow、Goの静的バイナリ1つのフローエンジン。",
   "fw.chip": "ライセンス: HotLoop Source 1.0",
-  "fw.h1": "工場をつなぐ。コードのようにレビューする。",
+  "fw.h1": "工場のロジックは、描いて作る。すべての変更は、本番に出る前に確認できる。",
   "fw.lede": "プラントのロジックを、描いて作ります。専用エディターを持つ小さなプログラム 1 つで足ります。変更はすべて保存され、どれでも元に戻せます。データは失われず、障害が過ぎるのを待ちます。既存の <code>flows.json</code> もそのまま読み込めるので、今あるものを持ち込めます。",
   "fw.nStrong": "HotLoop Flow {version} を公開しました。おかしな値が1つあっても工場のFlowが落ちることはなくなり、functionノードでawaitとpromiseが使え、Node-RED自身のサンプルフロー62本すべてがNode-REDと同じ結果になります。お使いのフロー、設定、チャートは何も変わりません。",
   "fw.nBody": "コードは <a href=\"https://github.com/HotLoop-io/hotloop-flow\">github.com/HotLoop-io/hotloop-flow</a> にあります。amd64とarm64で動き、各マシンが自分用のイメージを取得します。Kubernetes用のチャートもあります。アップグレードはイメージの入れ替えだけで、<a href=\"/releases/flow/#flow-{version}\">リリースノート</a>で各バージョンの変更点を事前に確認できます。FlowはHotLoop Source License Agreement 1.0のもとで提供され、家庭での利用は無料です。",
