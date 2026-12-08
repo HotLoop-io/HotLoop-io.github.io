@@ -1,0 +1,11 @@
+---
+// The Modbus TCP port page in each of the other thirteen languages, at /<language>/modbus-tcp-port/.
+import ModbusTcpPort from '../../views/ModbusTcpPort.astro';
+import { OTHERS } from '../../i18n/locales';
+
+export function getStaticPaths() {
+  return OTHERS.map((l) => ({ params: { lang: l.path } }));
+}
+---
+
+<ModbusTcpPort />

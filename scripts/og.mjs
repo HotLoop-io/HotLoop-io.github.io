@@ -154,6 +154,7 @@ const pages = [
   ['labview-alternative', 'A LabVIEW alternative for test benches', 'FlowLab draws the diagram, runs the bench, and reads your VIs.', 'FlowLab'],
   ['scada-alternative', 'A SCADA alternative that starts on a Pi', 'Drivers, a historian, ISA-18.2 alarms, and a wall screen in one program.', 'Gateway'],
   ['codesys-webvisu-alternative', 'A CODESYS HMI outside the runtime', 'HotLoop for CODESYS reads your PLC over OPC UA and imports your visualization.', 'CODESYS'],
+  ['modbus-tcp-port', 'Modbus TCP port 502: read every device the first time', 'The port, the unit ID and the word order in one guide, then every value to MQTT.', 'Gateway'],
   ['opc-ua-gateway', 'An OPC UA gateway and Kepware alternative', 'Nineteen native drivers, an OPC UA server, Safe writes, and a historian.', 'Gateway'],
   ['modbus-to-mqtt', 'Modbus to MQTT, as Sparkplug B', 'Poll Modbus TCP and RTU and publish to MQTT, with a disk buffer for the outage.', 'Edge Relay'],
   ['unified-namespace', 'A unified namespace on Sparkplug B', 'Edge Relays, a broker, and a Gateway as the primary host.', 'Guide'],
