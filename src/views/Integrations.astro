@@ -149,6 +149,24 @@ const note = (type: string, fallback: string) => (other && fallback ? t(`nd.${ty
 
     <p class="fine muted">{t('int.fine')}</p>
   </section>
+  <section class="wrap-wide cascade" id="cascade-mcp">
+    <div class="section-head">
+      <span class="label">HotLoop Cascade</span>
+      <h2>{t('int.h2c')}</h2>
+      <p class="lede">{t('int.cLede')}</p>
+    </div>
+    <div class="grid grid-2">
+      <div class="card">
+        <h3>{t('int.cSrvT')}</h3>
+        <p>{t('int.cSrvB')}</p>
+      </div>
+      <div class="card">
+        <h3>{t('int.cCliT')}</h3>
+        <p>{t('int.cCliB')}</p>
+      </div>
+    </div>
+    <p><a class="btn" href="https://docs.hotloop.io/cascade/mcp/">{t('int.cDocs')}</a></p>
+  </section>
   <AlsoSee heading="Pick a gateway, then read the guides" items={[{ label: "OPC UA gateway driver", href: "/integrations/opc-ua/" }, { label: "Modbus TCP gateway driver", href: "/integrations/modbus/" }, { label: "Sparkplug B gateway driver", href: "/integrations/mqtt-sparkplug/" }, { label: "Siemens S7 gateway driver", href: "/integrations/s7comm/" }, { label: "EtherNet/IP gateway driver", href: "/integrations/ethernet-ip/" }, { label: "OPC UA PubSub driver", href: "/integrations/opcua-pubsub/" }, { label: "A SCADA alternative", href: "/scada-alternative/" }, { label: "An OPC UA gateway and Kepware alternative", href: "/opc-ua-gateway/" }, { label: "Modbus to MQTT, step by step", href: "/modbus-to-mqtt/" }, { label: "A unified namespace on Sparkplug B", href: "/unified-namespace/" }]} />
 </Base>
 
@@ -158,7 +176,7 @@ const note = (type: string, fallback: string) => (other && fallback ? t(`nd.${ty
   .tiers { margin-bottom: var(--hl-s8); }
   .tier .head { justify-content: space-between; margin-bottom: var(--hl-s3); }
   .tier .count { font-size: var(--hl-fs-xl); font-weight: 800; }
-  .gateway, .flow { padding-block: var(--hl-s7); border-top: 1px solid var(--hl-border); }
+  .gateway, .flow, .cascade { padding-block: var(--hl-s7); border-top: 1px solid var(--hl-border); }
   .gateway .notice { margin-bottom: var(--hl-s6); }
 
   /* Filtering with no JavaScript: a checked radio changes what :has() lets
