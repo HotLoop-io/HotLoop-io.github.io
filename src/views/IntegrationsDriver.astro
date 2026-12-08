@@ -12,6 +12,11 @@ const ps = (field: string, fallback: string) => (other ? t(`pr.${entry.id}.${fie
 const p = entry.data;
 const seo = p.seo;
 const go = (h: string) => (h.startsWith('/') ? to(h) : h);
+// Eric's competitor keyword Doc of 2026-12-08: the links that carry a search phrase to the matching page, in the driver pages that name it.
+const EMBERNET_LINKS: Record<string, { label: string; href: string }[]> = {
+  modbus: [{ label: 'Modbus TCP port', href: '/modbus-tcp-port/' }],
+  'mqtt-sparkplug': [{ label: 'MQTT broker', href: 'https://embernet.ai/mqtt-broker.html' }, { label: 'Sparkplug B', href: 'https://embernet.ai/sparkplug-b.html' }],
+};
 
 // The description is the summary of the driver.
 const summary = ps('sum', p.summary);
@@ -112,7 +117,7 @@ const breadcrumbs = {
         <h2>{t('alt.faq')}</h2>
         {seo.faq.map((f) => (<details class="faq"><summary>{tx(f.q)}</summary><p>{tx(f.a)}</p></details>))}
         <h2>{t('alt.more')}</h2>
-        <ul class="more">{seo.links.map((m) => <li><a href={go(m.href)}>{tx(m.label)}</a></li>)}</ul>
+        <ul class="more">{[...seo.links, ...(EMBERNET_LINKS[entry.id] ?? [])].map((m) => <li><a href={go(m.href)}>{tx(m.label)}</a></li>)}</ul>
         <div class="cluster">
           <a class="btn primary" href={to('/contact/')}>{t('c.quote')}</a>
           <a class="btn" href={to('/talk-to-an-engineer/')}>{t('c.talk')}</a>

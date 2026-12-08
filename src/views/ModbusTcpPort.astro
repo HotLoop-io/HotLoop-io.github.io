@@ -1,0 +1,125 @@
+---
+// The Modbus TCP port page (Scout's competitor keyword Doc of 2026-12-08, Page 12, approved by Eric), in all fourteen languages. The words are
+// the Doc's, written in English here and put into the reader's language through the catalogs (tx).
+import Base from '../layouts/Base.astro';
+import JsonLd from '../components/JsonLd.astro';
+import { forPage } from '../i18n/page';
+
+const { t, tx, txr, to } = forPage(Astro.url.pathname);
+const go = (h: string) => (h.startsWith('/') ? to(h) : h);
+const plain = (s: string) => s.replace(/<[^>]+>/g, '');
+const title = "Modbus TCP Port 502: Setup and Gateway Guide | HotLoop";
+const description = "Set up Modbus TCP on port 502 and read every device the first time. Port, unit ID and word order in one guide, plus a free gateway. Start now.";
+const eyebrow = "Modbus TCP port";
+const h1 = "Modbus TCP port 502: read every device the first time";
+const lede = "Your meter answers on port 502 and the number is still wrong. This guide gets the port, the unit ID and the word order right. Then HotLoop publishes every value to MQTT.";
+const proof = "";
+const cta = { label: 'Install HotLoop', href: 'https://docs.hotloop.io/iot/install/' };
+const GUIDE = 'https://docs.hotloop.io/guides/modbus-to-mqtt/';
+const faq = [
+  { q: 'Can I change the Modbus TCP port?', a: 'Yes. Many devices accept another port. HotLoop connects to any port you set.' },
+  { q: 'Do I need a gateway for serial devices?', a: 'Yes. A Modbus gateway maps each serial device to a unit ID on port 502. HotLoop reads them all.' },
+];
+const more = [
+  { label: 'Modbus to MQTT, step by step', href: '/modbus-to-mqtt/' },
+  { label: 'The Modbus driver and what it was proven against', href: '/integrations/modbus/' },
+  { label: 'MQTT and Sparkplug B', href: '/integrations/mqtt-sparkplug/' },
+  { label: 'HotLoop Gateway: the product page', href: '/gateway/' },
+  { label: 'Every integration and how far it has been proven', href: '/integrations/' },
+];
+type Btn = { btn: string; href: string };
+const blocks: ({ h: string } | { p: string } | Btn | { head: string[]; rows: string[][] })[] = [
+  { h: 'Modbus TCP port 502 in five lines' },
+  { p: '<ol><li>Modbus TCP listens on TCP port 502.</li><li>The client opens the connection. The device answers.</li><li>Each request carries a unit ID. Gateways use it to reach serial devices behind them.</li><li>Registers hold 16-bit words. A 32-bit value takes two words.</li><li>Word order varies by vendor, so test all four orders on a known value.</li></ol>' },
+  { btn: 'Install HotLoop', href: 'https://docs.hotloop.io/iot/install/' },
+  { h: 'When the port is open and the value is wrong' },
+  { p: 'Most bad readings come from three mistakes. The register number is off by one. The unit ID points to the wrong device. The word order is swapped. HotLoop shows all four word orders side by side, so you pick the right one in seconds.' },
+  { btn: 'Read the Modbus guide', href: GUIDE },
+  { h: 'Keep port 502 off the open network' },
+  { p: 'Modbus TCP has no login and no encryption. Anyone who reaches port 502 can write a register. On EmberNet, HotLoop reads the device on the local network and publishes over an encrypted link. Your plant keeps zero inbound ports.' },
+  { btn: 'Start the free EmberNet Pilot', href: 'https://signin.embernet.ai/oauth2/start?prompt=create' },
+  { h: 'From Modbus TCP to MQTT in one step' },
+  { p: 'HotLoop polls Modbus TCP or RTU and publishes Sparkplug B to your plant broker. A disk buffer holds readings when the link drops. HotLoop is distributed professionally only on EmberNet, at no additional cost.' },
+  { btn: 'Install HotLoop', href: 'https://docs.hotloop.io/iot/install/' },
+  { head: ['Setting', 'Value'], rows: [
+    ['Port', 'TCP 502'],
+    ['Unit ID', '1 to 247; 255 or 0 for direct devices'],
+    ['Register types', 'Coils, discrete inputs, input registers, holding registers'],
+    ['Numbering', '0-based addresses and 40001-style numbering'],
+    ['Word orders', 'All four, shown side by side'],
+    ['Output', 'MQTT and Sparkplug B'],
+  ] },
+];
+---
+
+<Base title={tx(title)} description={tx(description)} ogAlt={tx(h1)}>
+  <JsonLd
+    slot="head"
+    data={[
+      {
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        mainEntity: faq.map((f) => ({ '@type': 'Question', name: tx(f.q), acceptedAnswer: { '@type': 'Answer', text: plain(tx(f.a)) } })),
+      },
+      {
+        '@context': 'https://schema.org',
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'HotLoop', item: 'https://hotloop.io/' },
+          { '@type': 'ListItem', position: 2, name: tx(eyebrow), item: `https://hotloop.io${to('/modbus-tcp-port/')}` },
+        ],
+      },
+    ]}
+  />
+  <section class="page-hero">
+    <div class="wrap stack">
+      <span class="label">{tx(eyebrow)}</span>
+      <h1>{tx(h1)}</h1>
+      <p class="lede">{tx(lede)}</p>
+      <div class="cluster">
+        <a class="btn primary" href={cta.href}>{tx(cta.label)}</a>
+        <a class="btn" href={GUIDE}>{tx('Read the Modbus guide')}</a>
+      </div>
+    </div>
+  </section>
+  <article class="wrap body stack">
+    {blocks.map((b) => 'h' in b ? <h2>{tx(b.h)}</h2> : 'p' in b ? (b.p.startsWith('<ol') ? <Fragment set:html={txr(b.p)} /> : <p set:html={txr(b.p)} />) : 'btn' in b ? <p><a class="btn primary" href={b.href}>{tx(b.btn)}</a></p> : (
+      <table>
+        <thead><tr>{b.head.map((c) => <th>{tx(c)}</th>)}</tr></thead>
+        <tbody>{b.rows.map((r) => <tr>{r.map((c) => <td>{tx(c)}</td>)}</tr>)}</tbody>
+      </table>
+    ))}
+    <h2>{t('alt.faq')}</h2>
+    {faq.map((f) => (
+      <details class="faq">
+        <summary>{tx(f.q)}</summary>
+        <p set:html={txr(f.a)} />
+      </details>
+    ))}
+    <h2>{t('alt.more')}</h2>
+    <ul class="more">
+      {more.map((m) => <li><a href={go(m.href)}>{tx(m.label)}</a></li>)}
+    </ul>
+    <div class="cluster asks">
+      <a class="btn primary" href={to('/contact/')}>{t('c.quote')}</a>
+      <a class="btn" href={to('/talk-to-an-engineer/')}>{t('c.talk')}</a>
+    </div>
+    <p class="family">{t('f.family')} <Fragment set:html={txr('<a href="/products/">See every product</a>.')} /> <Fragment set:html={txr('Home use is free, and so is use by schools, nonprofits, and government bodies. <a href="/license/">Read which license applies to you</a>.')} /></p>
+  </article>
+</Base>
+
+<style>
+  .page-hero { padding-block: clamp(var(--hl-s7), 7vw, var(--hl-s9)) var(--hl-s6); }
+  .body { max-width: 860px; padding-bottom: var(--hl-s8); }
+  .body :global(h2) { font-size: var(--hl-fs-xl); margin-top: var(--hl-s6); }
+  .body :global(table) { width: 100%; border-collapse: collapse; font-size: var(--hl-fs-sm); }
+  .body :global(th), .body :global(td) { text-align: start; vertical-align: top; padding: var(--hl-s2) var(--hl-s3); border-bottom: 1px solid var(--hl-border); }
+  .body :global(th) { font-size: var(--hl-fs-2xs); letter-spacing: var(--hl-ls-label); text-transform: uppercase; }
+  .faq { border-bottom: 1px solid var(--hl-border); padding-block: var(--hl-s3); }
+  .faq summary { cursor: pointer; font-weight: 600; }
+  .faq p { margin-top: var(--hl-s2); }
+  .more { display: grid; gap: var(--hl-s2); padding-inline-start: var(--hl-s4); }
+  .proof { max-width: 68ch; }
+  .asks { margin-top: var(--hl-s5); }
+  .family { margin-top: var(--hl-s6); color: var(--hl-ink-soft); }
+</style>

@@ -18,7 +18,7 @@ interface Props {
 }
 const { id, extraFaq = [], extraMore = [], extraAfter = {} } = Astro.props;
 const A = ALT[id];
-const { locale, t, rich, to } = forPage(Astro.url.pathname);
+const { locale, t, rich, tx, to } = forPage(Astro.url.pathname);
 const en = locale === DEFAULT;
 // The historian anchor is on the English Gateway page only, so a translated page links to the Gateway page itself.
 const dest = (h: string) => (h.startsWith('http') ? h : en ? to(norm(h)) : to(norm(h)).replace('#historian', ''));
@@ -31,7 +31,7 @@ const faq = [
 ];
 const hasProof = (() => { try { t(key('proof')); return true; } catch { return false; } })();
 const secs = A.sections.map((c, i) => ({ h: t(key(`s${i + 1}.h`)), p: rich(key(`s${i + 1}.p`)), c: c ? t(key(`s${i + 1}.c`)) : null, href: c ? dest(c) : '' }));
-const more = [...A.links.map((l) => ({ label: t(key(l.k)), href: dest(l.href) })), ...(en ? extraMore : [])];
+const more = [...A.links.map((l) => ({ label: t(key(l.k)), href: dest(l.href) })), ...(A.embernet ?? []).map((e) => ({ label: tx(e.label), href: e.href })), ...(en ? extraMore : [])];
 ---
 
 <Base title={t(key('title'))} description={t(key('desc'))} ogAlt={t(key('h1'))}>
