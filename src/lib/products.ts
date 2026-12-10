@@ -13,7 +13,7 @@
 export type Status = 'released' | 'main' | 'building' | 'planned';
 
 // The one published version. Change it here when the next release ships.
-export const CURRENT = '4.25.7';
+export const CURRENT = '4.27.1';
 
 export const STATUS: Record<Status, { label: string; chip: 'ok' | 'info' | 'warn' | 'none' }> = {
   released: { label: 'Available now', chip: 'ok' },
@@ -134,6 +134,16 @@ export const IOT_FEATURES: Feature[] = [
   { name: 'OPC UA PubSub', status: 'released', note: 'HotLoop listens for a publisher\'s data over UDP, unicast or multicast, and a lost message marks that publisher\'s tags uncertain until the next full update. You see a gap as a gap.' },
   { name: 'UniFi network', status: 'released', note: 'Devices, ports, PoE, WAN failover, and clients as tags, and a quiet PLC tells you which switch port it is on. A backup link that has been dead for two days reads dead. Every tag is read-only until a person arms it. An overview with the WAN strip, a topology map that zooms and pinches, switch faceplates with port traffic, clients, networks, and WiFi, one button that makes the usual alarms, and the console\'s event stream so a switch dropping off lands in the logbook in seconds. An agent can ask for the topology and the latest events. A device\'s locate LED, a device restart, a switch port\'s PoE power cycle, a wireless network on or off, a client block, and a port\'s PoE mode, each through Safe writes and each off until you arm that tag. A power cycle waits out a 15 minute cooldown, and a port that carries the network is never cycled. Proven on the lab\'s controller, with one power cycle of an access point on a real network.' },
   { name: 'Hardware access', status: 'released', note: 'A container can share its node\'s network when it has to hear what the node hears, like multicast. The charts also mount the node\'s USB devices and Bluetooth for whatever you plug in later, which makes the container root on the node, and three switches turn that off. Zigbee comes through Zigbee2MQTT.' },
+  { name: 'Household roles', status: 'released', note: 'An adult does what an operator does. A kid commands lights, fans and switches and reads the rooms. A guest commands lights.' },
+  { name: 'Calls as the person who spoke', status: 'released', note: 'An assistant can act for a person with that person\'s permissions. The write audit names that person, and the account that held the door is logged too.' },
+  { name: 'Presence', status: 'released', note: 'A phone reports where its person is, and person and zone entities follow. A rule, a dashboard or an AI agent can ask who is home.' },
+  { name: 'Home energy', status: 'released', note: 'Solar, battery and per-device meters feed one Home energy screen. It shows what the panels made, what each device used and what the grid cost.' },
+  { name: 'Camera recording', status: 'released', note: 'An ONVIF camera keeps its clips on the node\'s own disk. Each camera has its own retention and size limit. A Cameras screen plays them, and a motion sensor can start a flow.' },
+  { name: 'Matter, Thread, Zigbee and Z-Wave', status: 'released', note: 'One add-device wizard covers all four. It runs the Matter controller, Zigbee2MQTT and Z-Wave JS UI beside HotLoop. The node\'s own radios are found on their own, and whatever joins lands in Discovered.' },
+  { name: 'Bring your home across', status: 'released', note: 'Import a backup of your existing home setup. Rules, scripts and scenes arrive as HotLoop rules and scripts. One call builds a Home screen and a screen for each room.' },
+  { name: 'Text and serial protocols', status: 'released', note: 'One driver speaks to receivers, projectors, displays, matrix switchers and alarm panels. It works over a socket, a network adapter or a USB serial port. About twenty-five families ship, and you can write and share your own.' },
+  { name: 'Pick tags from a tree', status: 'released', note: 'Value, gauge, setpoint and trend cards pick a tag from the tree. Nobody types an address.' },
+  { name: 'Cloud historians', status: 'released', note: 'A historian writes to Azure Event Hubs, Microsoft Fabric and Amazon S3. Event Hubs takes it over its Kafka endpoint. InfluxDB is set from the chart\'s own values.' },
   { name: 'Backups and restore', status: 'released', note: 'One backup works in IoT, Edge, and the Gateway, and it is also how you move between them. A restore either works whole or says no.' },
 ];
 
@@ -147,6 +157,7 @@ export const EDGE_FEATURES: Feature[] = [
   { name: 'Panel sign-in', status: 'released', note: 'A shared panel signs operators in by PIN or badge and signs them out when idle, so the audit names a person and not "panel 3".' },
   { name: 'Process symbols', status: 'released', note: 'The ISA-101 symbol library draws a P&ID with pipes, and motor and valve faceplates sit on top of it. They build on Glass and Safe writes.' },
   { name: 'High-performance view', status: 'released', note: 'An ISA-101-style grey page: grey equipment and pipes, a darker fill for running, and color only on what is in alarm or painted by a rule.' },
+  { name: 'AWS IoT Core sign-in', status: 'released', note: 'The edge publisher logs in to AWS IoT Core with a client certificate. It uses mutual TLS, so a Sparkplug edge node connects with no password.' },
 ];
 
 // What the Gateway adds on top of Edge.
