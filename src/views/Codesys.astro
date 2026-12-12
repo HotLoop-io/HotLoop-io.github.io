@@ -25,7 +25,7 @@ const card = (id: string, more: boolean, long: boolean): Card => ({
 });
 const does = [card('d1', false, true), card('d2', false, true), card('d3', false, false), card('d4', true, true)];
 const wontDo = [card('w1', true, false), card('w2', true, false), card('w3', false, false), card('w4', false, false)];
-const built = [card('b1', false, true), card('b2', false, false), card('b3', false, true), card('b4', false, true)];
+const built = [card('b1', false, true), card('b2', false, true), card('b3', false, true), card('b4', false, true)];
 const proven = [1, 2, 3].map((n) => [t(`cy.t${n}k`), t(`cy.t${n}`)]);
 ---
 

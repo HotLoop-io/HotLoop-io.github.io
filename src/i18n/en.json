@@ -667,6 +667,7 @@
   "cy.b1l": "It lists what the application exports as the types it has: a STRING is a string, a TIME is milliseconds, an enumeration is an integer. An array lists its first elements, and any element can still be addressed by its symbol. It shapes every request to the limits the runtime publishes, so a big program never overwhelms it. It was tested against a real CODESYS runtime and on bare metal (2026-11-17).",
   "cy.b2h": "The chart",
   "cy.b2p": "HotLoop Edge with defaults for a runtime on a node: SQLite, and the OPC UA server, the MQTT broker, store and forward and backup all on and ready with nothing to set.",
+  "cy.b2l": "The chart wraps HotLoop 4.27.1. Its five volumes (the database, the OPC UA certificate, the forward queue, the backups and the camera recordings) bind on the node's own storage with nothing to set. The image carries amd64, arm64 and arm/v7.",
   "cy.b3h": "The provisioner",
   "cy.b3p": "A small program that applies a profile to HotLoop and keeps it right: the device, the variables, the alarms, and one screen.",
   "cy.b3l": "The profile is one file the installer provides, never part of the chart or the image, so both are generic. A variable the PLC gained since is added, one it lost reads bad with the server's reason, and the screen and alarms are replaced only when the profile's revision is higher, so a change a person made survives until a newer profile is shipped on purpose.",

@@ -184,13 +184,13 @@ export const TRANSMITTER = {
 
 // HotLoop for CODESYS is its own release line: a chart and a provisioner
 // (HotLoop-io/hotloop-codesys) around HotLoop Edge, for a CODESYS runtime on the same node.
-// 0.3.12 is the newest chart in the index at hotloop.io/hotloop-codesys/ (published 2026-11-29),
-// and it wraps HotLoop 4.24.0 or later in the 4.24 line. The repository is private, the chart index and the provisioner
+// 0.3.13 is the newest chart in the index at hotloop.io/hotloop-codesys/ (published 2026-12-10),
+// and it wraps HotLoop 4.27.1. The repository is private, the chart index and the provisioner
 // image are public. The EmberCORE App Store lists it for staff. Change `version` here and in
 // the release note (src/content/releases/codesys/) when the next chart ships.
 export const CODESYS = {
-  version: '0.3.12',
-  needsCore: '4.24.0',
+  version: '0.3.13',
+  needsCore: '4.27.1',
   chart: 'hotloop-codesys',
   chartRepo: 'https://hotloop.io/hotloop-codesys/',
   image: 'ghcr.io/hotloop-io/hotloop-provision',
