@@ -1,0 +1,86 @@
+---
+// The MQTT broker page, /mqtt-broker/, in all fourteen languages. The copy is Eric's (SEO fixes, Dec 13 2026), word for word in English
+// and translated in the catalogs under mqb.*. Links inside the copy follow the reader's language through rich().
+import Base from '../layouts/Base.astro';
+import JsonLd from '../components/JsonLd.astro';
+import { forPage } from '../i18n/page';
+
+const { t, rich, to } = forPage(Astro.url.pathname);
+const k = (s: string) => `mqb.${s}`;
+const url = `https://hotloop.io${to('/mqtt-broker/')}`;
+const rows = Array.from({ length: 10 }, (_, i) => ({ k: t(k(`r${i + 1}k`)), v: t(k(`r${i + 1}v`)) }));
+---
+
+<Base title={t(k('title'))} description={t(k('desc'))} ogAlt={t(k('h1'))}>
+  <JsonLd
+    slot="head"
+    data={[
+      {
+        '@context': 'https://schema.org',
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'HotLoop', item: 'https://hotloop.io/' },
+          { '@type': 'ListItem', position: 2, name: t(k('eyebrow')), item: url },
+        ],
+      },
+    ]}
+  />
+  <section class="page-hero">
+    <div class="wrap stack">
+      <span class="label">{t(k('eyebrow'))}</span>
+      <h1>{t(k('h1'))}</h1>
+      <p class="lede">{t(k('lede'))}</p>
+      <div class="cluster">
+        <a class="btn primary" href={to('/talk-to-an-engineer/')}>{t('c.talk')}</a>
+        <a class="btn" href={to('/contact/')}>{t('c.quote')}</a>
+      </div>
+      <p class="proof"><strong>{t(k('line'))}</strong></p>
+    </div>
+  </section>
+  <article class="wrap body stack">
+    <h2>{t(k('s1.h'))}</h2>
+    <p>{t(k('s1.p1'))}</p>
+    <p>{t(k('s1.p2'))}</p>
+    <h2>{t(k('s2.h'))}</h2>
+    <p>{t(k('s2.p1'))}</p>
+    <p set:html={rich(k('s2.p2'))} />
+    <h2>{t(k('s3.h'))}</h2>
+    <p>{t(k('s3.p'))}</p>
+    <h2>{t(k('s4.h'))}</h2>
+    <p>{t(k('s4.p1'))}</p>
+    <p>{t(k('s4.p2'))}</p>
+    <p set:html={rich(k('s4.p3'))} />
+    <h2>{t(k('s5.h'))}</h2>
+    <p set:html={rich(k('s5.p'))} />
+    <h2>{t(k('s6.h'))}</h2>
+    <p>{t(k('s6.p1'))}</p>
+    <p set:html={rich(k('s6.p2'))} />
+    <h2>{t(k('s7.h'))}</h2>
+    <p set:html={rich(k('s7.p'))} />
+    <h2>{t(k('s8.h'))}</h2>
+    <table>
+      <thead><tr><th>{t(k('th1'))}</th><th>{t(k('th2'))}</th></tr></thead>
+      <tbody>
+        {rows.map((r) => <tr><td>{r.k}</td><td>{r.v}</td></tr>)}
+      </tbody>
+    </table>
+    <h2>{t(k('s9.h'))}</h2>
+    <p set:html={rich(k('s9.p'))} />
+    <h2>{t(k('s10.h'))}</h2>
+    <p>{t(k('s10.p'))}</p>
+    <div class="cluster asks">
+      <a class="btn primary" href={to('/talk-to-an-engineer/')}>{t('c.talk')}</a>
+      <a class="btn" href={to('/contact/')}>{t('c.quote')}</a>
+      <a class="btn" href={to('/iot/')}>{t(k('cta3'))}</a>
+    </div>
+  </article>
+</Base>
+
+<style>
+  .page-hero { padding-block: clamp(var(--hl-s7), 7vw, var(--hl-s9)) var(--hl-s6); }
+  .body { max-width: 860px; padding-bottom: var(--hl-s8); }
+  .body :global(h2) { font-size: var(--hl-fs-xl); margin-top: var(--hl-s6); }
+  .body :global(table) { width: 100%; border-collapse: collapse; font-size: var(--hl-fs-sm); }
+  .body :global(th), .body :global(td) { text-align: start; vertical-align: top; padding: var(--hl-s2) var(--hl-s3); border-bottom: 1px solid var(--hl-border); }
+  .body :global(th) { font-size: var(--hl-fs-2xs); letter-spacing: var(--hl-ls-label); text-transform: uppercase; }
+</style>

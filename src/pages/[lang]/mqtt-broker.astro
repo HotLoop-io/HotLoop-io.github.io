@@ -1,0 +1,11 @@
+---
+// This page in each of the other thirteen languages, at /<language>/mqtt-broker/.
+import MqttBroker from '../../views/MqttBroker.astro';
+import { OTHERS } from '../../i18n/locales';
+
+export function getStaticPaths() {
+  return OTHERS.map((l) => ({ params: { lang: l.path } }));
+}
+---
+
+<MqttBroker />

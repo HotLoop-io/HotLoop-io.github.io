@@ -9,7 +9,7 @@ import CardMore from './CardMore.astro';
 
 interface Props { features: Feature[] }
 const { features } = Astro.props;
-const { locale, t } = forPage(Astro.url.pathname);
+const { locale, t, to } = forPage(Astro.url.pathname);
 // English reads the list in src/lib/products.ts; every other language reads the catalog entry for the same feature.
 const name = (f: Feature) => (locale.code === 'en' ? f.name : t(`${featureKey(f.name)}.n`));
 const note = (f: Feature) => (locale.code === 'en' ? f.note : t(`${featureKey(f.name)}.d`));
@@ -21,7 +21,7 @@ const note = (f: Feature) => (locale.code === 'en' ? f.note : t(`${featureKey(f.
     return (
     <li class="card">
       <div class="cluster head">
-        <h3>{name(f)}</h3>
+        <h3>{f.href ? <a href={to(f.href)}>{name(f)}</a> : name(f)}</h3>
         <span class={`chip ${STATUS[f.status].chip}`}>{t(`st.${f.status}`)}</span>
       </div>
       <p>{short}</p>
