@@ -157,6 +157,7 @@ const pages = [
   ['modbus-tcp-port', 'Modbus TCP port 502: read every device the first time', 'The port, the unit ID and the word order in one guide, then every value to MQTT.', 'Gateway'],
   ['opc-ua-gateway', 'An OPC UA gateway and Kepware alternative', 'Nineteen native drivers, an OPC UA server, Safe writes, and a historian.', 'Gateway'],
   ['modbus-to-mqtt', 'Modbus to MQTT, as Sparkplug B', 'Poll Modbus TCP and RTU and publish to MQTT, with a disk buffer for the outage.', 'Edge Relay'],
+  ['mqtt-broker', 'An MQTT broker built in, free to use', 'One low-cost box, 19 native drivers, per-topic logins and Sparkplug B built in.', 'Broker'],
   ['unified-namespace', 'A unified namespace on Sparkplug B', 'Edge Relays, a broker, and a Gateway as the primary host.', 'Guide'],
   ['privacy', 'HotLoop Privacy', 'What HotLoop collects through its sites, why, and how to reach us about it.', 'Privacy'],
   ['terms', 'HotLoop Terms of Service', 'What you can do with HotLoop, what we do for you, and what happens when something goes wrong.', 'Terms'],

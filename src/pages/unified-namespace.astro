@@ -12,7 +12,7 @@ const table = `<h2>Three roles, one namespace</h2>
     <thead><tr><th>Role</th><th>HotLoop part</th><th>What it does</th></tr></thead>
     <tbody>
       <tr><td>Edge node</td><td><a href="/edge-relay/">Edge Relay</a></td><td>Polls the machines and publishes them as Sparkplug B, with a disk queue for outages.</td></tr>
-      <tr><td>Hub</td><td>The embedded broker, or your own</td><td>Carries the namespace. The embedded one is on by default and fits a single plant.</td></tr>
+      <tr><td>Hub</td><td>The embedded <a href="/mqtt-broker/">MQTT broker</a>, or your own</td><td>Carries the namespace. The embedded one is on by default and fits a single plant.</td></tr>
       <tr><td>Primary host</td><td><a href="/gateway/">Gateway</a></td><td>Tracks every node's births and deaths, keeps the history, raises the alarms, and writes readings out to your database.</td></tr>
     </tbody>
   </table>`;

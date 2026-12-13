@@ -135,6 +135,10 @@
     "Grade": 0,
     "SentenceLength": 14
   },
+  "mqtt-broker": {
+    "Grade": 0,
+    "SentenceLength": 1
+  },
   "node-red-alternative": {
     "Grade": 0,
     "SentenceLength": 14

@@ -186,7 +186,7 @@ const { locale, t, rich, to } = forPage(Astro.url.pathname);
         <article class="card reveal"><h3>{t('gw.c8h')}</h3><p>{t('gw.c8p')}</p></article>
         <article class="card reveal"><h3>{t('gw.c9h')}</h3><p>{t('gw.c9p')}</p></article>
         <article class="card reveal"><h3>{t('gw.c10h')}</h3><p set:html={rich('gw.c10p')} /></article>
-        <article class="card reveal"><h3>{t('gw.c11h')}</h3><p>{t('gw.c11p')}</p></article>
+        <article class="card reveal"><h3><a href={to('/mqtt-broker/')}>{t('gw.c11h')}</a></h3><p>{t('gw.c11p')}</p></article>
         <article class="card reveal"><h3>{t('gw.c12h')}</h3><p>{t('gw.c12p')}</p></article>
       </div>
       <CardDetail label={t('c.detail')}>

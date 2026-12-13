@@ -22,7 +22,7 @@ export const STATUS: Record<Status, { label: string; chip: 'ok' | 'info' | 'warn
   planned: { label: 'Planned', chip: 'none' },
 };
 
-export type Feature = { name: string; status: Status; note: string };
+export type Feature = { name: string; status: Status; note: string; href?: string };
 
 /** The catalog key for a feature, from its English name: ft.<name in lower case with dashes>. */
 export const featureKey = (name: string) => 'ft.' + name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -120,7 +120,7 @@ export const IOT_FEATURES: Feature[] = [
   { name: 'Alarm paging', status: 'released', note: 'ntfy, Gotify, Discord, webhooks, and email. Press Acknowledge on an ntfy push or in the Discord bot and the alarm is acknowledged, signed, and good for one use. The night shift answers the page from the phone in their hand.' },
   { name: 'Agent access', status: 'released', note: 'An agent can read the whole plant and touch only what you armed, through Safe writes as the screen, and never without a stated reason, which goes in the log next to the write. With writes off, nothing writes. You get an assistant that can answer "why is line 3 slow" without being able to open a valve on its own.' },
   { name: 'Writes to scaled tags land right', status: 'released', note: 'Write 55.5 to a tag scaled by 0.1 and the device gets exactly that. A value the register can\'t hold is refused instead of wrapping, and a recipe with a value that doesn\'t fit is refused whole before its first write. Check your scaled tags before you upgrade an older plant.' },
-  { name: 'MQTT and an embedded broker', status: 'released', note: 'Plain topics, Sparkplug B, and an optional broker in the same process, so one box can be the whole install.' },
+  { name: 'MQTT and an embedded broker', href: '/mqtt-broker/', status: 'released', note: 'Plain topics, Sparkplug B, and an optional broker in the same process, so one box can be the whole install.' },
   { name: 'Sun and weather', status: 'released', note: 'Sunrise, sunset, dawn, dusk, and the sun\'s height and bearing, worked out on the box from the site\'s location, plus a sun trigger with an offset. A site whose uplink died three weeks ago still turns the yard lights on at dusk.' },
   { name: 'MQTT discovery', status: 'released', note: 'ESPHome, Zigbee2MQTT, Tasmota, and Shelly devices show up on their own, as read-only. Nothing is armed until a person accepts the device and arms each point, so a device announcing itself never earns the right to flip a relay.' },
   { name: 'Network discovery', status: 'released', note: 'HotLoop listens for devices announcing themselves on the network. It lists what each one is and how HotLoop talks to it. Active probing starts on the network you name, and you approve every device before HotLoop adds it.' },

@@ -286,7 +286,7 @@
         },
         {
           "h": "Unified namespace software from parts that ship today",
-          "p": "A unified namespace is one place where every machine's data lands with a name and a state. HotLoop gives you the pieces: Edge Relays that publish from the machine, an MQTT broker as the hub, and a Gateway that acts as the Sparkplug primary host with the history and the alarms. Run the embedded broker, or point everything at Mosquitto, EMQX or any other broker. Install with Helm or Podman Quadlet.",
+          "p": "A unified namespace is one place where every machine's data lands with a name and a state. HotLoop gives you the pieces: Edge Relays that publish from the machine, an MQTT broker as the hub, and a Gateway that acts as the Sparkplug primary host with the history and the alarms. Run the <a href=\"/mqtt-broker/\">embedded MQTT broker</a>, or point everything at Mosquitto, EMQX or any other broker. Install with Helm or Podman Quadlet.",
           "c": "Build your unified namespace, step by step.",
           "href": "/unified-namespace/"
         },
