@@ -1,0 +1,5 @@
+# Artifact Hub verified publisher file for the HotLoop Helm repository (https://hotloop.io/hotloop/).
+repositoryID: 6226fa98-fd87-4fba-a40b-d979df603f47
+owners:
+  - name: Fireball Industries
+    email: account+artifacthub@fireballz.ai
