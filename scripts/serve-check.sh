@@ -36,6 +36,9 @@ while IFS= read -r f; do
   [ "$got" = "$want" ] && ok || bad "$url canonical '$got' (want '$want')"
 done < <(find "$dist" -name '*.html' | sort)
 
+# 1c. Artifact Hub's verified publisher file for the HotLoop chart repository is served by this site, not by the chart proxy
+c "$@" "$base/hotloop/artifacthub-repo.yml" | grep -q '^repositoryID: 6226fa98-fd87-4fba-a40b-d979df603f47$' && ok || bad "/hotloop/artifacthub-repo.yml does not carry the repositoryID"
+
 # 2. every forwarding address: one 301 to the mapped URL, query string kept
 while read -r from to; do
   to=${to%;}
