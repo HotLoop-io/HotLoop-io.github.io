@@ -63,7 +63,11 @@ const breadcrumbs = {
         <h1>{seo ? tx(seo.h1) : !other && p.h1 ? p.h1 : p.name}</h1>
         {p.verification === 'gateway-mode' && <span class="chip info">{t(`t.${p.verification}.label`)}</span>}
       </div>
-      <p class="lede">{summary}</p>
+      <p class="lede">
+        {summary}
+        {entry.id === 'ethernet-ip' && <> <a href="/factorytalk-alternative/">FactoryTalk alternative</a>.</>}
+        {entry.id === 's7comm' && <> <a href="/wincc-alternative/">WinCC alternative</a>.</>}
+      </p>
       {seo && seo.intro.map((x) => <p class="lede" set:html={txr(x)} />)}
       {<p class="lede"><strong>{tx('19 native drivers, each listed with what it was tested against. Free to use, no license keys.')}</strong></p>}
 

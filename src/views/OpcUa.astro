@@ -108,6 +108,7 @@ const blocks: ({ h: string } | { p: string } | { head: string[]; rows: string[][
     <h2>{t('alt.more')}</h2>
     <ul class="more">
       {more.map((m) => <li><a href={go(m.href)}>{tx(m.label)}</a></li>)}
+      <li><a href="/kepware-alternative/">Kepware alternative</a></li>
     </ul>
     <div class="cluster asks">
       <a class="btn primary" href={to('/contact/')}>{t('c.quote')}</a>

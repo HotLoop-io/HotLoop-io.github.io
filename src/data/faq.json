@@ -24,8 +24,8 @@
     },
     {
      "q": "Isn't this just another historian?",
-     "a": "No. HotLoop connects every PLC, keeps the history and automates on that data. The Gateway includes a built-in MQTT historian and ISA-18.2 alarm management, on hardware you already have. See the HotLoop Gateway.",
-     "html": "No. HotLoop connects every PLC, keeps the history and automates on that data. The Gateway includes a built-in MQTT historian and ISA-18.2 alarm management, on hardware you already have. See the [[HotLoop Gateway|/gateway/]]."
+     "a": "No. HotLoop connects every PLC, keeps the history and automates on that data. The Gateway includes a built-in MQTT historian and ISA-18.2 alarm management, on hardware you already have. See the HotLoop Gateway and the OSIsoft PI alternative.",
+     "html": "No. HotLoop connects every PLC, keeps the history and automates on that data. The Gateway includes a built-in MQTT historian and ISA-18.2 alarm management, on hardware you already have. See the [[HotLoop Gateway|/gateway/]] and the [[OSIsoft PI alternative|/osisoft-pi-alternative/]]."
     }
    ],
    "cta": true

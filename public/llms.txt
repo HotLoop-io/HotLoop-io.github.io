@@ -25,6 +25,20 @@
 - [Free SCADA software and Ignition alternatives](https://hotloop.io/scada-alternative/): 19 drivers, a historian, ISA-18.2 alarms and Glass screens.
 - [CODESYS WebVisu alternative](https://hotloop.io/codesys-webvisu-alternative/): a CODESYS HMI outside the runtime, over its own OPC UA server.
 - [LabVIEW alternatives](https://hotloop.io/labview-alternative/): HotLoop FlowLab reads your VIs, runs the bench and opens the panel on a phone.
+- [Kepware alternative](https://hotloop.io/kepware-alternative/): one OPC UA gateway, 19 native drivers, history and alarms.
+- [Ignition Edge alternative](https://hotloop.io/ignition-edge-alternative/): screens, history and Sparkplug B store and forward at the machine.
+- [Grafana alternative](https://hotloop.io/grafana-alternative/): HotLoop Glass screens operators can act on.
+- [Ewon alternative](https://hotloop.io/ewon-alternative/): Edge Relay for remote cabinets, with a disk queue.
+- [Wonderware alternative](https://hotloop.io/wonderware-alternative/): browser HMI and a Gateway historian.
+- [PI System alternative](https://hotloop.io/osisoft-pi-alternative/): a plant historian that keeps every reading with its quality.
+- [HighByte alternative](https://hotloop.io/highbyte-alternative/): a unified namespace from Edge Relay, broker and Gateway.
+- [Telegraf alternative](https://hotloop.io/telegraf-alternative/): PLC collection with quality and a disk queue.
+- [HiveMQ alternative](https://hotloop.io/hivemq-alternative/): an MQTT broker built into the program that reads your PLCs.
+- [EMQX alternative](https://hotloop.io/emqx-alternative/): broker, drivers, Edge Relay and alarms in one program.
+- [FactoryTalk alternative](https://hotloop.io/factorytalk-alternative/): Allen-Bradley screens in any browser.
+- [WinCC alternative](https://hotloop.io/wincc-alternative/): browser HMI for S7 PLCs.
+- [Litmus Edge alternative](https://hotloop.io/litmus-edge-alternative/): drivers, broker and historian on one box.
+- [Red Lion alternative](https://hotloop.io/red-lion-alternative/): protocol conversion and HMI on hardware you choose.
 - [UniFi in HotLoop](https://hotloop.io/unifi/): the plant network as a device, with commands you arm.
 
 ## Integrations
