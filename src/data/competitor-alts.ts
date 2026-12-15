@@ -59,7 +59,7 @@ export const PAGES: AltCopy[] = [
   <li><strong>Finance:</strong> home use is free, and businesses run HotLoop on EmberNet at no additional cost, starting with a free Pilot.</li>
 </ul>
 <h2>Put a 15 MB relay in the remote cabinet and run it from the Gateway</h2>
-<p>A remote cabinet needs its data upstream without a server inside it, so the Edge Relay polls with the same drivers in about 15 MB, forwards over Sparkplug B and holds readings on disk when the link drops. The Gateway's fleet management restarts it or sends it a new device file, which saves the drive out to the cabinet.</p>
+<p>A remote cabinet needs its data upstream without a server inside it, so the HotLoop Relay polls with the same drivers in about 15 MB, forwards over Sparkplug B and holds readings on disk when the link drops. The Gateway's fleet management restarts it or sends it a new device file, which saves the drive out to the cabinet.</p>
 <h2>Prove it on your own PLC before you cancel anything</h2>
 <p>Point the free Pilot at the PLC on your bench and read the same tags your current server reads, because your own numbers settle the argument faster than any slide. The Gateway already ran against Ignition 8.3.9 in both directions, and each of its 19 native drivers lists what it was tested against.</p>
 <h2>The integrator with 30 sites and a driver bill that grows with every one</h2>
@@ -80,7 +80,7 @@ export const PAGES: AltCopy[] = [
     <tr><th scope="row">Keep history</th><td>Separate historian or database</td><td>Built-in historian, plus writes to PostgreSQL, TimescaleDB, SQL Server, InfluxDB, MySQL and MariaDB</td></tr>
     <tr><th scope="row">Raise alarms</th><td>Handled in SCADA</td><td>ISA-18.2 alarms with paging to ntfy, Gotify, Discord, webhook and email</td></tr>
     <tr><th scope="row">Guard writes</th><td>Handled in SCADA</td><td>Safe writes: eight checks, audited before the value goes out</td></tr>
-    <tr><th scope="row">Run a fleet</th><td>Kepware+ Manager</td><td>Fleet management of Edge Relays from the Gateway</td></tr>
+    <tr><th scope="row">Run a fleet</th><td>Kepware+ Manager</td><td>Fleet management of Relays from the Gateway</td></tr>
     <tr><th scope="row">Price</th><td>Priced to your project, by quote</td><td>Free to use. Businesses run it on EmberNet at no additional cost</td></tr>
   </tbody>
 </table>`,
@@ -105,7 +105,7 @@ export const PAGES: AltCopy[] = [
 <p>Ignition Edge is a family, so the swap depends on which member you run: Edge IIoT moves data off the machine for $945, and Edge Panel adds the screen for $1,950. HotLoop covers both.</p>
 <ul>
   <li><strong>Ignition Edge Panel</strong> matches <strong>HotLoop Edge</strong>, with Glass screens at the machine, panel mode with bigger touch targets, an OPC UA server and Sparkplug B store and forward.</li>
-  <li><strong>Ignition Edge IIoT</strong> matches the <strong>HotLoop Edge Relay</strong>, a headless box of about 15 MB that polls, forwards over Sparkplug B and holds readings on disk.</li>
+  <li><strong>Ignition Edge IIoT</strong> matches the <strong>HotLoop Relay</strong>, a headless box of about 15 MB that polls, forwards over Sparkplug B and holds readings on disk.</li>
   <li><strong>The Ignition server</strong> is a different matchup, covered on the <a href="/scada-alternative/">SCADA alternative page</a>.</li>
 </ul>
 <h2>Lose the WAN, keep the line running</h2>
@@ -127,7 +127,7 @@ export const PAGES: AltCopy[] = [
 <p>A controls engineer with twelve machines opens the Ignition Edge quote and sees twelve line items, while a plant manager wants every shift lead on the same screen at once. Both install HotLoop Edge on one box, compare it to the Edge Panel they run, and roll out the rest the same week.</p>`,
     faqs: [
       { q: 'Which HotLoop product matches Ignition Edge Panel?', a: 'HotLoop Edge, with Glass in panel mode on the box at the machine.' },
-      { q: 'Which one matches Ignition Edge IIoT?', a: 'The HotLoop Edge Relay when you want a headless box, or IoT when you want history and rules on the box.' },
+      { q: 'Which one matches Ignition Edge IIoT?', a: 'The Relay when you want a headless box, or IoT when you want history and rules on the box.' },
     ],
     closing: 'Start the free Pilot on your next machine and see the screen live before the next purchase order goes out.',
     table: `<table>
@@ -137,7 +137,7 @@ export const PAGES: AltCopy[] = [
   <tbody>
     <tr><th scope="row">Price per box</th><td>Edge IIoT $945, Edge Panel $1,950, bulk discounts on a schedule</td><td>Free to use. Businesses run it on EmberNet at no additional cost</td></tr>
     <tr><th scope="row">Operator screens</th><td>Edge Panel, up to 2 concurrent client views</td><td>Glass in any browser, per role, per screen, with panel mode</td></tr>
-    <tr><th scope="row">Data off the machine</th><td>Edge IIoT transmits and syncs edge data</td><td>Sparkplug B store and forward in Edge and the Edge Relay</td></tr>
+    <tr><th scope="row">Data off the machine</th><td>Edge IIoT transmits and syncs edge data</td><td>Sparkplug B store and forward in Edge and the Relay</td></tr>
     <tr><th scope="row">History on the box</th><td>35 days internal storage, no database connectivity</td><td>90 days by default in Edge, SQLite, PostgreSQL or TimescaleDB</td></tr>
     <tr><th scope="row">OPC UA server</th><td>Included with Edge modules</td><td>OPC UA server on from the first start</td></tr>
     <tr><th scope="row">Devices and tags</th><td>Unlimited devices and tags</td><td>19 native drivers on every product, no tag limit</td></tr>
@@ -147,7 +147,7 @@ export const PAGES: AltCopy[] = [
     ctas: withInstall(),
     more: [
       { label: 'HotLoop Edge', href: '/edge/' },
-      { label: 'HotLoop Edge Relay', href: '/edge-relay/' },
+      { label: 'Relay', href: '/edge-relay/' },
       { label: 'SCADA alternative page', href: '/scada-alternative/' },
     ],
   },
@@ -207,14 +207,14 @@ export const PAGES: AltCopy[] = [
     slug: 'ewon-alternative',
     path: '/ewon-alternative/',
     title: 'Ewon Alternative: Cabinet Data, No Cloud Plan | HotLoop',
-    description: 'Pull PLC data from remote cabinets with the HotLoop Edge Relay: every driver, Sparkplug B and a disk queue, free to use. Start the free Pilot.',
+    description: 'Pull PLC data from remote cabinets with the HotLoop Relay: every driver, Sparkplug B and a disk queue, free to use. Start the free Pilot.',
     eyebrow: 'Ewon alternative',
     h1: 'An Ewon alternative for remote cabinets: 15 MB, 19 protocols, and every reading survives a dropped link',
-    lede: 'A PLC three miles from anything still needs its numbers upstream, without a gateway and a cloud plan per cabinet. The HotLoop Edge Relay is a headless 15 MB program that polls 19 protocols and queues through a dead link.',
+    lede: 'A PLC three miles from anything still needs its numbers upstream, without a gateway and a cloud plan per cabinet. The Relay is a headless 15 MB program that polls 19 protocols and queues through a dead link.',
     body: `
-<p>You need an Ewon alternative when every remote cabinet needs a Flexy and a Talk2m plan before it sends a single number. HotLoop gives you the data half for free, because the Edge Relay is a headless program for a low-cost board or a small industrial PC that polls your equipment, forwards every reading as a Sparkplug B edge node and holds readings on disk when the uplink goes away.</p>
+<p>You need an Ewon alternative when every remote cabinet needs a Flexy and a Talk2m plan before it sends a single number. HotLoop gives you the data half for free, because the Relay is a headless program for a low-cost board or a small industrial PC that polls your equipment, forwards every reading as a Sparkplug B edge node and holds readings on disk when the uplink goes away.</p>
 <h2>Ewon alternative: a cabinet box with nothing to attack and nothing to mis-click</h2>
-<p>The Edge Relay carries no database, no web UI, no login and no write path, which means there is no password to steal and no setpoint to change by accident. A box with nothing to click cannot be clicked wrong, and that is the point of it.</p>
+<p>The Relay carries no database, no web UI, no login and no write path, which means there is no password to steal and no setpoint to change by accident. A box with nothing to click cannot be clicked wrong, and that is the point of it.</p>
 <h2>Read every protocol you own from a box small enough for the cabinet</h2>
 <p>The relay uses the same drivers as the Gateway: OPC UA, CODESYS, Modbus, MQTT and Sparkplug B, EtherNet/IP, S7comm, MTConnect, HTTP, SNMP, BACnet/IP and UniFi. It runs on PCs, servers and low-cost boards, 32-bit included, at about 15 MB, so a cabinet with a cheap board in it speaks every dialect on your site.</p>
 <h2>Stop driving to the cabinet to restart a box</h2>
@@ -230,9 +230,9 @@ export const PAGES: AltCopy[] = [
   <li><strong>Finance:</strong> no per-gateway cloud plan for the data path.</li>
 </ul>
 <h2>The water district with 40 pump cabinets and 40 gateway plans</h2>
-<p>A water district runs 40 remote pump cabinets and pays for a gateway and a plan on each, while an integrator needs numbers from a cabinet on a cell link that drops every night. Both put an Edge Relay on the next cabinet, watch the queue replay at sunrise and see the gap filled in.</p>`,
+<p>A water district runs 40 remote pump cabinets and pays for a gateway and a plan on each, while an integrator needs numbers from a cabinet on a cell link that drops every night. Both put a Relay on the next cabinet, watch the queue replay at sunrise and see the gap filled in.</p>`,
     faqs: [
-      { q: 'Does the Edge Relay change anything on the machine?', a: 'No, because it reads and forwards only and has no write path at all.' },
+      { q: 'Does the Relay change anything on the machine?', a: 'No, because it reads and forwards only and has no write path at all.' },
       { q: 'How do I reach a cabinet remotely?', a: 'Use EmberNet zero-trust access, which needs zero inbound ports on the cabinet.' },
     ],
     closing: 'Put one relay on the next cabinet and watch the node come alive in the Gateway, then add the rest the same way.',
@@ -241,7 +241,7 @@ export const PAGES: AltCopy[] = [
     <tr><th scope="col">What you need</th><th scope="col">Ewon Flexy and Talk2m</th><th scope="col">HotLoop</th></tr>
   </thead>
   <tbody>
-    <tr><th scope="row">Data from the cabinet</th><td>Flexy hardware gateway, bought per cabinet</td><td>Edge Relay software with 19 native drivers, about 15 MB</td></tr>
+    <tr><th scope="row">Data from the cabinet</th><td>Flexy hardware gateway, bought per cabinet</td><td>Relay software with 19 native drivers, about 15 MB</td></tr>
     <tr><th scope="row">Forward to your systems</th><td>Configured per gateway</td><td>Sparkplug B edge node with births, sequence numbers and deaths</td></tr>
     <tr><th scope="row">Survive a dead link</th><td>Per gateway setup</td><td>Disk queue, 64 MiB by default, replayed oldest first and flagged historical</td></tr>
     <tr><th scope="row">Manage many boxes</th><td>Talk2m portal (M2web) and Ecatcher VPN client</td><td>Gateway fleet management: restart or push a device file over the relay's own outbound connection</td></tr>
@@ -252,7 +252,7 @@ export const PAGES: AltCopy[] = [
 </table>`,
     ctas: ctas([{ label: 'Size the 15 MB relay for your next cabinet', href: '/edge-relay/' }]),
     more: [
-      { label: 'HotLoop Edge Relay', href: '/edge-relay/' },
+      { label: 'Relay', href: '/edge-relay/' },
       { label: 'Modbus to MQTT', href: '/modbus-to-mqtt/' },
     ],
   },
@@ -369,15 +369,15 @@ export const PAGES: AltCopy[] = [
     slug: 'highbyte-alternative',
     path: '/highbyte-alternative/',
     title: 'HighByte Alternative: Skip the $18,500 Hub | HotLoop',
-    description: 'Build a unified namespace without an $18,500 hub: Edge Relays, an MQTT broker and the Gateway as Sparkplug host, free to use. Start the free Pilot.',
+    description: 'Build a unified namespace without an $18,500 hub: HotLoop Relays, an MQTT broker and the Gateway as Sparkplug host, free to use. Start the free Pilot.',
     eyebrow: 'HighByte alternative',
-    h1: 'A HighByte alternative: build your unified namespace from Edge Relay, broker and Gateway for $0 in licenses',
-    lede: 'Your machines speak ten protocols and IT wants one namespace, without an $18,500 annual hub. HotLoop gives you Edge Relays at the machine, an MQTT broker as the hub and a Gateway as Sparkplug B primary host, free to use.',
+    h1: 'A HighByte alternative: build your unified namespace from the Relay, broker and Gateway for $0 in licenses',
+    lede: 'Your machines speak ten protocols and IT wants one namespace, without an $18,500 annual hub. HotLoop gives you Relays at the machine, an MQTT broker as the hub and a Gateway as Sparkplug B primary host, free to use.',
     body: `
-<p>A HighByte alternative has to do one job, which is to put every machine's data in one named place. HotLoop does it with three parts, so Edge Relays publish from the machine, the MQTT broker carries the namespace, and the Gateway acts as the Sparkplug B primary host that keeps the history and the alarms.</p>
+<p>A HighByte alternative has to do one job, which is to put every machine's data in one named place. HotLoop does it with three parts, so Relays publish from the machine, the MQTT broker carries the namespace, and the Gateway acts as the Sparkplug B primary host that keeps the history and the alarms.</p>
 <h2>HighByte alternative: three HotLoop roles that replace a hub subscription</h2>
 <ul>
-  <li><strong>Edge node:</strong> the Edge Relay polls the machine with 19 native drivers and publishes Sparkplug B, with a disk queue for outages.</li>
+  <li><strong>Edge node:</strong> the Relay polls the machine with 19 native drivers and publishes Sparkplug B, with a disk queue for outages.</li>
   <li><strong>Hub:</strong> the embedded MQTT broker is on by default, and you can point HotLoop at your own broker when fan-out grows.</li>
   <li><strong>Primary host:</strong> the Gateway tracks every node's births and deaths, keeps the history and raises the alarms.</li>
 </ul>
@@ -386,7 +386,7 @@ export const PAGES: AltCopy[] = [
 <h2>Trust every value because the Gateway announces when it drops</h2>
 <p>The Gateway publishes a retained STATE birth with a matching will, so edge nodes see the host drop and stop waiting on a timeout. It tracks each node's sequence number and asks for a rebirth when one goes missing, which means a value in the namespace means something.</p>
 <h2>Go live with one machine this afternoon, then add the rest by file</h2>
-<p>Put one Edge Relay on one machine, point it at the broker and watch the node come alive in the Gateway, then add the next machine the same way. A pushed device file applies live, so adding a device is no longer a visit to the box.</p>
+<p>Put one Relay on one machine, point it at the broker and watch the node come alive in the Gateway, then add the next machine the same way. A pushed device file applies live, so adding a device is no longer a visit to the box.</p>
 <h2>Cut the license line from five figures to zero</h2>
 <p>HighByte Intelligence Hub is an annual subscription that starts at $18,500 for Professional, while HotLoop is free to use and businesses run it on EmberNet at no additional cost, starting with a free Pilot.</p>
 <ul>
@@ -396,12 +396,12 @@ export const PAGES: AltCopy[] = [
   <li><strong>Finance:</strong> the license line item is zero.</li>
 </ul>
 <h2>The IT architect handed a namespace mandate and an $18,500 quote</h2>
-<p>An IT architect gets a mandate to build a unified namespace and finds a five-figure annual quote, while an OT engineer wants the namespace to carry alarms and history and not only a data hub. Both put the first Edge Relay on a machine and see the node appear in the Gateway the same afternoon.</p>`,
+<p>An IT architect gets a mandate to build a unified namespace and finds a five-figure annual quote, while an OT engineer wants the namespace to carry alarms and history and not only a data hub. Both put the first Relay on a machine and see the node appear in the Gateway the same afternoon.</p>`,
     faqs: [
-      { q: 'Can I bring my own broker?', a: 'Yes, you can point the Gateway and Edge Relay at Mosquitto, EMQX, HiveMQ or any MQTT broker.' },
-      { q: 'Does it speak Sparkplug B?', a: 'Yes, since the Edge Relay is an edge node and the Gateway is a primary host.' },
+      { q: 'Can I bring my own broker?', a: 'Yes, you can point the Gateway and Relay at Mosquitto, EMQX, HiveMQ or any MQTT broker.' },
+      { q: 'Does it speak Sparkplug B?', a: 'Yes, since the Relay is an edge node and the Gateway is a primary host.' },
     ],
-    closing: 'Start the free Pilot with one Edge Relay and the Gateway, and you have a live namespace by the end of the week.',
+    closing: 'Start the free Pilot with one Relay and the Gateway, and you have a live namespace by the end of the week.',
     table: `<table>
   <thead>
     <tr><th scope="col">What you need</th><th scope="col">HighByte Intelligence Hub</th><th scope="col">HotLoop</th></tr>
@@ -410,7 +410,7 @@ export const PAGES: AltCopy[] = [
     <tr><th scope="row">Connect to sources</th><td>Connectors to PLCs, databases and APIs</td><td>19 native drivers, including CODESYS, OPC UA, Modbus, EtherNet/IP, S7comm, BACnet/IP and MQTT</td></tr>
     <tr><th scope="row">Model the data</th><td>Data models and pipelines</td><td>Equipment entities on an ISA-95 plant tree</td></tr>
     <tr><th scope="row">Namespace hub</th><td>Embedded MQTT broker and UNS client</td><td>Embedded MQTT broker, or your own Mosquitto or EMQX</td></tr>
-    <tr><th scope="row">Edge publishing</th><td>Edge deployment of the hub</td><td>Edge Relay, a Sparkplug B edge node with a disk queue</td></tr>
+    <tr><th scope="row">Edge publishing</th><td>Edge deployment of the hub</td><td>Relay, a Sparkplug B edge node with a disk queue</td></tr>
     <tr><th scope="row">History and alarms</th><td>Not the hub's job</td><td>Gateway historian and ISA-18.2 alarms</td></tr>
     <tr><th scope="row">Agent access</th><td>MCP Services</td><td>MCP server with more than 170 tools, writes behind Safe writes</td></tr>
     <tr><th scope="row">Price</th><td>Annual subscription: Professional $18,500, Factory Starter Pack $50,000, Data Center Starter Pack $65,000</td><td>Free to use. Businesses run it on EmberNet at no additional cost</td></tr>
@@ -426,12 +426,12 @@ export const PAGES: AltCopy[] = [
     slug: 'telegraf-alternative',
     path: '/telegraf-alternative/',
     title: 'Telegraf Alternative: Gap-Free PLC Data | HotLoop',
-    description: 'Collect PLC data with the HotLoop Edge Relay: 19 native drivers, Sparkplug B, a disk queue and quality on every reading. Start the free Pilot.',
+    description: 'Collect PLC data with the HotLoop Relay: 19 native drivers, Sparkplug B, a disk queue and quality on every reading. Start the free Pilot.',
     eyebrow: 'Telegraf alternative',
     h1: 'A Telegraf alternative built for PLCs: 19 native drivers, and a bad reading says it is bad',
-    lede: 'Telegraf collects server metrics, but a PLC needs quality, an in-order replay after an outage and a safe path for writes. The HotLoop Edge Relay polls 19 protocols, queues to disk through a dead link and forwards over Sparkplug B.',
+    lede: 'Telegraf collects server metrics, but a PLC needs quality, an in-order replay after an outage and a safe path for writes. The Relay polls 19 protocols, queues to disk through a dead link and forwards over Sparkplug B.',
     body: `
-<p>You want a Telegraf alternative because a plant is not a server rack, and a PLC register is not a CPU metric. A dead sensor has to read bad and a lost link has to replay in order, which is what the HotLoop Edge Relay was made to do.</p>
+<p>You want a Telegraf alternative because a plant is not a server rack, and a PLC register is not a CPU metric. A dead sensor has to read bad and a lost link has to replay in order, which is what the Relay was made to do.</p>
 <h2>Telegraf alternative: a collector that knows a PLC is not a server</h2>
 <p>One program of about 15 MB reads OPC UA, CODESYS, Modbus TCP and RTU, MQTT and Sparkplug B, EtherNet/IP, S7comm, MTConnect, HTTP, SNMP, BACnet/IP and UniFi. Every reading keeps its quality, so a failed read shows as bad and stays out of your averages.</p>
 <h2>Replay a night offline in order, flagged historical</h2>
@@ -450,10 +450,10 @@ export const PAGES: AltCopy[] = [
 <h2>Commission it in an afternoon and trust the first reading the same day</h2>
 <p>Add the device with its protocol and address, list the registers or tags you want, and the relay publishes them. Check one value you already know on the PLC, then trust the rest, so your first live reading lands in your namespace the same day.</p>
 <h2>The data engineer babysitting a Telegraf config with a plugin for every protocol</h2>
-<p>A data engineer maintains a Telegraf config with a plugin for every protocol and no idea what a bad reading means, while a controls engineer needs the plant data to survive a night offline. Both run the Edge Relay on one PLC for a day and compare the gap-free history.</p>`,
+<p>A data engineer maintains a Telegraf config with a plugin for every protocol and no idea what a bad reading means, while a controls engineer needs the plant data to survive a night offline. Both run the Relay on one PLC for a day and compare the gap-free history.</p>`,
     faqs: [
       { q: 'Can I keep InfluxDB?', a: 'Yes, since the Gateway\'s historian targets include InfluxDB.' },
-      { q: 'Does HotLoop run on a Raspberry Pi class board?', a: 'Yes, because the Edge Relay runs on low-cost boards, 32-bit ARM included.' },
+      { q: 'Does HotLoop run on a Raspberry Pi class board?', a: 'Yes, because the Relay runs on low-cost boards, 32-bit ARM included.' },
     ],
     closing: 'Start the free Pilot, put one relay on a PLC and compare it to your Telegraf input for a day.',
     table: `<table>
@@ -473,7 +473,7 @@ export const PAGES: AltCopy[] = [
     ctas: ctas([{ label: 'Size the 15 MB relay for your next cabinet', href: '/edge-relay/' }]),
     more: [
       { label: 'Node-RED alternatives', href: '/node-red-alternative/' },
-      { label: 'HotLoop Edge Relay', href: '/edge-relay/' },
+      { label: 'Relay', href: '/edge-relay/' },
     ],
   },
   {
@@ -493,7 +493,7 @@ export const PAGES: AltCopy[] = [
 <h2>Run Sparkplug B the way the spec says, with the history beside it</h2>
 <p>The Gateway plays the Sparkplug B primary host by publishing a retained STATE birth with a matching will, tracking each node's sequence number and asking for a rebirth when one goes missing. A dropped node shows as dropped, with the history and the alarms right beside it.</p>
 <h2>Keep every reading when the link to the broker drops</h2>
-<p>The Edge Relay publishes to the broker as Sparkplug B or plain topics, and when the link drops it queues readings to disk. When the broker returns the queue drains oldest first, each reading marked historical, so the gap backfills itself.</p>
+<p>The HotLoop Relay publishes to the broker as Sparkplug B or plain topics, and when the link drops it queues readings to disk. When the broker returns the queue drains oldest first, each reading marked historical, so the gap backfills itself.</p>
 <h2>Grow to HiveMQ later without redoing a single topic</h2>
 <p>Run the embedded broker for a single plant and a handful of relays, and when many sites or heavy fan-out arrive, point HotLoop at HiveMQ, Mosquitto, EMQX or any other dedicated broker. Your drivers, topics and namespace stay as they are.</p>
 <ul>
@@ -517,8 +517,8 @@ export const PAGES: AltCopy[] = [
     <tr><th scope="row">Plant-floor broker</th><td>Factory Optimized plan, 1,000 msg/s and 50 connections</td><td>Embedded broker in IoT and the Gateway, on by default on port 1883</td></tr>
     <tr><th scope="row">Reach PLCs</th><td>Needs a bridge or gateway</td><td>19 native drivers feed the broker directly</td></tr>
     <tr><th scope="row">Topic security</th><td>Authentication and authorization</td><td>Per-topic publish and subscribe rules, checked on every message</td></tr>
-    <tr><th scope="row">Sparkplug B</th><td>Supported on the platform</td><td>Primary host in the Gateway, edge node in the Edge Relay</td></tr>
-    <tr><th scope="row">Outage handling</th><td>Cluster and persistence</td><td>Edge Relay disk queue, replayed oldest first and flagged historical</td></tr>
+    <tr><th scope="row">Sparkplug B</th><td>Supported on the platform</td><td>Primary host in the Gateway, edge node in the Relay</td></tr>
+    <tr><th scope="row">Outage handling</th><td>Cluster and persistence</td><td>Relay disk queue, replayed oldest first and flagged historical</td></tr>
     <tr><th scope="row">History and alarms</th><td>Separate products</td><td>Gateway historian and ISA-18.2 alarms in the same program</td></tr>
     <tr><th scope="row">Price</th><td>Lab free; self-managed from $299 to $499 a month; Enterprise by capacity</td><td>Free to use. Businesses run it on EmberNet at no additional cost</td></tr>
   </tbody>
@@ -533,16 +533,16 @@ export const PAGES: AltCopy[] = [
     slug: 'emqx-alternative',
     path: '/emqx-alternative/',
     title: 'EMQX Alternative: Broker, Drivers, Alarms in One | HotLoop',
-    description: 'Get an MQTT broker, 19 PLC drivers, a store-and-forward relay and alarms in one free program. Compare EMQX Neuron with the Edge Relay.',
+    description: 'Get an MQTT broker, 19 PLC drivers, a store-and-forward relay and alarms in one free program. Compare EMQX Neuron with the HotLoop Relay.',
     eyebrow: 'EMQX alternative',
     h1: 'An EMQX alternative that ships the broker, the PLC drivers and the alarms in one free program',
-    lede: 'EMQX is a strong broker, but your PLCs still need drivers and your operators still need alarms. HotLoop ships the broker, 19 native drivers, an Edge Relay and ISA-18.2 alarms in one free program.',
+    lede: 'EMQX is a strong broker, but your PLCs still need drivers and your operators still need alarms. HotLoop ships the broker, 19 native drivers, a Relay and ISA-18.2 alarms in one free program.',
     body: `
 <p>An EMQX alternative for a plant has to cover more than the broker, because someone still has to read the PLCs, queue the data through outages and tell an operator when a value trips. HotLoop does all four in one program: broker, drivers, store and forward, and alarms.</p>
 <h2>EMQX alternative: four pieces you stitch together today, in one program</h2>
 <ul>
   <li><strong>EMQX broker</strong> matches the <strong>HotLoop embedded MQTT broker</strong>, on by default in IoT and the Gateway.</li>
-  <li><strong>EMQX Neuron</strong>, the industrial gateway, matches the <strong>HotLoop Edge Relay</strong>, a headless Sparkplug B edge node.</li>
+  <li><strong>EMQX Neuron</strong>, the industrial gateway, matches the <strong>Relay</strong>, a headless Sparkplug B edge node.</li>
   <li><strong>EMQX rule engine</strong> matches <strong>Cascade workflows</strong> and HotLoop automations, which turn an alarm, a webhook or an MQTT burst into a checkpointed job.</li>
   <li><strong>Mosquitto</strong> users get the same broker with logins, history and screens attached.</li>
 </ul>
@@ -563,8 +563,8 @@ export const PAGES: AltCopy[] = [
 <h2>The Mosquitto user who outgrew a text config file</h2>
 <p>A Mosquitto user outgrows a text config and wants logins, history and screens attached, while an integrator wants a broker and an industrial gateway that arrive together. Both install HotLoop IoT, publish a PLC and have alarms on the same topics by the end of the day.</p>`,
     faqs: [
-      { q: 'What replaces EMQX Neuron?', a: 'The HotLoop Edge Relay, a headless Sparkplug B edge node with 19 native drivers.' },
-      { q: 'Can HotLoop sit in front of EMQX?', a: 'Yes, because you can point the Gateway and Edge Relay at your EMQX broker.' },
+      { q: 'What replaces EMQX Neuron?', a: 'The Relay, a headless Sparkplug B edge node with 19 native drivers.' },
+      { q: 'Can HotLoop sit in front of EMQX?', a: 'Yes, because you can point the Gateway and Relay at your EMQX broker.' },
     ],
     closing: 'Start the free Pilot and publish your first PLC to the embedded broker today.',
     table: `<table>
@@ -573,7 +573,7 @@ export const PAGES: AltCopy[] = [
   </thead>
   <tbody>
     <tr><th scope="row">MQTT broker</th><td>EMQX Broker: Serverless, Dedicated Flex, BYOC or Enterprise</td><td>Embedded broker on port 1883 in IoT and the Gateway</td></tr>
-    <tr><th scope="row">Industrial gateway</th><td>EMQX Neuron</td><td>Edge Relay, about 15 MB, 19 native drivers, Sparkplug B edge node</td></tr>
+    <tr><th scope="row">Industrial gateway</th><td>EMQX Neuron</td><td>Relay, about 15 MB, 19 native drivers, Sparkplug B edge node</td></tr>
     <tr><th scope="row">Rules and workflows</th><td>Rule engine</td><td>Cascade workflows with checkpointed steps, plus HotLoop automations</td></tr>
     <tr><th scope="row">Alarms and screens</th><td>Not in the broker</td><td>ISA-18.2 alarms and Glass screens</td></tr>
     <tr><th scope="row">Topic security</th><td>ACL and authentication</td><td>Per-topic publish and subscribe rules, checked on every message</td></tr>
@@ -722,7 +722,7 @@ export const PAGES: AltCopy[] = [
   <li><strong>OPC UA:</strong> a server on from the first start.</li>
 </ul>
 <h2>Get the unified namespace without buying an add-on</h2>
-<p>Litmus sells its UNS as an add-on, while HotLoop's namespace comes from parts already in the box. Edge Relays publish Sparkplug B and the broker carries it, with the Gateway acting as primary host with history and alarms.</p>
+<p>Litmus sells its UNS as an add-on, while HotLoop's namespace comes from parts already in the box. HotLoop Relays publish Sparkplug B and the broker carries it, with the Gateway acting as primary host with history and alarms.</p>
 <h2>Let an AI agent read the whole plant without handing it a setpoint</h2>
 <p>HotLoop is an MCP server with more than 170 tools. An agent reads the whole plant through the same cache as the screens and acts through Safe writes, with a stated reason in the log next to the write.</p>
 <h2>Keep the operator's screen up at the machine when the uplink drops</h2>
@@ -750,7 +750,7 @@ export const PAGES: AltCopy[] = [
     <tr><th scope="row">Industrial drivers</th><td>Native drivers for 250+ types of OT systems</td><td>19 native drivers, each listed with what it was tested against</td></tr>
     <tr><th scope="row">Edge storage</th><td>Built-in time-series storage</td><td>Built-in historian, plus writes to your own database</td></tr>
     <tr><th scope="row">Message broker</th><td>Native edge message broker</td><td>Embedded MQTT broker, or your own</td></tr>
-    <tr><th scope="row">Unified namespace</th><td>UNS add-on</td><td>Edge Relay, broker and Gateway primary host</td></tr>
+    <tr><th scope="row">Unified namespace</th><td>UNS add-on</td><td>Relay, broker and Gateway primary host</td></tr>
     <tr><th scope="row">OPC UA</th><td>Compliant OPC UA server</td><td>OPC UA server in Edge and the Gateway</td></tr>
     <tr><th scope="row">Operator screens</th><td>Via the platform</td><td>Glass web HMI, panel mode, one layout panel to phone</td></tr>
     <tr><th scope="row">Price</th><td>Foundation starts at $1,500 a month</td><td>Free to use. Businesses run it on EmberNet at no additional cost</td></tr>
@@ -767,15 +767,15 @@ export const PAGES: AltCopy[] = [
     slug: 'red-lion-alternative',
     path: '/red-lion-alternative/',
     title: 'Red Lion FlexEdge Alternative: Software Edge | HotLoop',
-    description: 'Replace a protocol-converter box with the HotLoop Edge Relay or Edge: 19 drivers, Sparkplug B, screens, any hardware you choose. Free to use.',
+    description: 'Replace a protocol-converter box with the HotLoop Relay or Edge: 19 drivers, Sparkplug B, screens, any hardware you choose. Free to use.',
     eyebrow: 'Red Lion FlexEdge alternative',
     h1: 'A Red Lion FlexEdge alternative that runs on the hardware you already own, with 19 drivers in about 15 MB',
-    lede: 'A fixed hardware box ties you to one vendor\'s lead time and refresh cycle. HotLoop Edge Relay and Edge run on PCs, servers and low-cost boards, 32-bit included, with 19 native drivers and Sparkplug B, free to use.',
+    lede: 'A fixed hardware box ties you to one vendor\'s lead time and refresh cycle. The Relay and Edge run on PCs, servers and low-cost boards, 32-bit included, with 19 native drivers and Sparkplug B, free to use.',
     body: `
-<p>A Red Lion FlexEdge alternative starts with a question: why should the software run on only one box? HotLoop is software, with the Edge Relay at about 15 MB and Edge at about 34 MB, and both run on PCs, servers and low-cost boards, 32-bit included, so you pick the hardware.</p>
+<p>A Red Lion FlexEdge alternative starts with a question: why should the software run on only one box? HotLoop is software, with the Relay at about 15 MB and Edge at about 34 MB, and both run on PCs, servers and low-cost boards, 32-bit included, so you pick the hardware.</p>
 <h2>Red Lion FlexEdge alternative: match each box's job to a HotLoop product</h2>
 <ul>
-  <li><strong>Protocol conversion and data upstream</strong> matches the <strong>Edge Relay</strong>. It polls with 19 native drivers and forwards over Sparkplug B or plain MQTT topics, holding readings on disk when the link drops.</li>
+  <li><strong>Protocol conversion and data upstream</strong> matches the <strong>Relay</strong>. It polls with 19 native drivers and forwards over Sparkplug B or plain MQTT topics, holding readings on disk when the link drops.</li>
   <li><strong>Crimson-style HMI plus conversion at the machine</strong> matches <strong>HotLoop Edge</strong>, with Glass screens, an OPC UA server, a historian and store and forward.</li>
 </ul>
 <h2>Load it on the industrial PC already in the cabinet and skip the hardware lead time</h2>
@@ -793,12 +793,12 @@ export const PAGES: AltCopy[] = [
   <li><strong>Finance:</strong> software that is free to use, with businesses running it on EmberNet at no additional cost.</li>
 </ul>
 <h2>The panel builder tired of waiting on a hardware lead time</h2>
-<p>A panel builder is tired of waiting on a hardware lead time, while a maintenance planner wants protocol conversion on the industrial PC already in the cabinet. Both load the Edge Relay on that PC and publish to MQTT the same day.</p>`,
+<p>A panel builder is tired of waiting on a hardware lead time, while a maintenance planner wants protocol conversion on the industrial PC already in the cabinet. Both load the Relay on that PC and publish to MQTT the same day.</p>`,
     faqs: [
-      { q: 'What runs the Edge Relay?', a: 'PCs, servers and low-cost boards, 32-bit included.' },
+      { q: 'What runs the Relay?', a: 'PCs, servers and low-cost boards, 32-bit included.' },
       { q: 'Does it install with a login or a key?', a: 'No, since it installs with no login and no license key.' },
     ],
-    closing: 'Start the free Pilot and run the Edge Relay on the hardware you already own.',
+    closing: 'Start the free Pilot and run the Relay on the hardware you already own.',
     table: `<table>
   <thead>
     <tr><th scope="col">What you need</th><th scope="col">Red Lion FlexEdge</th><th scope="col">HotLoop</th></tr>
@@ -807,7 +807,7 @@ export const PAGES: AltCopy[] = [
     <tr><th scope="row">Where it runs</th><td>Red Lion edge hardware</td><td>PCs, servers and low-cost boards, 32-bit included</td></tr>
     <tr><th scope="row">Protocol conversion</th><td>FlexEdge protocol conversion</td><td>19 native drivers, Sparkplug B, plain MQTT or OPC UA PubSub</td></tr>
     <tr><th scope="row">Operator screens</th><td>Crimson</td><td>Glass web HMI in panel mode</td></tr>
-    <tr><th scope="row">Footprint</th><td>Firmware on the unit</td><td>Edge Relay about 15 MB, Edge about 34 MB</td></tr>
+    <tr><th scope="row">Footprint</th><td>Firmware on the unit</td><td>Relay about 15 MB, Edge about 34 MB</td></tr>
     <tr><th scope="row">Outage handling</th><td>Per configuration</td><td>Disk queue, replayed oldest first and flagged historical</td></tr>
     <tr><th scope="row">Fleet management</th><td>Per unit</td><td>Gateway fleet list with restart and device-file push</td></tr>
     <tr><th scope="row">Price</th><td>Hardware purchase</td><td>Free to use. Businesses run it on EmberNet at no additional cost</td></tr>
@@ -815,7 +815,7 @@ export const PAGES: AltCopy[] = [
 </table>`,
     ctas: ctas([{ label: 'Size the 15 MB relay for your next cabinet', href: '/edge-relay/' }]),
     more: [
-      { label: 'HotLoop Edge Relay', href: '/edge-relay/' },
+      { label: 'Relay', href: '/edge-relay/' },
       { label: 'HotLoop Edge', href: '/edge/' },
     ],
   },
