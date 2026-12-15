@@ -8,7 +8,7 @@
 - [HotLoop IoT](https://hotloop.io/iot/): reads the PLC, keeps the history and raises alarms on any low-cost box.
 - [HotLoop Edge](https://hotloop.io/edge/): Everything in IoT, plus operator screens at the machine, with store-and-forward that survives a dead WAN and an OPC UA server for your SCADA.
 - [HotLoop Gateway](https://hotloop.io/gateway/): PLC historian and MQTT historian in one box, with ISA-18.2 alarm management and nineteen native drivers.
-- [HotLoop Edge Relay](https://hotloop.io/edge-relay/): polls equipment and forwards it over Sparkplug B, buffering to disk when the uplink is down.
+- [HotLoop Relay](https://hotloop.io/relay/): polls equipment and forwards it over Sparkplug B, buffering to disk when the uplink is down.
 - [HotLoop Glass](https://hotloop.io/glass/): high performance HMI and web HMI software in a browser, on a panel, a wall and a phone.
 - [HotLoop Flow](https://hotloop.io/flow/): a Node-RED alternative in Go that runs your flows, with a ceiling on every queue.
 - [HotLoop Cascade](https://hotloop.io/cascade/): workflows that survive a reboot, started by an alarm, a webhook, a schedule or MQTT.
@@ -20,7 +20,7 @@
 
 - [OPC UA gateway and Kepware alternative](https://hotloop.io/opc-ua-gateway/): nineteen native drivers, an OPC UA server for your SCADA, safe writes, ISA-18.2 alarms and a historian.
 - [Modbus to MQTT gateway](https://hotloop.io/modbus-to-mqtt/): poll Modbus TCP or RTU and publish Sparkplug B with a disk buffer for dropped links.
-- [Unified namespace software](https://hotloop.io/unified-namespace/): Edge Relays publish from the machines, an MQTT broker is the hub and Gateway is the primary host.
+- [Unified namespace software](https://hotloop.io/unified-namespace/): Relays publish from the machines, an MQTT broker is the hub and Gateway is the primary host.
 - [Node-RED alternatives that run your flows](https://hotloop.io/node-red-alternative/): HotLoop Flow runs your flows.json and adds deploy records and tracing.
 - [Free SCADA software and Ignition alternatives](https://hotloop.io/scada-alternative/): 19 drivers, a historian, ISA-18.2 alarms and Glass screens.
 - [CODESYS WebVisu alternative](https://hotloop.io/codesys-webvisu-alternative/): a CODESYS HMI outside the runtime, over its own OPC UA server.

@@ -76,7 +76,7 @@ export const PRODUCTS: Product[] = [
     href: '/gateway/',
     tagline: 'Everything, for the whole site.',
     summary:
-      'Everything in Edge, plus what a site or a company of sites needs: fleet management of edge relays, multi-site roll-ups, and scheduled reports.',
+      'Everything in Edge, plus what a site or a company of sites needs: fleet management of relays, multi-site roll-ups, and scheduled reports.',
     installable: true,
     image: 'ghcr.io/hotloop-io/hotloop',
     chart: 'hotloop',
@@ -85,14 +85,14 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: 'edge-relay',
-    name: 'HotLoop Edge Relay',
-    href: '/edge-relay/',
+    name: 'HotLoop Relay',
+    href: '/relay/',
     tagline: 'Reads your equipment and sends the data on, even through a dropped link.',
     summary:
       'Headless (no screen) and simple on purpose. It polls equipment with the same drivers, forwards everything upstream, and holds on to it when the uplink is down.',
     installable: true,
-    image: 'ghcr.io/hotloop-io/hotloop-edge-relay',
-    chart: 'hotloop-edge-relay',
+    image: 'ghcr.io/hotloop-io/hotloop-relay',
+    chart: 'hotloop-relay',
     databases: 'None. It holds readings until the uplink is back, and that is all',
     adds: 'Headless, no database',
   },
@@ -162,7 +162,7 @@ export const EDGE_FEATURES: Feature[] = [
 
 // What the Gateway adds on top of Edge.
 export const GATEWAY_FEATURES: Feature[] = [
-  { name: 'Fleet management', status: 'released', note: 'Restart a relay, ask it to re-announce itself, or send it a new device file without anybody driving out to the box. Fleet management knows every Edge Relay you register, and the Fleet screen puts them all in one list. Off until you switch it on.' },
+  { name: 'Fleet management', status: 'released', note: 'Restart a relay, ask it to re-announce itself, or send it a new device file without anybody driving out to the box. Fleet management knows every Relay you register, and the Fleet screen puts them all in one list. Off until you switch it on.' },
   { name: 'Multi-site roll-up', status: 'released', note: 'One Gateway shows totals from every site. A site that\'s offline shows as offline, not as a site with no alarms.' },
   { name: 'Scheduled reports', status: 'released', note: 'Historian numbers on a schedule, as CSV or HTML, stored and emailed. Only good readings count, and every row says how many it threw out.' },
 ];

@@ -25,8 +25,8 @@ const v = latest.data.version;
     data={{
       '@context': 'https://schema.org',
       '@type': 'SoftwareApplication',
-      name: 'HotLoop Edge Relay',
-      url: 'https://hotloop.io/edge-relay/',
+      name: 'HotLoop Relay',
+      url: 'https://hotloop.io/relay/',
       description:
         'A headless poll-and-forward Sparkplug B edge node with no database, no UI and no write path, using the same protocol drivers as HotLoop Gateway.',
       applicationCategory: 'BusinessApplication',
@@ -39,7 +39,8 @@ const v = latest.data.version;
   />
   <section class="page-hero">
     <div class="wrap stack">
-      <div class="cluster"><span class="label">HotLoop Edge Relay</span><span class="chip ok">{t('iot.out', { version: v })}</span></div>
+      <div class="cluster"><span class="label">HotLoop Relay</span><span class="chip ok">{t('iot.out', { version: v })}</span></div>
+      <p class="formerly">Formerly Edge Relay.</p>
       <h1>{t('er.h1')}</h1>
       <p class="lede">{t('er.lede')}</p>
       <div class="notice info">
@@ -98,7 +99,7 @@ const v = latest.data.version;
           <p class="muted">{t('er.k8sP1')}</p>
 <pre><code>helm repo add hotloop https://hotloop.io/hotloop
 helm repo update
-helm install press-line-3 hotloop/hotloop-edge-relay \
+helm install press-line-3 hotloop/hotloop-relay \
   --version {v} --namespace hotloop --create-namespace \
   --set edgePublish.broker=tcp://gateway.plant.local:1883 \
   --set edgePublish.group=Plant1 \
@@ -142,6 +143,7 @@ helm install press-line-3 hotloop/hotloop-edge-relay \
 
 <style>
   .page-hero { padding-block: clamp(var(--hl-s7), 7vw, var(--hl-s9)) var(--hl-s7); }
+  .formerly { margin: 0; color: var(--hl-ink-soft); font-size: var(--hl-fs-sm); }
   .page-hero h1 { max-width: 20ch; }
   .page-hero .notice { max-width: 68ch; }
   .page-hero .notice code { overflow-wrap: anywhere; }

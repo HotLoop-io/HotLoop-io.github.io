@@ -14,14 +14,23 @@ const LANGS = {
   ko: 'ko', ja: 'ja', vi: 'vi', hi: 'hi', 'zh-hans': 'zh-Hans', ar: 'ar',
 };
 
+// Relay used to be served at /edge-relay/. Every language keeps that address as a redirect.
+const RELAY_REDIRECTS = Object.fromEntries(
+  Object.keys(LANGS).map((folder) => [
+    folder === 'en' ? '/edge-relay/' : `/${folder}/edge-relay/`,
+    folder === 'en' ? '/relay/' : `/${folder}/relay/`,
+  ]),
+);
+
 export default defineConfig({
   site: 'https://hotloop.io',
   trailingSlash: 'always',
   build: { format: 'directory' },
   compressHTML: true,
-  // The release notes for IoT, Edge, Gateway and Edge Relay are one line, HotLoop
-  // core, so the old Gateway URL goes there and no link breaks.
-  redirects: { '/releases/gateway/': '/releases/core/' },
+  // The release notes for IoT, Edge, Gateway and Relay are one line, HotLoop
+  // core, so the old Gateway URL goes there and no link breaks. The old Relay
+  // address redirects too, in every language.
+  redirects: { '/releases/gateway/': '/releases/core/', ...RELAY_REDIRECTS },
   // Prefetch on viewport entry. With view transitions this is what makes a
   // click feel instant instead of merely fast.
   prefetch: { prefetchAll: true, defaultStrategy: 'viewport' },

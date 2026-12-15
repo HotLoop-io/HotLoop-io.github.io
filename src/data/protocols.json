@@ -105,7 +105,7 @@
         },
         {
           "q": "How do I get Modbus to MQTT?",
-          "a": "HotLoop polls Modbus TCP and RTU devices and publishes them to an MQTT broker as plain topics or as Sparkplug B. The headless Edge Relay does the same job on a low-cost box next to the machine and queues readings to disk until the uplink returns."
+          "a": "HotLoop polls Modbus TCP and RTU devices and publishes them to an MQTT broker as plain topics or as Sparkplug B. The headless Relay does the same job on a low-cost box next to the machine and queues readings to disk until the uplink returns."
         },
         {
           "q": "Is HotLoop a PLC gateway for more than Modbus?",
@@ -130,8 +130,8 @@
           "href": "/modbus-to-mqtt/"
         },
         {
-          "label": "HotLoop Edge Relay, the headless Modbus to MQTT box",
-          "href": "/edge-relay/"
+          "label": "HotLoop Relay, the headless Modbus to MQTT box",
+          "href": "/relay/"
         },
         {
           "label": "OPC UA gateway for the whole plant",
@@ -165,7 +165,7 @@
         },
         {
           "h": "Modbus to MQTT in one step",
-          "p": "HotLoop reads Modbus TCP and RTU devices and publishes the values to your MQTT broker as plain topics or as Sparkplug B. It serves the same values on OPC UA. Put the headless Edge Relay on any low-cost box next to the machine: readings queue to disk when the uplink dies and replay when it returns. You keep the data, and you lose the glue code.",
+          "p": "HotLoop reads Modbus TCP and RTU devices and publishes the values to your MQTT broker as plain topics or as Sparkplug B. It serves the same values on OPC UA. Put the headless Relay on any low-cost box next to the machine: readings queue to disk when the uplink dies and replay when it returns. You keep the data, and you lose the glue code.",
           "c": "Follow Modbus to MQTT step by step.",
           "href": "/modbus-to-mqtt/"
         },
@@ -213,7 +213,7 @@
       "h1": "MQTT Sparkplug B that shows a dropped node as a dropped node",
       "intro": [
         "A node that drops quietly looks the same as a node that is fine. HotLoop plays the MQTT Sparkplug B primary host the way the spec says, so a dropped node shows as dropped, with the history and the alarms right beside it. Free to use, no license keys.",
-        "Publishing from the machine instead? The <a href=\"/edge-relay/\">Edge Relay</a> polls equipment and forwards it as Sparkplug B."
+        "Publishing from the machine instead? The <a href=\"/relay/\">Relay</a> polls equipment and forwards it as Sparkplug B."
       ],
       "faq": [
         {
@@ -226,11 +226,11 @@
         },
         {
           "q": "Is HotLoop unified namespace software?",
-          "a": "HotLoop gives you the parts of a unified namespace: the Edge Relay as the Sparkplug B edge node, an MQTT broker as the hub, and the Gateway as the primary host that keeps the history and the alarms."
+          "a": "HotLoop gives you the parts of a unified namespace: the Relay as the Sparkplug B edge node, an MQTT broker as the hub, and the Gateway as the primary host that keeps the history and the alarms."
         },
         {
           "q": "What is a Sparkplug B gateway?",
-          "a": "A Sparkplug B gateway moves plant data on and off an MQTT broker in the Sparkplug B format, with births, deaths and sequence numbers. HotLoop reads Sparkplug B as a primary host, and the Edge Relay publishes it from the machine."
+          "a": "A Sparkplug B gateway moves plant data on and off an MQTT broker in the Sparkplug B format, with births, deaths and sequence numbers. HotLoop reads Sparkplug B as a primary host, and the Relay publishes it from the machine."
         },
         {
           "q": "Does it keep message order?",
@@ -247,8 +247,8 @@
           "href": "/unified-namespace/"
         },
         {
-          "label": "HotLoop Edge Relay, a Sparkplug B edge node",
-          "href": "/edge-relay/"
+          "label": "HotLoop Relay, a Sparkplug B edge node",
+          "href": "/relay/"
         },
         {
           "label": "Modbus to MQTT gateway",
@@ -286,15 +286,15 @@
         },
         {
           "h": "Unified namespace software from parts that ship today",
-          "p": "A unified namespace is one place where every machine's data lands with a name and a state. HotLoop gives you the pieces: Edge Relays that publish from the machine, an MQTT broker as the hub, and a Gateway that acts as the Sparkplug primary host with the history and the alarms. Run the <a href=\"/mqtt-broker/\">embedded MQTT broker</a>, or point everything at Mosquitto, EMQX or any other broker. Install with Helm or Podman Quadlet.",
+          "p": "A unified namespace is one place where every machine's data lands with a name and a state. HotLoop gives you the pieces: Relays that publish from the machine, an MQTT broker as the hub, and a Gateway that acts as the Sparkplug primary host with the history and the alarms. Run the <a href=\"/mqtt-broker/\">embedded MQTT broker</a>, or point everything at Mosquitto, EMQX or any other broker. Install with Helm or Podman Quadlet.",
           "c": "Build your unified namespace, step by step.",
           "href": "/unified-namespace/"
         },
         {
           "h": "Plain MQTT and Sparkplug B in one driver",
-          "p": "The same driver reads plain MQTT topics and Sparkplug B metrics, so one place holds both. Publishing from the machine instead? The Edge Relay polls the equipment and forwards it as Sparkplug B. It queues readings to disk when the broker disappears and replays them in order, each marked historical, so the gap backfills itself.",
-          "c": "See the Edge Relay.",
-          "href": "/edge-relay/"
+          "p": "The same driver reads plain MQTT topics and Sparkplug B metrics, so one place holds both. Publishing from the machine instead? The Relay polls the equipment and forwards it as Sparkplug B. It queues readings to disk when the broker disappears and replays them in order, each marked historical, so the gap backfills itself.",
+          "c": "See the Relay.",
+          "href": "/relay/"
         },
         {
           "h": "MQTT Sparkplug B, ready for a unified namespace",

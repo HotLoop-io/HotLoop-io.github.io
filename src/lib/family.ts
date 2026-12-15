@@ -4,7 +4,7 @@
 import { CURRENT, CASCADE, TRANSMITTER, CODESYS } from './products';
 
 export const FAMILY_SENTENCE =
-  'HotLoop is eight products for the plant floor. Four grow with a site: IoT, Edge, Gateway and Edge Relay. Flow draws logic, Cascade runs workflows, HotLoop for CODESYS adds PLC screens, and Transmitter sends PLC values out.';
+  'HotLoop is eight products for the plant floor. Four grow with a site: IoT, Edge, Gateway and Relay. Flow draws logic, Cascade runs workflows, HotLoop for CODESYS adds PLC screens, and Transmitter sends PLC values out.';
 
 const DOCS = 'https://docs.hotloop.io';
 
@@ -32,12 +32,13 @@ export const LINES = [
     id: 'core',
     label: 'HotLoop core',
     version: CURRENT,
-    blurb: 'One codebase and one version. IoT to Edge to Gateway is the path a site grows along, and Edge Relay is the forwarder with no screen that sits beside them.',
+    blurb: 'One codebase and one version. IoT to Edge to Gateway is the path a site grows along, and Relay is the forwarder with no screen that sits beside them.',
     members: [
       core('iot', 'HotLoop IoT', '/iot/', 'Collect PLC data and automate one machine on a low-cost box.'),
       core('edge', 'HotLoop Edge', '/edge/', 'Everything in IoT, plus operator screens at the machine.'),
       core('gateway', 'HotLoop Gateway', '/gateway/', 'Everything, for the whole site.'),
-      core('edge-relay', 'HotLoop Edge Relay', '/edge-relay/', 'Reads your equipment and sends the data on, even through a dropped link.'),
+      // The id stays edge-relay because the docs still live at docs.hotloop.io/edge-relay/.
+      core('edge-relay', 'HotLoop Relay', '/relay/', 'Reads your equipment and sends the data on, even through a dropped link.'),
     ],
   },
   {
