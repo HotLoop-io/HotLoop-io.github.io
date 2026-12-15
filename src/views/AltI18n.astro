@@ -108,6 +108,7 @@ const heroCtas = copy ? copy.ctas.slice(0, 2) : null;
     {copy && (
       <>
         <div class="table-wrap" set:html={copy.table} />
+        {copy.closing && <p>{copy.closing}</p>}
         <div class="cluster asks">
           {copy.ctas.map((c) => <a class:list={['btn', { primary: c.primary }]} href={c.href}>{c.label}</a>)}
         </div>

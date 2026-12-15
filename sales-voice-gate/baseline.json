@@ -25,15 +25,15 @@
   },
   "emqx-alternative": {
     "Grade": 0,
-    "SentenceLength": 1
+    "SentenceLength": 9
   },
   "ewon-alternative": {
     "Grade": 0,
-    "SentenceLength": 5
+    "SentenceLength": 13
   },
   "factorytalk-alternative": {
     "Grade": 0,
-    "SentenceLength": 1
+    "SentenceLength": 9
   },
   "features": {
     "Grade": 0,
@@ -53,15 +53,15 @@
   },
   "grafana-alternative": {
     "Grade": 0,
-    "SentenceLength": 5
+    "SentenceLength": 9
   },
   "highbyte-alternative": {
     "Grade": 0,
-    "SentenceLength": 3
+    "SentenceLength": 12
   },
   "hivemq-alternative": {
     "Grade": 0,
-    "SentenceLength": 2
+    "SentenceLength": 10
   },
   "home": {
     "Grade": 0,
@@ -69,7 +69,7 @@
   },
   "ignition-edge-alternative": {
     "Grade": 0,
-    "SentenceLength": 4
+    "SentenceLength": 13
   },
   "integrations": {
     "Grade": 1,
@@ -157,7 +157,7 @@
   },
   "kepware-alternative": {
     "Grade": 0,
-    "SentenceLength": 1
+    "SentenceLength": 14
   },
   "labview-alternative": {
     "Grade": 0,
@@ -165,7 +165,7 @@
   },
   "litmus-edge-alternative": {
     "Grade": 0,
-    "SentenceLength": 2
+    "SentenceLength": 9
   },
   "modbus-to-mqtt": {
     "Grade": 0,
@@ -185,7 +185,7 @@
   },
   "osisoft-pi-alternative": {
     "Grade": 0,
-    "SentenceLength": 2
+    "SentenceLength": 11
   },
   "products": {
     "Grade": 0,
@@ -193,7 +193,7 @@
   },
   "red-lion-alternative": {
     "Grade": 0,
-    "SentenceLength": 4
+    "SentenceLength": 11
   },
   "releases": {
     "Grade": 0,
@@ -229,7 +229,7 @@
   },
   "telegraf-alternative": {
     "Grade": 0,
-    "SentenceLength": 3
+    "SentenceLength": 11
   },
   "transmitter": {
     "Grade": 0,
@@ -245,10 +245,10 @@
   },
   "wincc-alternative": {
     "Grade": 0,
-    "SentenceLength": 5
+    "SentenceLength": 13
   },
   "wonderware-alternative": {
     "Grade": 0,
-    "SentenceLength": 6
+    "SentenceLength": 15
   }
 }
