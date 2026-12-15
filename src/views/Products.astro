@@ -31,6 +31,16 @@ const rows: [string, boolean, boolean, boolean, boolean][] = [
   ['p.r16', true, true, true, false],
 ];
 const yes = (b: boolean) => (b ? t('p.yes') : t('p.no'));
+const HEADS: Record<string, string> = {
+  iot: 'HotLoop IoT: connect every sensor without a gateway per brand',
+  edge: 'HotLoop Edge: an HMI that keeps running when the network drops',
+  gateway: 'HotLoop Gateway: replace Kepware without a per-tag license',
+  'edge-relay': 'HotLoop Relay: zero data lost through a dead WAN',
+  flow: 'HotLoop Flow: your Node-RED flows, without the bog-down',
+  cascade: 'HotLoop Cascade: workflows that survive a crash',
+  codesys: 'HotLoop for CODESYS: live PLC data with zero glue code',
+  transmitter: 'HotLoop Transmitter: send data out with zero open ports',
+};
 ---
 
 <Base
@@ -53,7 +63,7 @@ const yes = (b: boolean) => (b ? t('p.yes') : t('p.no'));
         <div class="grid grid-2 cards">
           {l.members.map((m) => (
             <a class="card product reveal" href={m.href}>
-              <h2>{m.name}</h2>
+              <h2>{HEADS[m.id] ?? m.name}</h2>
               <p class="tag">{t(`m.${m.id}`)}</p>
               {l.id === 'core' && <p class="db"><span class="label">{t('p.database')}</span> {t(`p.db.${m.id}`)}</p>}
             </a>

@@ -4,7 +4,7 @@
 import { CURRENT, CASCADE, TRANSMITTER, CODESYS } from './products';
 
 export const FAMILY_SENTENCE =
-  'HotLoop is eight products for the plant floor. Four grow with a site: IoT, Edge, Gateway and Relay. Flow draws logic, Cascade runs workflows, HotLoop for CODESYS adds PLC screens, and Transmitter sends PLC values out.';
+  'Pick the one product that fits the job instead of paying for a suite. HotLoop is eight products for the plant floor: IoT, Edge, Gateway and Relay grow with a site, while Flow draws logic, Cascade runs workflows, HotLoop for CODESYS adds PLC screens and Transmitter sends PLC values out.';
 
 const DOCS = 'https://docs.hotloop.io';
 

@@ -9,19 +9,19 @@
   },
   "codesys": {
     "Grade": 0,
-    "SentenceLength": 20
+    "SentenceLength": 22
   },
   "codesys-webvisu-alternative": {
     "Grade": 0,
-    "SentenceLength": 12
+    "SentenceLength": 13
   },
   "edge": {
     "Grade": 0,
-    "SentenceLength": 34
+    "SentenceLength": 35
   },
   "edge-relay": {
     "Grade": 0,
-    "SentenceLength": 20
+    "SentenceLength": 21
   },
   "features": {
     "Grade": 0,
@@ -33,15 +33,15 @@
   },
   "gateway": {
     "Grade": 0,
-    "SentenceLength": 60
+    "SentenceLength": 62
   },
   "glass": {
     "Grade": 0,
-    "SentenceLength": 17
+    "SentenceLength": 19
   },
   "home": {
     "Grade": 0,
-    "SentenceLength": 14
+    "SentenceLength": 19
   },
   "integrations": {
     "Grade": 1,
@@ -125,11 +125,15 @@
   },
   "iot": {
     "Grade": 0,
-    "SentenceLength": 59
+    "SentenceLength": 68
   },
   "labview-alternative": {
     "Grade": 0,
     "SentenceLength": 20
+  },
+  "modbus-tcp-port": {
+    "Grade": 0,
+    "SentenceLength": 1
   },
   "modbus-to-mqtt": {
     "Grade": 0,
@@ -137,7 +141,7 @@
   },
   "mqtt-broker": {
     "Grade": 0,
-    "SentenceLength": 1
+    "SentenceLength": 3
   },
   "node-red-alternative": {
     "Grade": 0,
@@ -149,7 +153,7 @@
   },
   "products": {
     "Grade": 0,
-    "SentenceLength": 6
+    "SentenceLength": 9
   },
   "releases": {
     "Grade": 0,
