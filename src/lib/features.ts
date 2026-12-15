@@ -20,7 +20,7 @@ export const SECTIONS: FeatureSection[] = [
     "group": "connect",
     "kw": "plc gateway",
     "cta": "free",
-    "products": "IoT, Edge, Gateway, Edge Relay, HotLoop for CODESYS"
+    "products": "IoT, Edge, Gateway, Relay, HotLoop for CODESYS"
   },
   {
     "slug": "device-discovery",
@@ -76,7 +76,7 @@ export const SECTIONS: FeatureSection[] = [
     "group": "move",
     "kw": "mqtt store and forward",
     "cta": "talk",
-    "products": "Edge, Gateway, Edge Relay"
+    "products": "Edge, Gateway, Relay"
   },
   {
     "slug": "opc-ua-server",
@@ -172,7 +172,7 @@ export const SECTIONS: FeatureSection[] = [
     "group": "run",
     "kw": null,
     "cta": "free",
-    "products": "IoT, Edge, Gateway, Edge Relay"
+    "products": "IoT, Edge, Gateway, Relay"
   },
   {
     "slug": "deploy-history-and-rollback",

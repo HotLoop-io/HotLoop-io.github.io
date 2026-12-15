@@ -80,7 +80,7 @@ const R = [
   },
   {
     product: 'gateway', version: '4.7.0', date: '2026-09-18', published: false,
-    summary: 'Fleet management: see registered edge relays, and command them.',
+    summary: 'Fleet management: see registered relays, and command them.',
     highlights: [
       'Membership is declared, not auto-trusted. A birth message from an unregistered relay is logged and ignored.',
       'Presence comes from Sparkplug birth and death messages, which are outbound from the relay and work through NAT with no inbound connection to a relay ever required.',
@@ -90,9 +90,9 @@ const R = [
   },
   {
     product: 'gateway', version: '4.6.0', date: '2026-09-17', published: false,
-    summary: 'A second binary, the Edge Relay, with no database at all, and two ways to deploy it.',
+    summary: 'A second binary, the Relay, with no database at all, and two ways to deploy it.',
     highlights: [
-      'The Edge Relay is a separate, lighter binary that polls equipment and forwards it, with no PostgreSQL dependency. About 16.9 MB against the Gateway’s 33.4 MB.',
+      'The Relay is a separate, lighter binary that polls equipment and forwards it, with no PostgreSQL dependency. About 16.9 MB against the Gateway’s 33.4 MB.',
       'It exposes only /healthz and /status, read-only and unauthenticated, since there is no identity system to guard them and nothing sensitive in the response.',
       'Deployable on k3s with its own Helm chart, or on a box with no cluster as a Podman Quadlet unit that runs as a real systemd service.',
     ],

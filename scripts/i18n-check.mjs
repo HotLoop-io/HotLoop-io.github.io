@@ -33,6 +33,9 @@ for (const f of readdirSync(dir).filter((f) => f.endsWith('.json'))) {
 
 // Names that stay exactly as written, wherever the English has them.
 const NAMES = [
+  // "Edge Relay" stays in this list because URLs and image names still say edge-relay.
+  // The check treats a hyphen as a space, so a translation that keeps the slug still has the name.
+  // The product itself is HotLoop Relay, then Relay.
   'HotLoop for CODESYS', 'Edge Relay', 'HotLoop', 'EmberNet', 'Fireball Industries', 'Fireball', 'Node-RED', 'OPC UA',
   'Modbus', 'EtherNet/IP', 'Sparkplug B', 'MQTT', 'ISA-18.2', 'Raspberry Pi', 'Kubernetes', 'PostgreSQL', 'TimescaleDB',
   'SQLite', 'CODESYS', 'UniFi', 'DayGlo', 'Shepherd Boy Farms', 'Trane Technologies', 'Pilot', 'Starter',
