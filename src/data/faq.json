@@ -10,17 +10,17 @@
  },
  "groups": [
   {
-   "h": "What HotLoop is",
+   "h": "What HotLoop replaces, from Kepware to a SCADA license, in one paragraph",
    "qs": [
     {
      "q": "What is HotLoop?",
-     "a": "HotLoop is plant-floor automation software at hotloop.io. It connects every PLC, keeps the history and automates on that data. Put it on a low-cost box next to a machine today. See the HotLoop products.",
-     "html": "HotLoop is plant-floor automation software at hotloop.io. It connects every PLC, keeps the history and automates on that data. Put it on a low-cost box next to a machine today. See the [[HotLoop products|/products/]]."
+     "a": "Connect every PLC, keep the history and automate on that data from a low-cost box next to the machine, starting today. That's HotLoop, plant-floor automation software at hotloop.io. See the HotLoop products.",
+     "html": "Connect every PLC, keep the history and automate on that data from a low-cost box next to the machine, starting today. That's HotLoop, plant-floor automation software at hotloop.io. See the [[HotLoop products|/products/]]."
     },
     {
      "q": "What is this thing even for?",
-     "a": "HotLoop is for getting data out of every PLC without starting a new integration project each time. It is for the engineer who is tired of readings that stay locked in the cabinet. Start with the features page.",
-     "html": "HotLoop is for getting data out of every PLC without starting a new integration project each time. It is for the engineer who is tired of readings that stay locked in the cabinet. Start with the [[features page|/features/]]."
+     "a": "Tired of readings locked in the cabinet and a new integration project for every PLC? HotLoop gets the data out of every one. Start with the features page.",
+     "html": "Tired of readings locked in the cabinet and a new integration project for every PLC? HotLoop gets the data out of every one. Start with the [[features page|/features/]]."
     },
     {
      "q": "Isn't this just another historian?",
@@ -57,7 +57,7 @@
    "cta": true
   },
   {
-   "h": "When the network dies, trust, and how to start",
+   "h": "When the network dies, HotLoop keeps running: trust, offline behavior and how to start",
    "qs": [
     {
      "q": "What happens when the network goes down?",
@@ -66,8 +66,8 @@
     },
     {
      "q": "Why should I trust it next to my PLCs?",
-     "a": "HotLoop is built to keep running when the network does not, and Fireball provides commercial support, SLAs and warranties. It already runs live production lines. Talk to an engineer.",
-     "html": "HotLoop is built to keep running when the network does not, and Fireball provides commercial support, SLAs and warranties. It already runs [[live production lines|https://fireballindustries.com/case-studies/end-of-line-test-network/]]. [[Talk to an engineer|/talk-to-an-engineer/]]."
+     "a": "HotLoop keeps running when the network doesn't, already runs live production lines, and comes with commercial support, SLAs and warranties from Fireball. Talk to an engineer.",
+     "html": "HotLoop keeps running when the network doesn't, already runs [[live production lines|https://fireballindustries.com/case-studies/end-of-line-test-network/]], and comes with commercial support, SLAs and warranties from Fireball. [[Talk to an engineer|/talk-to-an-engineer/]]."
     },
     {
      "q": "Is HotLoop included with EmberNet?",
@@ -86,8 +86,8 @@
     },
     {
      "q": "What is HotLoop Flow?",
-     "a": "HotLoop Flow runs your existing Node-RED flows on a low-cost box next to the machine. See the Flow page.",
-     "html": "HotLoop Flow runs your existing Node-RED flows on a low-cost box next to the machine. See the [[Flow page|/flow/]]."
+     "a": "Keep your Node-RED flows and lose the bog-down: HotLoop Flow runs your existing flows on a low-cost box next to the machine. See the Flow page.",
+     "html": "Keep your Node-RED flows and lose the bog-down: HotLoop Flow runs your existing flows on a low-cost box next to the machine. See the [[Flow page|/flow/]]."
     }
    ],
    "cta": true

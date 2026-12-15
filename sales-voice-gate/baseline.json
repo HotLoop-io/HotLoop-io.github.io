@@ -15,6 +15,10 @@
     "Grade": 0,
     "SentenceLength": 13
   },
+  "contact": {
+    "Grade": 0,
+    "SentenceLength": 1
+  },
   "edge": {
     "Grade": 0,
     "SentenceLength": 35
@@ -22,6 +26,10 @@
   "edge-relay": {
     "Grade": 0,
     "SentenceLength": 21
+  },
+  "faq": {
+    "Grade": 0,
+    "SentenceLength": 3
   },
   "features": {
     "Grade": 0,
@@ -45,7 +53,7 @@
   },
   "integrations": {
     "Grade": 1,
-    "SentenceLength": 11
+    "SentenceLength": 12
   },
   "integrations/bacnet": {
     "Grade": 0,
@@ -133,7 +141,7 @@
   },
   "modbus-tcp-port": {
     "Grade": 0,
-    "SentenceLength": 1
+    "SentenceLength": 2
   },
   "modbus-to-mqtt": {
     "Grade": 0,
@@ -187,13 +195,17 @@
     "Grade": 0,
     "SentenceLength": 25
   },
+  "talk-to-an-engineer": {
+    "Grade": 0,
+    "SentenceLength": 1
+  },
   "transmitter": {
     "Grade": 0,
     "SentenceLength": 14
   },
   "unifi": {
     "Grade": 0,
-    "SentenceLength": 21
+    "SentenceLength": 22
   },
   "unified-namespace": {
     "Grade": 0,

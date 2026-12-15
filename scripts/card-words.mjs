@@ -11,9 +11,10 @@ import { join } from 'node:path';
 import { parse } from 'node-html-parser';
 
 const MAX = 39;
-// Part of the 2026-12-14 sales headlines. The new titles are longer on purpose, and these
-// three English pages are the ones whose visible cards now sit above 39 words.
-const PAGE_MAX = { '/': 44, '/gateway/': 46, '/codesys/': 41 };
+// Part of the 2026-12-14 sales headlines. The new titles are longer on purpose.
+// Home, Gateway and CODESYS were raised in part 2. Integrations and Transmitter
+// were raised in part 3 for the longer MCP and encoding headings.
+const PAGE_MAX = { '/': 44, '/gateway/': 46, '/codesys/': 41, '/integrations/': 46, '/transmitter/': 40 };
 // A translated page is read in its own language: Vietnamese spends a word on every syllable, Spanish and
 // Greek run a third longer than English for the same sentence. The same card, said in the same space, is
 // allowed half again as many words.
