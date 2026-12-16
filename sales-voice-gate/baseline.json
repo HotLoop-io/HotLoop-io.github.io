@@ -9,19 +9,23 @@
   },
   "codesys": {
     "Grade": 0,
-    "SentenceLength": 20
+    "SentenceLength": 22
   },
   "codesys-webvisu-alternative": {
     "Grade": 0,
-    "SentenceLength": 12
+    "SentenceLength": 13
+  },
+  "contact": {
+    "Grade": 0,
+    "SentenceLength": 1
   },
   "edge": {
     "Grade": 0,
-    "SentenceLength": 34
+    "SentenceLength": 35
   },
   "edge-relay": {
     "Grade": 0,
-    "SentenceLength": 20
+    "SentenceLength": 21
   },
   "emqx-alternative": {
     "Grade": 0,
@@ -35,6 +39,10 @@
     "Grade": 0,
     "SentenceLength": 9
   },
+  "faq": {
+    "Grade": 0,
+    "SentenceLength": 3
+  },
   "features": {
     "Grade": 0,
     "SentenceLength": 1
@@ -45,11 +53,11 @@
   },
   "gateway": {
     "Grade": 0,
-    "SentenceLength": 60
+    "SentenceLength": 62
   },
   "glass": {
     "Grade": 0,
-    "SentenceLength": 17
+    "SentenceLength": 19
   },
   "grafana-alternative": {
     "Grade": 0,
@@ -65,7 +73,7 @@
   },
   "home": {
     "Grade": 0,
-    "SentenceLength": 14
+    "SentenceLength": 19
   },
   "ignition-edge-alternative": {
     "Grade": 0,
@@ -73,7 +81,7 @@
   },
   "integrations": {
     "Grade": 1,
-    "SentenceLength": 11
+    "SentenceLength": 12
   },
   "integrations/bacnet": {
     "Grade": 0,
@@ -153,7 +161,7 @@
   },
   "iot": {
     "Grade": 0,
-    "SentenceLength": 59
+    "SentenceLength": 68
   },
   "kepware-alternative": {
     "Grade": 0,
@@ -167,13 +175,17 @@
     "Grade": 0,
     "SentenceLength": 9
   },
+  "modbus-tcp-port": {
+    "Grade": 0,
+    "SentenceLength": 2
+  },
   "modbus-to-mqtt": {
     "Grade": 0,
     "SentenceLength": 14
   },
   "mqtt-broker": {
     "Grade": 0,
-    "SentenceLength": 1
+    "SentenceLength": 3
   },
   "node-red-alternative": {
     "Grade": 0,
@@ -189,7 +201,7 @@
   },
   "products": {
     "Grade": 0,
-    "SentenceLength": 6
+    "SentenceLength": 9
   },
   "red-lion-alternative": {
     "Grade": 0,
@@ -227,6 +239,10 @@
     "Grade": 0,
     "SentenceLength": 25
   },
+  "talk-to-an-engineer": {
+    "Grade": 0,
+    "SentenceLength": 1
+  },
   "telegraf-alternative": {
     "Grade": 0,
     "SentenceLength": 11
@@ -237,7 +253,7 @@
   },
   "unifi": {
     "Grade": 0,
-    "SentenceLength": 21
+    "SentenceLength": 22
   },
   "unified-namespace": {
     "Grade": 0,

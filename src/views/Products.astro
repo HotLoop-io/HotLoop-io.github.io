@@ -12,7 +12,7 @@ const { t, rich } = forPage(Astro.url.pathname);
 const flowVersion = (await getCollection('releases')).filter((r) => r.data.product === 'flow' && r.data.published).map((r) => r.data.version).sort((a, b) => b.localeCompare(a, undefined, { numeric: true }))[0];
 
 // Yes means the product has it (whatever its status on that product's page);
-// the columns are IoT, Edge, Gateway, Edge Relay.
+// the columns are IoT, Edge, Gateway, Relay.
 const rows: [string, boolean, boolean, boolean, boolean][] = [
   ['p.r1', true, true, true, true],
   ['p.r2', true, true, true, false],
@@ -32,6 +32,16 @@ const rows: [string, boolean, boolean, boolean, boolean][] = [
   ['p.r16', true, true, true, false],
 ];
 const yes = (b: boolean) => (b ? t('p.yes') : t('p.no'));
+const HEADS: Record<string, string> = {
+  iot: 'HotLoop IoT: connect every sensor without a gateway per brand',
+  edge: 'HotLoop Edge: an HMI that keeps running when the network drops',
+  gateway: 'HotLoop Gateway: replace Kepware without a per-tag license',
+  'edge-relay': 'HotLoop Relay: zero data lost through a dead WAN',
+  flow: 'HotLoop Flow: your Node-RED flows, without the bog-down',
+  cascade: 'HotLoop Cascade: workflows that survive a crash',
+  codesys: 'HotLoop for CODESYS: live PLC data with zero glue code',
+  transmitter: 'HotLoop Transmitter: send data out with zero open ports',
+};
 ---
 
 <Base
@@ -54,7 +64,7 @@ const yes = (b: boolean) => (b ? t('p.yes') : t('p.no'));
         <div class="grid grid-2 cards">
           {l.members.map((m) => (
             <a class="card product reveal" href={m.href}>
-              <h2>{m.name}</h2>
+              <h2>{HEADS[m.id] ?? m.name}</h2>
               <p class="tag">{t(`m.${m.id}`)}</p>
               {l.id === 'core' && <p class="db"><span class="label">{t('p.database')}</span> {t(`p.db.${m.id}`)}</p>}
             </a>
@@ -67,7 +77,7 @@ const yes = (b: boolean) => (b ? t('p.yes') : t('p.no'));
     <p class="muted intro">{t('p.intro')}</p>
     <div class="table-wrap">
       <table class="data stack">
-        <thead><tr><th>{t('p.feature')}</th><th>IoT</th><th>Edge</th><th>Gateway</th><th>Edge Relay</th></tr></thead>
+        <thead><tr><th>{t('p.feature')}</th><th>IoT</th><th>Edge</th><th>Gateway</th><th>Relay</th></tr></thead>
         <tbody>
           {rows.map(([name, a, b, c, d]) => (
             <tr>
@@ -75,7 +85,7 @@ const yes = (b: boolean) => (b ? t('p.yes') : t('p.no'));
               <td data-label="IoT" class={a ? 'y' : 'n'}>{yes(a)}</td>
               <td data-label="Edge" class={b ? 'y' : 'n'}>{yes(b)}</td>
               <td data-label="Gateway" class={c ? 'y' : 'n'}>{yes(c)}</td>
-              <td data-label="Edge Relay" class={d ? 'y' : 'n'}>{yes(d)}</td>
+              <td data-label="Relay" class={d ? 'y' : 'n'}>{yes(d)}</td>
             </tr>
           ))}
           <tr>

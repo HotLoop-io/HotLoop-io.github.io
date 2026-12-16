@@ -5,7 +5,7 @@ import Base from '../layouts/Base.astro';
 import JsonLd from '../components/JsonLd.astro';
 import { forPage } from '../i18n/page';
 
-const { t, tx, txr, to } = forPage(Astro.url.pathname);
+const { t, rich, tx, txr, to } = forPage(Astro.url.pathname);
 const go = (h: string) => (h.startsWith('/') ? to(h) : h);
 const plain = (s: string) => s.replace(/<[^>]+>/g, '');
 const title = "Modbus TCP Port 502: Setup and Gateway Guide | HotLoop";
@@ -17,7 +17,7 @@ const proof = "";
 const cta = { label: 'Install HotLoop', href: 'https://docs.hotloop.io/iot/install/' };
 const GUIDE = 'https://docs.hotloop.io/guides/modbus-to-mqtt/';
 const faq = [
-  { q: 'Can I change the Modbus TCP port?', a: 'Yes. Many devices accept another port. HotLoop connects to any port you set.' },
+  { q: 'Can I change the Modbus TCP port?', a: 'Yes. Many devices accept another port, and HotLoop connects to any port you set.' },
   { q: 'Do I need a gateway for serial devices?', a: 'Yes. A Modbus gateway maps each serial device to a unit ID on port 502. HotLoop reads them all.' },
 ];
 const more = [
@@ -33,7 +33,7 @@ const blocks: ({ h: string } | { p: string } | Btn | { head: string[]; rows: str
   { p: '<ol><li>Modbus TCP listens on TCP port 502.</li><li>The client opens the connection. The device answers.</li><li>Each request carries a unit ID. Gateways use it to reach serial devices behind them.</li><li>Registers hold 16-bit words. A 32-bit value takes two words.</li><li>Word order varies by vendor, so test all four orders on a known value.</li></ol>' },
   { btn: 'Install HotLoop', href: 'https://docs.hotloop.io/iot/install/' },
   { h: 'When the port is open and the value is wrong' },
-  { p: 'Most bad readings come from three mistakes. The register number is off by one. The unit ID points to the wrong device. The word order is swapped. HotLoop shows all four word orders side by side, so you pick the right one in seconds.' },
+  { p: 'Most bad readings come from three mistakes: a register number off by one, a unit ID pointing at the wrong device, or swapped word order. HotLoop shows all four word orders side by side, so you pick the right one in seconds.' },
   { btn: 'Read the Modbus guide', href: GUIDE },
   { h: 'Keep port 502 off the open network' },
   { p: 'Modbus TCP has no login and no encryption. Anyone who reaches port 502 can write a register. On EmberNet, HotLoop reads the device on the local network and publishes over an encrypted link. Your plant keeps zero inbound ports.' },
@@ -104,7 +104,7 @@ const blocks: ({ h: string } | { p: string } | Btn | { head: string[]; rows: str
       <a class="btn primary" href={to('/contact/')}>{t('c.quote')}</a>
       <a class="btn" href={to('/talk-to-an-engineer/')}>{t('c.talk')}</a>
     </div>
-    <p class="family">{t('f.family')} <Fragment set:html={txr('<a href="/products/">See every product</a>.')} /> <Fragment set:html={txr('Home use is free, and so is use by schools, nonprofits, and government bodies. <a href="/license/">Read which license applies to you</a>.')} /></p>
+    <p class="family">{t('f.family')} <Fragment set:html={rich('alt.free')} /></p>
   </article>
 </Base>
 

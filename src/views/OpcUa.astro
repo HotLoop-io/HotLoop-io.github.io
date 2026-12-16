@@ -5,7 +5,7 @@ import Base from '../layouts/Base.astro';
 import JsonLd from '../components/JsonLd.astro';
 import { forPage } from '../i18n/page';
 
-const { t, tx, txr, to } = forPage(Astro.url.pathname);
+const { t, rich, tx, txr, to } = forPage(Astro.url.pathname);
 const go = (h: string) => (h.startsWith('/') ? to(h) : h);
 const plain = (s: string) => s.replace(/<[^>]+>/g, '');
 const title = "OPC UA gateway and Kepware alternative | HotLoop";
@@ -16,7 +16,7 @@ const lede = "HotLoop Gateway talks to your PLCs with nineteen native drivers, s
 const proof = "19 native drivers, each listed with what it was tested against. Free to use, no license keys.";
 const cta = { label: 'Install the Gateway', href: 'https://docs.hotloop.io/gateway/install/' };
 const faq = [
-    { q: 'Is there an OPC UA to MQTT gateway that also keeps history?', a: 'HotLoop reads devices with native drivers, publishes them to MQTT and Sparkplug B, serves them as OPC UA, and keeps the history, all from one Gateway binary. The Edge Relay is the headless version of the MQTT side for a small box at the machine.' },
+    { q: 'Is there an OPC UA to MQTT gateway that also keeps history?', a: 'Read devices with native drivers, publish to MQTT and Sparkplug B, serve OPC UA and keep the history, all from one Gateway binary, with the Relay as the headless MQTT side for a small box at the machine.' },
     { q: 'What are the Kepware alternatives for a plant that wants one binary?', a: 'HotLoop Gateway is one of the Kepware alternatives that adds the historian, the alarms, and Safe writes beside the drivers, and it has a free tier for home use. Business use goes through EmberNet, where it is free as well.' },
     { q: 'What protocols does HotLoop Gateway speak?', a: 'Nineteen natively: OPC UA, Modbus TCP and RTU, MQTT and Sparkplug B, EtherNet/IP, S7comm, MTConnect, HTTP and REST, CODESYS, BACnet/IP, SNMP, UniFi Network, OPC UA PubSub (UADP), Shelly, Firmata, text and serial protocols, ONVIF, UniFi Protect, UniFi Access, and Box health. Kafka is available as an output. Each one is listed with what it was tested against.' },
     { q: 'Is HotLoop a Kepware alternative?', a: 'If you use an OPC server to put PLC data in front of SCADA, historians, and MQTT, the Gateway does that job: native drivers on one side, an OPC UA server and MQTT on the other, with the history and the alarms in the same box.' },
@@ -43,18 +43,18 @@ const blocks: ({ h: string } | { p: string } | { head: string[]; rows: string[][
   { h: 'An industrial gateway OPC server with drivers for the equipment you already own' },
   { p: 'The Gateway speaks OPC UA, Modbus TCP and RTU, MQTT and Sparkplug B, EtherNet/IP, S7comm, MTConnect, HTTP, CODESYS, BACnet/IP, SNMP, UniFi Network, and OPC UA PubSub. The list is read from the drivers compiled into the binary, so a protocol cannot be advertised that is not there. Each protocol has moved real values off a real server or device and has been run on bare metal.' },
   { p: 'The CODESYS driver reads and writes, and read a program of over 100,000 variables in 2.4 seconds. <a href="/integrations/">See every driver and what it was proven against</a>.' },
-  { h: 'OPC UA in, OPC UA out' },
+  { h: 'OPC UA in and OPC UA out, with no extra server' },
   { p: 'HotLoop Edge and the Gateway run an OPC UA server, and the <a href="/integrations/opc-ua/">OPC UA gateway driver</a> subscribes to the servers you already have, so your SCADA reads what the Gateway collects from the Modbus, S7, and EtherNet/IP devices that never spoke OPC UA. It is the same job an OPC server does, with the historian and the alarms in the same process.' },
   { h: 'Looking for a Kepware alternative?' },
   { head: ['What you use the OPC server for', 'In HotLoop'], rows: [
-    ['Reaching PLCs and meters', 'Nineteen native drivers, each listed with what it was tested against.'],
+    ['Reaching PLCs and meters', 'Nineteen native drivers, each listed with the hardware it was tested on'],
     ['Feeding SCADA over OPC UA', 'An OPC UA server in Edge and the Gateway.'],
-    ['Publishing to MQTT', 'MQTT and Sparkplug B, with the Edge Relay for a headless node at the machine.'],
+    ['Publishing to MQTT', 'MQTT and Sparkplug B, with the Relay for a headless node at the machine.'],
     ['Keeping history', 'A built-in historian, plus writes out to your own database.'],
     ['Alarms', 'ISA-18.2 alarms with notifications.'],
     ['Safe writes', 'Every command goes through it. A refused write never reaches the equipment.'],
   ] },
-  { h: 'Small enough for the machine, big enough for the site' },
+  { h: 'Small enough for one machine, big enough for the whole site' },
   { p: 'The same code runs from any low-cost box beside one machine to a Gateway that runs the whole site, with fleet management, multi-site roll-ups, and scheduled reports. It installs with Helm or Podman Quadlet and follows the stable release on its own.' },
   { p: '<a href="https://docs.hotloop.io/iot/install/">Try HotLoop free on your OPC UA server.</a>' },
 ];
@@ -114,7 +114,7 @@ const blocks: ({ h: string } | { p: string } | { head: string[]; rows: string[][
       <a class="btn primary" href={to('/contact/')}>{t('c.quote')}</a>
       <a class="btn" href={to('/talk-to-an-engineer/')}>{t('c.talk')}</a>
     </div>
-    <p class="family">{t('f.family')} <Fragment set:html={txr('<a href="/products/">See every product</a>.')} /> <Fragment set:html={txr('Home use is free, and so is use by schools, nonprofits, and government bodies. <a href="/license/">Read which license applies to you</a>.')} /></p>
+    <p class="family">{t('f.family')} <Fragment set:html={rich('alt.free')} /></p>
   </article>
 </Base>
 

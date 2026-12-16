@@ -15,7 +15,7 @@ export const GLASS_SECTIONS = [
   {
     "h2": "Web HMI software that opens in any browser",
     "body": [
-      "Glass is web-based HMI software, so every screen is a URL. You build it from cards: gauges, numbers, trends, entity lists, write buttons, script and recipe buttons, alarm lists, cameras and a floor plan. Hand a screen to the roles that need it, or bind it to one physical display. A screen travels as a file, so you export it from one install and import it into the next. Browser-based HMI means no client to install and no download to a PLC for every change."
+      "Put a screen anywhere a browser runs, with no client license to buy. Glass is web-based HMI software, so every screen is a URL built from cards: gauges, numbers, trends, entity lists, write buttons, script and recipe buttons, alarm lists, cameras and a floor plan. Hand a screen to the roles that need it or bind it to one physical display, and move it between installs as a single file. Because it's browser-based, there's no client to install and no download to a PLC for every change."
     ],
     "cta": {
       "text": "Build your first Glass screen",
@@ -23,7 +23,7 @@ export const GLASS_SECTIONS = [
     }
   },
   {
-    "h2": "Mobile HMI from the same layout",
+    "h2": "Mobile screens from the same layout, with zero rework",
     "body": [
       "Nobody builds the phone version, because there is one layout. It folds from a panel PC down to the phone in your hand, so the mobile HMI is the panel screen, shrunk to fit. Bind a screen to a physical display and panel mode opens it full bleed, with bigger touch targets, and it keeps running with the uplink down. HotLoop Edge puts that edge HMI on a low-cost box next to the machine."
     ],
@@ -45,7 +45,7 @@ export const GLASS_SECTIONS = [
   {
     "h2": "Free to use, and in production today",
     "body": [
-      "Glass is free HMI software with no license keys. The source is public under the HotLoop Source License Agreement 1.0, home use is free, and business use through EmberNet is free too. HotLoop already runs <a href=\"https://fireballindustries.com/case-studies/end-of-line-test-network/\">live production lines</a>. Nineteen native drivers feed your screens, and Fireball Industries, HotLoop's commercial partner, provides support, SLAs and warranties."
+      "Skip the HMI license entirely. Glass has no license keys, its source is public under the HotLoop Source License Agreement 1.0, and home use and business use through EmberNet are both free. HotLoop already runs <a href=\"https://fireballindustries.com/case-studies/end-of-line-test-network/\">live production lines</a> with nineteen native drivers feeding the screens, and Fireball Industries, HotLoop's commercial partner, provides support, SLAs and warranties."
     ],
     "cta": {
       "text": "Read which license applies to you.",

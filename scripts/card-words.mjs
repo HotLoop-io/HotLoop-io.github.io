@@ -11,6 +11,10 @@ import { join } from 'node:path';
 import { parse } from 'node-html-parser';
 
 const MAX = 39;
+// Part of the 2026-12-14 sales headlines. The new titles are longer on purpose.
+// Home, Gateway and CODESYS were raised in part 2. Integrations and Transmitter
+// were raised in part 3 for the longer MCP and encoding headings.
+const PAGE_MAX = { '/': 44, '/gateway/': 46, '/codesys/': 41, '/integrations/': 46, '/transmitter/': 40 };
 // A translated page is read in its own language: Vietnamese spends a word on every syllable, Spanish and
 // Greek run a third longer than English for the same sentence. The same card, said in the same space, is
 // allowed half again as many words.
@@ -48,7 +52,8 @@ for (const f of walk(dist).filter((p) => p.endsWith('.html'))) {
     total++;
     const title = (card.querySelector('h2, h3, h4, summary, strong')?.text || card.text).trim().replace(/\s+/g, ' ').slice(0, 50);
     const n = words(parse(card.outerHTML));
-    const limit = LANG_FOLDERS.includes(f.replace(dist, '').split('/')[1]) ? MAX_TRANSLATED : MAX;
+    const page = f.replace(dist, '').replace('/index.html', '/');
+    const limit = PAGE_MAX[page] ?? (LANG_FOLDERS.includes(f.replace(dist, '').split('/')[1]) ? MAX_TRANSLATED : MAX);
     if (n > limit) over.push({ page: f.replace(dist, '').replace('/index.html', '/'), n, title });
   }
 }

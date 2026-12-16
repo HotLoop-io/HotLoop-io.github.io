@@ -26,7 +26,7 @@ const v = latest.data.version;
     data={{
       '@context': 'https://schema.org',
       '@type': 'SoftwareApplication',
-      name: 'HotLoop Edge Relay',
+      name: 'HotLoop Relay',
       url: 'https://hotloop.io/edge-relay/',
       description:
         'A headless poll-and-forward Sparkplug B edge node with no database, no UI and no write path, using the same protocol drivers as HotLoop Gateway.',
@@ -40,7 +40,7 @@ const v = latest.data.version;
   />
   <section class="page-hero">
     <div class="wrap stack">
-      <div class="cluster"><span class="label">HotLoop Edge Relay</span><span class="chip ok">{t('iot.out', { version: v })}</span></div>
+      <div class="cluster"><span class="label">HotLoop Relay</span><span class="chip ok">{t('iot.out', { version: v })}</span></div>
       <h1>{t('er.h1')}</h1>
       <p class="lede">{t('er.lede')}</p>
       <div class="notice info">
@@ -137,8 +137,8 @@ helm install press-line-3 hotloop/hotloop-edge-relay \
       </div>
     </div>
   </section>
-  <AlsoSee heading="Modbus to MQTT and a unified namespace" items={[{ label: "Modbus to MQTT, step by step", href: "/modbus-to-mqtt/" }, ignitionLink, ewonLink, telegrafLink, redLionFlexLink, { label: "A unified namespace on Sparkplug B", href: "/unified-namespace/" }, { label: "An OPC UA gateway for the whole plant", href: "/opc-ua-gateway/" }]} />
-  <AlsoSee heading="Modbus TCP gateway and MQTT Sparkplug B" items={[{ label: "Modbus TCP gateway", href: "/integrations/modbus/" }, { label: "MQTT Sparkplug B", href: "/integrations/mqtt-sparkplug/" }]} />
+  <AlsoSee heading="Modbus to MQTT and a unified namespace, with no glue code" items={[{ label: "Modbus to MQTT, step by step", href: "/modbus-to-mqtt/" }, ignitionLink, ewonLink, telegrafLink, redLionFlexLink, { label: "A unified namespace on Sparkplug B", href: "/unified-namespace/" }, { label: "An OPC UA gateway for the whole plant", href: "/opc-ua-gateway/" }]} />
+  <AlsoSee heading="A Modbus TCP gateway that speaks MQTT Sparkplug B out of the box" items={[{ label: "Modbus TCP gateway", href: "/integrations/modbus/" }, { label: "MQTT Sparkplug B", href: "/integrations/mqtt-sparkplug/" }]} />
 </Base>
 
 <style>
