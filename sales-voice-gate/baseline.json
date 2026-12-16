@@ -29,7 +29,7 @@
   },
   "emqx-alternative": {
     "Grade": 0,
-    "SentenceLength": 9
+    "SentenceLength": 10
   },
   "ewon-alternative": {
     "Grade": 0,
@@ -37,7 +37,7 @@
   },
   "factorytalk-alternative": {
     "Grade": 0,
-    "SentenceLength": 9
+    "SentenceLength": 10
   },
   "faq": {
     "Grade": 0,
@@ -60,16 +60,16 @@
     "SentenceLength": 19
   },
   "grafana-alternative": {
-    "Grade": 0,
-    "SentenceLength": 9
+    "Grade": 1,
+    "SentenceLength": 10
   },
   "highbyte-alternative": {
     "Grade": 0,
-    "SentenceLength": 12
+    "SentenceLength": 13
   },
   "hivemq-alternative": {
     "Grade": 0,
-    "SentenceLength": 10
+    "SentenceLength": 11
   },
   "home": {
     "Grade": 0,
@@ -164,8 +164,8 @@
     "SentenceLength": 68
   },
   "kepware-alternative": {
-    "Grade": 0,
-    "SentenceLength": 14
+    "Grade": 1,
+    "SentenceLength": 15
   },
   "labview-alternative": {
     "Grade": 0,
@@ -173,7 +173,7 @@
   },
   "litmus-edge-alternative": {
     "Grade": 0,
-    "SentenceLength": 9
+    "SentenceLength": 10
   },
   "modbus-tcp-port": {
     "Grade": 0,
@@ -189,15 +189,15 @@
   },
   "node-red-alternative": {
     "Grade": 0,
-    "SentenceLength": 14
+    "SentenceLength": 15
   },
   "opc-ua-gateway": {
     "Grade": 0,
     "SentenceLength": 14
   },
   "osisoft-pi-alternative": {
-    "Grade": 0,
-    "SentenceLength": 11
+    "Grade": 1,
+    "SentenceLength": 12
   },
   "products": {
     "Grade": 0,
@@ -205,7 +205,7 @@
   },
   "red-lion-alternative": {
     "Grade": 0,
-    "SentenceLength": 11
+    "SentenceLength": 12
   },
   "releases": {
     "Grade": 0,
@@ -245,7 +245,7 @@
   },
   "telegraf-alternative": {
     "Grade": 0,
-    "SentenceLength": 11
+    "SentenceLength": 12
   },
   "transmitter": {
     "Grade": 0,
@@ -261,10 +261,10 @@
   },
   "wincc-alternative": {
     "Grade": 0,
-    "SentenceLength": 13
+    "SentenceLength": 14
   },
   "wonderware-alternative": {
     "Grade": 0,
-    "SentenceLength": 15
+    "SentenceLength": 16
   }
 }
