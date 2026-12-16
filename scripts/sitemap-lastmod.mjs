@@ -268,7 +268,10 @@ if (existsSync(join(dist, 'sitemap.xml'))) copyFileSync(sitemapPath, join(dist, 
 const distinct = new Set(stamps.values());
 const future = [...stamps].filter(([, d]) => d > NOW);
 if (future.length) { console.error(`sitemap-lastmod: dates in the future: ${future.map(([u]) => u).join(', ')}`); process.exit(1); }
-if (urls.length > 4 && distinct.size === 1) {
+// One date on every URL is only a build date when no commit carries it. A single commit that edits every page (a
+// sitewide copy rewrite) gives every page that commit's real date, and that is history.
+const commitDates = new Set(Object.values(fileDates));
+if (urls.length > 4 && distinct.size === 1 && !commitDates.has([...distinct][0])) {
   console.error(`sitemap-lastmod: every one of ${urls.length} URLs got ${[...distinct][0]}. That is a build date in disguise, not history.`);
   process.exit(1);
 }
