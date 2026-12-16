@@ -2393,5 +2393,6 @@
   "mqb.s10.p": "Sagen Sie uns, was Ihre Maschinen sprechen und wohin die Daten sollen. Ein Ingenieur antwortet mit Ihrem Setup.",
   "mqb.cta3": "HotLoop IoT installieren",
   "x.131dd3d64a": "Alarme",
-  "x.5ccc420d85": "Sicheres Schreiben"
+  "x.5ccc420d85": "Sicheres Schreiben",
+  "x.e55198afd6": "Veröffentlichen Sie stattdessen von der Maschine? Das <a href=\"/relay/\">Relay</a> fragt die Anlage ab und leitet sie als Sparkplug B weiter."
 }

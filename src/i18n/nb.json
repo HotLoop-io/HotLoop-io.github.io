@@ -2393,5 +2393,6 @@
   "mqb.s10.p": "Fortell oss hva maskinene dine snakker og hvor dataene skal. En ingeniør svarer med oppsettet ditt.",
   "mqb.cta3": "Installer HotLoop IoT",
   "x.131dd3d64a": "Alarmer",
-  "x.5ccc420d85": "Trygge skrivinger"
+  "x.5ccc420d85": "Trygge skrivinger",
+  "x.e55198afd6": "Publiserer du heller fra maskinen? <a href=\"/relay/\">Relay</a> leser utstyret og videresender det som Sparkplug B."
 }

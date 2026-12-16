@@ -2393,5 +2393,6 @@
   "mqb.s10.p": "Hãy cho chúng tôi biết máy của bạn nói giao thức gì và dữ liệu cần đi đâu. Một kỹ sư sẽ trả lời bằng cấu hình của bạn.",
   "mqb.cta3": "Cài HotLoop IoT",
   "x.131dd3d64a": "Báo động",
-  "x.5ccc420d85": "Ghi an toàn"
+  "x.5ccc420d85": "Ghi an toàn",
+  "x.e55198afd6": "Hay bạn xuất bản từ máy? <a href=\"/relay/\">Relay</a> thăm dò thiết bị và chuyển tiếp dưới dạng Sparkplug B."
 }
