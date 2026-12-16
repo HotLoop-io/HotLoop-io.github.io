@@ -1,6 +1,7 @@
 ---
 import LanguageSwitcher from './LanguageSwitcher.astro';
 import { forPage } from '../i18n/page';
+import { FOOTER_ALT_LINKS } from '../data/competitor-links';
 const { t, rich, to } = forPage(Astro.url.pathname);
 const year = new Date().getFullYear();
 ---
@@ -18,12 +19,13 @@ const year = new Date().getFullYear();
     <nav aria-label={t('f.products')}>
       <h2>{t('f.products')}</h2>
       <a href={to('/products/')}>{t('f.lineup')}</a>
+      {FOOTER_ALT_LINKS.map((l) => <a href={l.href}>{l.label}</a>)}
       <a href={to('/features/')}>{t('fp.nav')}</a>
       <a href={to('/glass/')}>HotLoop Glass</a>
       <a href="/iot/">HotLoop IoT</a>
       <a href="/edge/">HotLoop Edge</a>
       <a href="/gateway/">HotLoop Gateway</a>
-      <a href="/edge-relay/">HotLoop Edge Relay</a>
+      <a href="/edge-relay/">HotLoop Relay</a>
       <a href={to('/mqtt-broker/')}>MQTT broker</a>
       <a href="/flow/">HotLoop Flow</a>
       <a href="/cascade/">HotLoop Cascade</a>
@@ -65,7 +67,7 @@ const year = new Date().getFullYear();
   <div class="wrap-wide langrow"><LanguageSwitcher variant="footer" /></div>
 
   <div class="wrap-wide bottom">
-    <p class="small standards">IEC 62443. SOC 2. ISO/IEC 27001. NIST CSF 2.0. NIST SP 800-82. NERC CIP. FIPS 203. FIPS 204. ISO 9001:2015. IEC 61850. ISO 22301.</p>
+    <p class="small standards">Built to the standards your auditor checks: IEC 62443, SOC 2, ISO/IEC 27001, NIST CSF 2.0, NIST SP 800-82, NERC CIP, FIPS 203, FIPS 204, ISO 9001:2015, IEC 61850 and ISO 22301. Ask for the mapping to your audit.</p>
     <p set:html={rich('f.licenseLine')} />
     <p class="small">&copy; {year} HotLoop LLC <span aria-hidden="true">&middot;</span> <button type="button" class="cookie-link" data-cookie-settings>{t('ck.settings')}</button></p>
   </div>

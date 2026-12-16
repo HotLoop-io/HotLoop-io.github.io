@@ -44,6 +44,7 @@ const rows = Array.from({ length: 10 }, (_, i) => ({ k: t(k(`r${i + 1}k`)), v: t
     <h2>{t(k('s2.h'))}</h2>
     <p>{t(k('s2.p1'))}</p>
     <p set:html={rich(k('s2.p2'))} />
+    <p><a href="/hivemq-alternative/">HiveMQ alternative</a></p>
     <h2>{t(k('s3.h'))}</h2>
     <p>{t(k('s3.p'))}</p>
     <h2>{t(k('s4.h'))}</h2>
@@ -55,13 +56,14 @@ const rows = Array.from({ length: 10 }, (_, i) => ({ k: t(k(`r${i + 1}k`)), v: t
     <h2>{t(k('s6.h'))}</h2>
     <p>{t(k('s6.p1'))}</p>
     <p set:html={rich(k('s6.p2'))} />
+    <p><a href="/highbyte-alternative/">HighByte alternative</a></p>
     <h2>{t(k('s7.h'))}</h2>
     <p set:html={rich(k('s7.p'))} />
     <h2>{t(k('s8.h'))}</h2>
     <table>
       <thead><tr><th>{t(k('th1'))}</th><th>{t(k('th2'))}</th></tr></thead>
       <tbody>
-        {rows.map((r) => <tr><td>{r.k}</td><td>{r.v}</td></tr>)}
+        {rows.map((r, i) => <tr><td>{r.k}</td><td>{r.v}{i === 7 && <> <a href="/emqx-alternative/">EMQX alternative</a></>}</td></tr>)}
       </tbody>
     </table>
     <h2>{t(k('s9.h'))}</h2>

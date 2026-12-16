@@ -6,6 +6,7 @@ import KeywordBlock from '../components/KeywordBlock.astro';
 import LoopInstrument from '../components/LoopInstrument.astro';
 import CardDetail from '../components/CardDetail.astro';
 import { TIERS, TIER_ORDER } from '../lib/tiers';
+import { HOME_ALT_LINKS } from '../data/competitor-links';
 import { LINES } from '../lib/family';
 import { forPage } from '../i18n/page';
 
@@ -36,6 +37,16 @@ const fl = newest('flow');
 const ca = newest('cascade');
 const nativeCount = protocols.filter((p) => p.data.verification !== 'gateway-mode').length;
 
+const HEADS: Record<string, string> = {
+  iot: 'HotLoop IoT: connect sensors without a gateway per brand',
+  edge: 'HotLoop Edge: an HMI that keeps running when the network drops',
+  gateway: 'HotLoop Gateway: replace Kepware without a per-tag license',
+  'edge-relay': 'HotLoop Relay: buffer every reading through a dead WAN',
+  flow: 'HotLoop Flow: run your Node-RED flows without the bog-down',
+  cascade: 'HotLoop Cascade: chain sites together without a cloud bill',
+  codesys: 'HotLoop for CODESYS: live data from your CODESYS PLC with zero glue code',
+  transmitter: 'HotLoop Transmitter: send plant data out without opening a port',
+};
 const fmt = (d: Date) =>
   d.toLocaleDateString(locale.tag, { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
 ---
@@ -51,7 +62,7 @@ const fmt = (d: Date) =>
         <span class="chip ok">{t('h.chip', { version: gwOut.data.version })}</span>
         <h1>{t('h.h1')}</h1>
         <p class="lede">{t('h.lede')}</p>
-        <p class="small standards">IEC 62443. SOC 2. ISO/IEC 27001. NIST CSF 2.0. NIST SP 800-82. NERC CIP. FIPS 203. FIPS 204. ISO 9001:2015. IEC 61850. ISO 22301.</p>
+        <p class="small standards">Built to the standards your auditor checks: IEC 62443, SOC 2, ISO/IEC 27001, NIST CSF 2.0, NIST SP 800-82, NERC CIP, FIPS 203, FIPS 204, ISO 9001:2015, IEC 61850 and ISO 22301. Ask for the mapping to your audit.</p>
         <ul class="gets">
           <li><strong>{t('h.b1h')}</strong> {t('h.b1p')}</li>
           <li><strong>{t('h.b2h')}</strong> {t('h.b2p')}</li>
@@ -159,7 +170,7 @@ const fmt = (d: Date) =>
             <div class="grid grid-4 lineup">
               {l.members.map((m) => (
                 <a class="card mini reveal" href={m.href}>
-                  <h3>{m.name.replace('HotLoop ', '')}</h3>
+                  <h3>{HEADS[m.id] ?? m.name.replace('HotLoop ', '')}</h3>
                   <p>{t(`m.${m.id}`)}</p>
                 </a>
               ))}
@@ -238,9 +249,9 @@ const fmt = (d: Date) =>
       </div>
     </div>
   </section>
-  <AlsoSee heading="LabVIEW alternatives and Node-RED alternatives" items={[{ label: "LabVIEW alternatives", href: "/labview-alternative/" }, { label: "Node-RED alternatives", href: "/node-red-alternative/" }]} />
+  <AlsoSee heading="LabVIEW alternatives and Node-RED alternatives" items={[{ label: "LabVIEW alternatives", href: "/labview-alternative/" }, { label: "Node-RED alternatives", href: "/node-red-alternative/" }, ...HOME_ALT_LINKS]} />
   <AlsoSee heading="ISA-18.2 alarm management software and a PLC historian, in one box" intro={[
-    'HotLoop is ISA-18.2 alarm management software and a PLC historian that run on any low-cost box next to a machine or across every site. You see what tripped, what cleared on its own, and what every tag did before it, all in one place. <a href="/gateway/">Meet the Gateway</a>.',
+    'When a line trips, you need to see what tripped, what cleared on its own and what every tag did before it, all in one place. HotLoop is ISA-18.2 alarm management software and a PLC historian that runs on any low-cost box next to a machine or across every site. <a href="/gateway/">Meet the Gateway</a>.',
   ]} items={[{ label: "MQTT historian and PLC historian software", href: "/gateway/" }, { label: "PLC historian software and industrial alarm management", href: "/gateway/#historian" }, { label: "A SCADA alternative that starts on a low-cost box", href: "/scada-alternative/" }, { label: "An OPC UA gateway and Kepware alternative", href: "/opc-ua-gateway/" }]} />
   <AlsoSee heading="HotLoop Glass: high performance HMI and web HMI for every device" items={[{ label: "The HotLoop Glass page: ISA-101 screens in the browser, on a phone, and on every device", href: "/glass/" }]} />
 </Base>

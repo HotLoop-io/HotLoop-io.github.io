@@ -6,12 +6,14 @@ import { STATUS, featureKey, type Feature } from '../lib/products';
 import { forPage } from '../i18n/page';
 import { lead } from '../lib/lead';
 import CardMore from './CardMore.astro';
+import headlineFile from '../data/feature-headlines.json';
+const headlines: Record<string, string> = headlineFile;
 
 interface Props { features: Feature[] }
 const { features } = Astro.props;
 const { locale, t, to } = forPage(Astro.url.pathname);
 // English reads the list in src/lib/products.ts; every other language reads the catalog entry for the same feature.
-const name = (f: Feature) => (locale.code === 'en' ? f.name : t(`${featureKey(f.name)}.n`));
+const name = (f: Feature) => (locale.code === 'en' ? (headlines[f.name] ?? f.name) : t(`${featureKey(f.name)}.n`));
 const note = (f: Feature) => (locale.code === 'en' ? f.note : t(`${featureKey(f.name)}.d`));
 ---
 

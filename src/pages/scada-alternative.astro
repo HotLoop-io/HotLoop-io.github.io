@@ -12,6 +12,9 @@ const extraFaq = [
   { q: 'Can it run more than one site?', a: 'Connect your Gateways, and one screen shows every site. Each site keeps its own data, so a lost network link never stops a plant.' },
 ];
 const extraMore = [{ label: 'Every integration and how far it has been proven', href: '/integrations/' }];
+const wonderware = `<p>InTouch and System Platform are on the <a href="/wonderware-alternative/">Wonderware alternative</a> page.</p>`;
+const ignitionEdge = `<p>The box at the machine is the <a href="/ignition-edge-alternative/">Ignition Edge alternative</a>.</p>`;
+const grafana = `<p>Operators who act from the screen start on the <a href="/grafana-alternative/">Grafana alternative</a>.</p>`;
 const table = `<h2>What your SCADA does today, and where HotLoop does it</h2>
   <table>
     <thead><tr><th>You need</th><th>In HotLoop</th></tr></thead>
@@ -24,9 +27,9 @@ const table = `<h2>What your SCADA does today, and where HotLoop does it</h2>
       <tr><td>Stop a bad write</td><td>Safe writes, which every screen, rule, script, and agent goes through.</td></tr>
     </tbody>
   </table>`;
-const fuxa = `<h2>A FUXA alternative with the drivers, the historian and the alarms built in</h2>
+const fuxa = `<h2>A FUXA alternative with drivers, historian and alarms built in</h2>
   <p>FUXA is a web-based SCADA and HMI project under the MIT license. If you want the screen in the same program as the PLC drivers, the historian, ISA-18.2 alarms and Safe writes, Glass sits on all of them. One layout folds from a panel PC down to a phone, and the high-performance view draws ISA-101-style grey pages that color only what is in alarm.</p>
   <p><a href="/edge/">See Glass on an Edge box next to a machine.</a></p>`;
 ---
 
-<AltI18n id="sc" extraFaq={extraFaq} extraMore={extraMore} extraAfter={{ 2: table, 8: fuxa }} />
+<AltI18n id="sc" extraFaq={extraFaq} extraMore={extraMore} extraAfter={{ 2: table + wonderware, 3: ignitionEdge, 5: grafana, 8: fuxa }} />

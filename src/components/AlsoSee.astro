@@ -2,7 +2,7 @@
 // A short block of links to the "alternative to" and how-to pages. The words are English in the view and come out
 // in the reader's language through the catalogs (tx), and an internal link follows the reader's language.
 import { forPage } from '../i18n/page';
-interface Props { id?: string; heading: string; items: { label: string; href: string }[]; intro?: string[] }
+interface Props { id?: string; heading: string; items: { label: string; href: string; plain?: boolean }[]; intro?: string[] }
 const { id, heading, items, intro = [] } = Astro.props;
 const { to, tx, txr } = forPage(Astro.url.pathname);
 ---
@@ -13,7 +13,7 @@ const { to, tx, txr } = forPage(Astro.url.pathname);
       <h2>{tx(heading)}</h2>
       {intro.map((p) => <p class="muted" set:html={txr(p)} />)}
       <ul>
-        {items.map((i) => <li><a href={i.href.startsWith('/') ? to(i.href) : i.href}>{tx(i.label)}</a></li>)}
+        {items.map((i) => <li><a href={i.href.startsWith('/') ? to(i.href) : i.href}>{i.plain ? i.label : tx(i.label)}</a></li>)}
       </ul>
     </div>
   </section>

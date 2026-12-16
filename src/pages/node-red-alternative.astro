@@ -12,6 +12,31 @@ const extraMore = [
   { label: 'Bring your Node-RED flows, the long form', href: 'https://docs.hotloop.io/flow/migrating-from-node-red/' },
   { label: 'FlowLab, the LabVIEW-class side of Flow', href: '/labview-alternative/' },
 ];
+const table = `<p><strong>Node-RED and HotLoop Flow, side by side.</strong></p>
+<p>See what Flow adds to the flows you already run.</p>
+<table>
+  <thead>
+    <tr><th scope="col">What you need</th><th scope="col">Node-RED</th><th scope="col">HotLoop Flow</th></tr>
+  </thead>
+  <tbody>
+    <tr><th scope="row">Run the flows you have</th><td>Node-RED flows.json</td><td>Flow reads the flat flows.json and runs it. All 62 of Node-RED's own example flows give what Node-RED gives</td></tr>
+    <tr><th scope="row">Hold a flood of messages</th><td>Left to your flow design</td><td>A bounded inbox with a policy per node, every message counted</td></tr>
+    <tr><th scope="row">Ride out a stopped database</th><td>Left to your flow design</td><td>Durable wires: messages wait on disk and go out when the next step returns</td></tr>
+    <tr><th scope="row">Know who changed line 3</th><td>Your own git process</td><td>Deploy records: who, when, why, byte for byte, with node-by-node diff and one-command rollback</td></tr>
+    <tr><th scope="row">See where a message went</th><td>Debug nodes</td><td>Click a message and the path lights up with timing and payload, then replay it or turn it into a test</td></tr>
+    <tr><th scope="row">Keep one heavy step from freezing the rest</th><td>One runtime shares the load</td><td>One thread per node</td></tr>
+    <tr><th scope="row">Talk to the plant</th><td>Install community nodes</td><td>Modbus TCP, OPC UA, S7, EtherNet/IP and Sparkplug B nodes built in</td></tr>
+    <tr><th scope="row">Draw the operator screen</th><td>Build it yourself with dashboard nodes</td><td>Glass cards arrive ready: gauges, trends, write buttons and alarm lists, with Safe writes on every write</td></tr>
+    <tr><th scope="row">Run a standby</th><td>Build it yourself</td><td>Warm standby with a fencing number, so two installs never write at once</td></tr>
+    <tr><th scope="row">Footprint</th><td>Node.js and your installed nodes</td><td>41.7 MB self-contained program, idles at about 16 MiB, first request in 0.05 seconds</td></tr>
+    <tr><th scope="row">Price</th><td>Free</td><td>Free to use. Businesses run it on EmberNet at no additional cost</td></tr>
+  </tbody>
+</table>
+<div class="cluster asks">
+  <a class="btn primary" href="https://signin.embernet.ai/oauth2/start?prompt=create">Start the free Pilot</a>
+  <a class="btn" href="/talk-to-an-engineer/">Talk to an engineer</a>
+</div>
+<p><strong>We ran Node-RED's own 62 recorded example flows through both runtimes, and Flow gives what Node-RED gives on all 62.</strong></p>`;
 ---
 
-<AltI18n id="nr" extraFaq={extraFaq} extraMore={extraMore} />
+<AltI18n id="nr" extraFaq={extraFaq} extraMore={extraMore} extraAfter={{ 2: table }} />

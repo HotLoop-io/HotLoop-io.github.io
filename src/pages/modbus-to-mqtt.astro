@@ -2,17 +2,17 @@
 import AltI18n from '../views/AltI18n.astro';
 
 const extraFaq = [
-  { q: 'How do I convert Modbus to MQTT?', a: 'Describe the device and its registers in one JSON file, start the HotLoop Edge Relay, and point it at your broker. It polls the device and publishes every reading as a Sparkplug B edge node. The step-by-step guide is in the HotLoop docs.' },
+  { q: 'How do I convert Modbus to MQTT?', a: 'Describe the device and its registers in one JSON file, start the HotLoop Relay, and point it at your broker. It polls the device and publishes every reading as a Sparkplug B edge node. The step-by-step guide is in the HotLoop docs.' },
   { q: 'Does it support Modbus RTU as well as Modbus TCP?', a: 'The Modbus driver covers both, with all four word orders (ABCD, CDAB, BADC, DCBA) and an option for the traditional 40001-style numbering.' },
   { q: 'Do I need my own MQTT broker?', a: 'HotLoop can run an <a href="/mqtt-broker/">MQTT broker</a> in the same process, on by default, so a small install has nothing extra to deploy. For many sites or heavy fan-out, point it at Mosquitto, EMQX, or another dedicated broker.' },
   { q: 'Can I do Modbus to MQTT in Node-RED style?', a: 'HotLoop Flow reads Node-RED flow files and has Modbus read and write nodes and MQTT 5 nodes, so a Modbus-to-MQTT flow is two nodes and a wire.' },
 ];
 const extraMore = [{ label: 'HotLoop Flow, if you would rather wire it', href: '/node-red-alternative/' }];
-const table = `<h2>Three ways to get Modbus onto MQTT</h2>
+const table = `<h2>Three ways to get Modbus onto MQTT, and which one saves you a box</h2>
   <table>
     <thead><tr><th>Path</th><th>Use it when</th></tr></thead>
     <tbody>
-      <tr><td><a href="/edge-relay/">Edge Relay</a></td><td>You want a headless box at the machine that polls and forwards as Sparkplug B, with no database and no screen. About 15 MB, for amd64, arm64, and arm/v7.</td></tr>
+      <tr><td><a href="/edge-relay/">Relay</a></td><td>You want a headless box at the machine that polls and forwards as Sparkplug B, with no database and no screen. About 15 MB, for amd64, arm64, and arm/v7. <a href="/ewon-alternative/">Ewon alternative</a>. <a href="/telegraf-alternative/">Telegraf alternative</a>. <a href="/red-lion-alternative/">Red Lion alternative</a>.</td></tr>
       <tr><td><a href="/gateway/">Gateway, Edge, or IoT</a></td><td>You want screens, alarms, and a historian beside the polling. The embedded MQTT broker listens on port 1883.</td></tr>
       <tr><td><a href="/flow/">Flow</a></td><td>You want to wire it yourself, with transforms between the register and the topic.</td></tr>
     </tbody>

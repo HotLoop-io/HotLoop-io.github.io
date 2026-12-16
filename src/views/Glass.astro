@@ -6,6 +6,7 @@ import JsonLd from '../components/JsonLd.astro';
 import KeywordBlock from '../components/KeywordBlock.astro';
 import { forPage } from '../i18n/page';
 import { GLASS_HERO, GLASS_SECTIONS, GLASS_FAQ, GLASS_LINKS } from '../lib/glass-seo';
+import { grafanaLink, wonderwareLink, factorytalkLink, winccLink } from '../data/competitor-links';
 
 const { locale, t, tx, to } = forPage(Astro.url.pathname);
 const url = `https://hotloop.io${to('/glass/')}`;
@@ -98,6 +99,7 @@ const FREE = 'https://docs.hotloop.io/iot/install/';
         <li><a href={to('/node-red-alternative/')}>{t('gl.l3')}</a></li>
         <li><a href={to('/features/#glass')}>{t('fp.nav')}</a></li>
         {GLASS_LINKS.map((l) => <li><a href={to(l.href)}>{tx(l.label)}</a></li>)}
+        {[grafanaLink, wonderwareLink, factorytalkLink, winccLink].map((l) => <li><a href={l.href}>{l.label}</a></li>)}
       </ul>
     </div>
   </section>

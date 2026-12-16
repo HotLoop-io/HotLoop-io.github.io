@@ -105,7 +105,7 @@
         },
         {
           "q": "How do I get Modbus to MQTT?",
-          "a": "HotLoop polls Modbus TCP and RTU devices and publishes them to an MQTT broker as plain topics or as Sparkplug B. The headless Edge Relay does the same job on a low-cost box next to the machine and queues readings to disk until the uplink returns."
+          "a": "HotLoop polls Modbus TCP and RTU devices and publishes them to an MQTT broker as plain topics or as Sparkplug B. The headless Relay does the same job on a low-cost box next to the machine and queues readings to disk until the uplink returns."
         },
         {
           "q": "Is HotLoop a PLC gateway for more than Modbus?",
@@ -130,7 +130,7 @@
           "href": "/modbus-to-mqtt/"
         },
         {
-          "label": "HotLoop Edge Relay, the headless Modbus to MQTT box",
+          "label": "HotLoop Relay, the headless Modbus to MQTT box",
           "href": "/edge-relay/"
         },
         {
@@ -165,7 +165,7 @@
         },
         {
           "h": "Modbus to MQTT in one step",
-          "p": "HotLoop reads Modbus TCP and RTU devices and publishes the values to your MQTT broker as plain topics or as Sparkplug B. It serves the same values on OPC UA. Put the headless Edge Relay on any low-cost box next to the machine: readings queue to disk when the uplink dies and replay when it returns. You keep the data, and you lose the glue code.",
+          "p": "Keep the data and lose the glue code. HotLoop reads Modbus TCP and RTU devices, publishes the values to your MQTT broker as plain topics or Sparkplug B, and serves the same values on OPC UA, while the headless Relay on a low-cost box at the machine queues readings to disk when the uplink dies and replays them when it returns.",
           "c": "Follow Modbus to MQTT step by step.",
           "href": "/modbus-to-mqtt/"
         },
@@ -213,7 +213,7 @@
       "h1": "MQTT Sparkplug B that shows a dropped node as a dropped node",
       "intro": [
         "A node that drops quietly looks the same as a node that is fine. HotLoop plays the MQTT Sparkplug B primary host the way the spec says, so a dropped node shows as dropped, with the history and the alarms right beside it. Free to use, no license keys.",
-        "Publishing from the machine instead? The <a href=\"/edge-relay/\">Edge Relay</a> polls equipment and forwards it as Sparkplug B."
+        "Publishing from the machine instead? The <a href=\"/edge-relay/\">Relay</a> polls equipment and forwards it as Sparkplug B."
       ],
       "faq": [
         {
@@ -226,11 +226,11 @@
         },
         {
           "q": "Is HotLoop unified namespace software?",
-          "a": "HotLoop gives you the parts of a unified namespace: the Edge Relay as the Sparkplug B edge node, an MQTT broker as the hub, and the Gateway as the primary host that keeps the history and the alarms."
+          "a": "HotLoop gives you the parts of a unified namespace: the Relay as the Sparkplug B edge node, an MQTT broker as the hub, and the Gateway as the primary host that keeps the history and the alarms."
         },
         {
           "q": "What is a Sparkplug B gateway?",
-          "a": "A Sparkplug B gateway moves plant data on and off an MQTT broker in the Sparkplug B format, with births, deaths and sequence numbers. HotLoop reads Sparkplug B as a primary host, and the Edge Relay publishes it from the machine."
+          "a": "A Sparkplug B gateway moves plant data on and off an MQTT broker in the Sparkplug B format, with births, deaths and sequence numbers. HotLoop reads Sparkplug B as a primary host, and the Relay publishes it from the machine."
         },
         {
           "q": "Does it keep message order?",
@@ -247,7 +247,7 @@
           "href": "/unified-namespace/"
         },
         {
-          "label": "HotLoop Edge Relay, a Sparkplug B edge node",
+          "label": "HotLoop Relay, a Sparkplug B edge node",
           "href": "/edge-relay/"
         },
         {
@@ -273,7 +273,7 @@
       ],
       "sections": [
         {
-          "h": "MQTT Sparkplug B primary host, done to the spec",
+          "h": "An MQTT Sparkplug B primary host done to the spec, so nothing reads stale",
           "p": "HotLoop does the things the specification asks for and most integrations skip. It publishes a retained STATE birth with a matching will, so edge nodes see the host drop instead of guessing from a timeout. It tracks every node's sequence and asks a node to re-announce itself when it skips or after the host reconnects. It matches each death to the right birth, so a stale death certificate from a previous session leaves the current session alive.",
           "c": "Start free and connect your first node.",
           "href": "https://docs.hotloop.io/iot/install/"
@@ -286,18 +286,18 @@
         },
         {
           "h": "Unified namespace software from parts that ship today",
-          "p": "A unified namespace is one place where every machine's data lands with a name and a state. HotLoop gives you the pieces: Edge Relays that publish from the machine, an MQTT broker as the hub, and a Gateway that acts as the Sparkplug primary host with the history and the alarms. Run the <a href=\"/mqtt-broker/\">embedded MQTT broker</a>, or point everything at Mosquitto, EMQX or any other broker. Install with Helm or Podman Quadlet.",
+          "p": "A unified namespace is one place where every machine's data lands with a name and a state. HotLoop gives you the pieces: Relays that publish from the machine, an MQTT broker as the hub, and a Gateway that acts as the Sparkplug primary host with the history and the alarms. Run the <a href=\"/mqtt-broker/\">embedded MQTT broker</a>, or point everything at Mosquitto, EMQX or any other broker. Install with Helm or Podman Quadlet.",
           "c": "Build your unified namespace, step by step.",
           "href": "/unified-namespace/"
         },
         {
           "h": "Plain MQTT and Sparkplug B in one driver",
-          "p": "The same driver reads plain MQTT topics and Sparkplug B metrics, so one place holds both. Publishing from the machine instead? The Edge Relay polls the equipment and forwards it as Sparkplug B. It queues readings to disk when the broker disappears and replays them in order, each marked historical, so the gap backfills itself.",
-          "c": "See the Edge Relay.",
+          "p": "The same driver reads plain MQTT topics and Sparkplug B metrics, so one place holds both. Publishing from the machine instead? The Relay polls the equipment and forwards it as Sparkplug B. It queues readings to disk when the broker disappears and replays them in order, each marked historical, so the gap backfills itself.",
+          "c": "See the Relay.",
           "href": "/edge-relay/"
         },
         {
-          "h": "MQTT Sparkplug B, ready for a unified namespace",
+          "h": "MQTT Sparkplug B, ready to feed a unified namespace on day one",
           "p": "Sparkplug B stays a pile of broker demos until a gateway owns the payload. HotLoop is the Sparkplug B gateway: it speaks MQTT Sparkplug B and writes it into one namespace you own.",
           "c": "Try HotLoop free.",
           "href": "https://docs.hotloop.io/iot/install/"
@@ -373,7 +373,7 @@
       ],
       "sections": [
         {
-          "h": "EtherNet/IP gateway software for the plant floor",
+          "h": "EtherNet/IP gateway software that reads every Allen-Bradley PLC on the floor",
           "p": "Bring EtherNet/IP tags into the same namespace as Modbus, OPC UA and MQTT.",
           "c": "Try HotLoop free.",
           "href": "https://docs.hotloop.io/iot/install/"
@@ -543,7 +543,7 @@
       "Counters report what the agent sent, and uptime is scaled to seconds for you. An object the agent does not have is a bad reading with the reason, and the others in the same request still read.",
       "Point HotLoop at a device and it asks what it needs, looks at the real device, and keeps the points you choose, with nothing armed."
     ],
-    "h1": "Get SNMP device data into HotLoop"
+    "h1": "Get SNMP device data into HotLoop and watch the network next to the machines"
   },
   {
     "id": "bacnet",
@@ -696,7 +696,7 @@
     ],
     "notVerifiedNote": "",
     "notVerifiedHeading": "",
-    "h1": "Get Shelly device data into HotLoop"
+    "h1": "Get Shelly device data into HotLoop with zero glue code"
   },
   {
     "id": "firmata",
@@ -720,7 +720,7 @@
     ],
     "notVerifiedNote": "",
     "notVerifiedHeading": "",
-    "h1": "Get Firmata device data into HotLoop"
+    "h1": "Get Firmata device data into HotLoop with zero glue code"
   },
   {
     "id": "serial-protocols",
@@ -754,7 +754,7 @@
     ],
     "notVerifiedNote": "",
     "notVerifiedHeading": "",
-    "h1": "Get text and serial device data into HotLoop"
+    "h1": "Get text and serial device data into HotLoop without a converter box"
   },
   {
     "id": "onvif",
@@ -779,7 +779,7 @@
     ],
     "notVerifiedNote": "",
     "notVerifiedHeading": "",
-    "h1": "Get ONVIF camera data into HotLoop"
+    "h1": "Get ONVIF camera feeds into HotLoop with zero glue code"
   },
   {
     "id": "unifi-protect",
@@ -852,7 +852,7 @@
   },
   {
     "id": "gateway-mode",
-    "name": "Everything else",
+    "name": "Everything else connects through MQTT or HTTP, with no driver to buy",
     "aka": [
       "PROFINET",
       "EtherCAT",
