@@ -1,6 +1,7 @@
 ---
 import LanguageSwitcher from './LanguageSwitcher.astro';
 import { forPage } from '../i18n/page';
+import { FOOTER_ALT_LINKS } from '../data/competitor-links';
 const { t, rich, to } = forPage(Astro.url.pathname);
 const year = new Date().getFullYear();
 ---
@@ -18,6 +19,7 @@ const year = new Date().getFullYear();
     <nav aria-label={t('f.products')}>
       <h2>{t('f.products')}</h2>
       <a href={to('/products/')}>{t('f.lineup')}</a>
+      {FOOTER_ALT_LINKS.map((l) => <a href={l.href}>{l.label}</a>)}
       <a href={to('/features/')}>{t('fp.nav')}</a>
       <a href={to('/glass/')}>HotLoop Glass</a>
       <a href="/iot/">HotLoop IoT</a>

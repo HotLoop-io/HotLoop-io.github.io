@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import AlsoSee from '../components/AlsoSee.astro';
+import { FOOTER_ALT_LINKS } from '../data/competitor-links';
 import { CURRENT, PRODUCTS, product, type ProductId } from '../lib/products';
 import { LINES } from '../lib/family';
 import { forPage } from '../i18n/page';
@@ -102,7 +103,7 @@ const yes = (b: boolean) => (b ? t('p.yes') : t('p.no'));
 
     <p class="muted flow" set:html={rich('p.roadmaps')} />
   </section>
-  <AlsoSee heading="LabVIEW alternatives, Node-RED alternatives and free-to-use SCADA" items={[{ label: "LabVIEW alternatives", href: "/labview-alternative/" }, { label: "Node-RED alternatives", href: "/node-red-alternative/" }, { label: "Free-to-use SCADA", href: "/scada-alternative/" }]} />
+  <AlsoSee heading="LabVIEW alternatives, Node-RED alternatives and free-to-use SCADA" items={[{ label: "LabVIEW alternatives", href: "/labview-alternative/" }, { label: "Node-RED alternatives", href: "/node-red-alternative/" }, { label: "Free-to-use SCADA", href: "/scada-alternative/" }, ...FOOTER_ALT_LINKS]} />
 </Base>
 
 <style>

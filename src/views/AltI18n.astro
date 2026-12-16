@@ -1,40 +1,56 @@
 ---
-// One layout for the pages that sell a search phrase (a Node-RED alternative, open source SCADA, Modbus to MQTT
+// One layout for the pages that sell a search phrase (a Node-RED alternative, a SCADA alternative, Modbus to MQTT
 // and the rest), in all fourteen languages. The words are in the catalogs under <id>.* and the places the buttons
 // and links go are in src/lib/alt.ts. The English page can add what only it carries (a table, more questions and
 // links) through the extra slot and the extraFaq and extraMore props, so a translated page never shows English copy.
+// A `copy` object renders the same layout from English source instead of the catalogs. The fourteen competitor
+// pages use it, and they stay off the translated routes until the locale plan is set.
 import Base from '../layouts/Base.astro';
 import JsonLd from '../components/JsonLd.astro';
 import { forPage } from '../i18n/page';
 import { DEFAULT } from '../i18n/locales';
 import { ALT, href as norm } from '../lib/alt';
+import type { AltCopy } from '../data/competitor-alts';
 
 interface Props {
-  id: string;
+  id?: string;
+  copy?: AltCopy;
   extraFaq?: { q: string; a: string }[];
   extraMore?: { label: string; href: string }[];
   // English only: markup that goes right after section n (1 is the first section).
   extraAfter?: Record<number, string>;
 }
-const { id, extraFaq = [], extraMore = [], extraAfter = {} } = Astro.props;
-const A = ALT[id];
+const { id, copy, extraFaq = [], extraMore = [], extraAfter = {} } = Astro.props;
+if (!copy && !id) throw new Error('AltI18n needs an id or a copy object');
 const { locale, t, rich, tx, to } = forPage(Astro.url.pathname);
 const en = locale === DEFAULT;
 // The historian anchor is on the English Gateway page only, so a translated page links to the Gateway page itself.
 const dest = (h: string) => (h.startsWith('http') ? h : en ? to(norm(h)) : to(norm(h)).replace('#historian', ''));
 const key = (k: string) => `${id}.${k}`;
 const plain = (s: string) => s.replace(/<[^>]+>/g, '');
-const url = `https://hotloop.io${to(A.path)}`;
-const faq = [
-  ...Array.from({ length: A.faq }, (_, i) => ({ q: t(key(`q${i + 1}`)), a: t(key(`a${i + 1}`)) })),
-  ...(en ? extraFaq : []),
-];
-const hasProof = (() => { try { t(key('proof')); return true; } catch { return false; } })();
-const secs = A.sections.map((c, i) => ({ h: t(key(`s${i + 1}.h`)), p: rich(key(`s${i + 1}.p`)), c: c ? t(key(`s${i + 1}.c`)) : null, href: c ? dest(c) : '' }));
-const more = [...A.links.map((l) => ({ label: t(key(l.k)), href: dest(l.href) })), ...(A.embernet ?? []).map((e) => ({ label: tx(e.label), href: e.href })), ...(en ? extraMore : [])];
+const A = copy ? null : ALT[id!];
+const url = `https://hotloop.io${to((copy ? copy.path : A!.path))}`;
+const faq = copy
+  ? copy.faqs
+  : [
+      ...Array.from({ length: A!.faq }, (_, i) => ({ q: t(key(`q${i + 1}`)), a: t(key(`a${i + 1}`)) })),
+      ...(en ? extraFaq : []),
+    ];
+const hasProof = copy ? Boolean(copy.proof) : (() => { try { t(key('proof')); return true; } catch { return false; } })();
+const proof = copy ? copy.proof : hasProof ? t(key('proof')) : '';
+const secs = copy ? [] : A!.sections.map((c, i) => ({ h: t(key(`s${i + 1}.h`)), p: rich(key(`s${i + 1}.p`)), c: c ? t(key(`s${i + 1}.c`)) : null, href: c ? dest(c) : '' }));
+const more = copy
+  ? copy.more.map((m) => ({ label: m.label, href: dest(m.href) }))
+  : [...A!.links.map((l) => ({ label: t(key(l.k)), href: dest(l.href) })), ...(A!.embernet ?? []).map((e) => ({ label: tx(e.label), href: e.href })), ...(en ? extraMore : [])];
+const title = copy ? copy.title : t(key('title'));
+const description = copy ? copy.description : t(key('desc'));
+const h1 = copy ? copy.h1 : t(key('h1'));
+const lede = copy ? copy.lede : t(key('lede'));
+const eyebrow = copy ? copy.eyebrow : t(key('eyebrow'));
+const heroCtas = copy ? copy.ctas.slice(0, 2) : null;
 ---
 
-<Base title={t(key('title'))} description={t(key('desc'))} ogAlt={t(key('h1'))}>
+<Base title={title} description={description} ogAlt={h1}>
   <JsonLd
     slot="head"
     data={[
@@ -48,25 +64,31 @@ const more = [...A.links.map((l) => ({ label: t(key(l.k)), href: dest(l.href) })
         '@type': 'BreadcrumbList',
         itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'HotLoop', item: 'https://hotloop.io/' },
-          { '@type': 'ListItem', position: 2, name: t(key('eyebrow')), item: url },
+          { '@type': 'ListItem', position: 2, name: eyebrow, item: url },
         ],
       },
     ]}
   />
   <section class="page-hero">
     <div class="wrap stack">
-      <span class="label">{t(key('eyebrow'))}</span>
-      <h1>{t(key('h1'))}</h1>
-      <p class="lede">{t(key('lede'))}</p>
-      {hasProof && <p class="proof"><strong>{t(key('proof'))}</strong></p>}
+      <span class="label">{eyebrow}</span>
+      <h1>{h1}</h1>
+      <p class="lede">{lede}</p>
+      {hasProof && <p class="proof"><strong>{proof}</strong></p>}
       <div class="cluster">
-        <a class="btn primary" href={A.cta}>{t(key('cta'))}</a>
-        <a class="btn" href={to('/products/')}>{t('alt.compare')}</a>
+        {heroCtas ? (
+          heroCtas.map((c) => <a class:list={['btn', { primary: c.primary }]} href={c.href}>{c.label}</a>)
+        ) : (
+          <>
+            <a class="btn primary" href={A!.cta}>{t(key('cta'))}</a>
+            <a class="btn" href={to('/products/')}>{t('alt.compare')}</a>
+          </>
+        )}
       </div>
     </div>
   </section>
   <article class="wrap body stack">
-    {secs.map((s, i) => (
+    {copy ? <Fragment set:html={copy.body} /> : secs.map((s, i) => (
       <>
         <h2>{s.h}</h2>
         <p set:html={s.p} />
@@ -82,6 +104,16 @@ const more = [...A.links.map((l) => ({ label: t(key(l.k)), href: dest(l.href) })
         <p set:html={f.a} />
       </details>
     ))}
+    {copy?.afterFaq && <Fragment set:html={copy.afterFaq} />}
+    {copy && (
+      <>
+        <div class="table-wrap" set:html={copy.table} />
+        {copy.closing && <p>{copy.closing}</p>}
+        <div class="cluster asks">
+          {copy.ctas.map((c) => <a class:list={['btn', { primary: c.primary }]} href={c.href}>{c.label}</a>)}
+        </div>
+      </>
+    )}
     <h2>{t('alt.more')}</h2>
     <ul class="more">
       {more.map((m) => <li><a href={m.href}>{m.label}</a></li>)}
@@ -99,6 +131,8 @@ const more = [...A.links.map((l) => ({ label: t(key(l.k)), href: dest(l.href) })
   .body { max-width: 860px; padding-bottom: var(--hl-s8); }
   .body :global(h2) { font-size: var(--hl-fs-xl); margin-top: var(--hl-s6); }
   .body :global(h3) { font-size: var(--hl-fs-lg); margin-top: var(--hl-s5); }
+  .body :global(ul) { display: grid; gap: var(--hl-s2); padding-inline-start: var(--hl-s4); }
+  .table-wrap { overflow-x: auto; }
   .body :global(table) { width: 100%; border-collapse: collapse; font-size: var(--hl-fs-sm); }
   .body :global(th), .body :global(td) { text-align: start; vertical-align: top; padding: var(--hl-s2) var(--hl-s3); border-bottom: 1px solid var(--hl-border); }
   .body :global(th) { font-size: var(--hl-fs-2xs); letter-spacing: var(--hl-ls-label); text-transform: uppercase; }
