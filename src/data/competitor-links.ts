@@ -7,7 +7,7 @@ const plain = (label: string, href: string): AltLink => ({ label, href, plain: t
 
 export const PILOT = 'https://signin.embernet.ai/oauth2/start?prompt=create';
 export const TALK = '/talk-to-an-engineer/';
-export const IOT = 'https://docs.hotloop.io/iot/install/';
+export const IOT = '/free-demo/';
 
 export const kepwareLink = plain('Kepware alternative', '/kepware-alternative/');
 export const ignitionLink = plain('Ignition Edge alternative', '/ignition-edge-alternative/');

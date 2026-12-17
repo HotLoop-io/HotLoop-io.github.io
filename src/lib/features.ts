@@ -298,16 +298,16 @@ export const SECTIONS: FeatureSection[] = [
 
 /** Where "Start free" goes for a group: the install page of the smallest product that carries the feature. */
 export const START: Record<string, string> = {
-  connect: 'https://docs.hotloop.io/iot/install/',
-  collect: 'https://docs.hotloop.io/iot/install/',
-  move: 'https://docs.hotloop.io/edge/install/',
-  automate: 'https://docs.hotloop.io/iot/install/',
-  show: 'https://docs.hotloop.io/iot/install/',
-  'act-safely': 'https://docs.hotloop.io/iot/install/',
-  run: 'https://docs.hotloop.io/iot/install/',
-  flow: 'https://docs.hotloop.io/flow/install/',
-  cascade: 'https://docs.hotloop.io/cascade/running/',
-  codesys: 'https://docs.hotloop.io/codesys/install/',
-  transmitter: 'https://docs.hotloop.io/transmitter/install/',
+  connect: '/free-demo/',
+  collect: '/free-demo/',
+  move: '/free-demo/',
+  automate: '/free-demo/',
+  show: '/free-demo/',
+  'act-safely': '/free-demo/',
+  run: '/free-demo/',
+  flow: '/free-demo/',
+  cascade: '/free-demo/',
+  codesys: '/free-demo/',
+  transmitter: '/free-demo/',
   spark: '/talk-to-an-engineer/',
 };

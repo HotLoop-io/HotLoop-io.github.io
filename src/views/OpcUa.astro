@@ -14,7 +14,7 @@ const eyebrow = "OPC UA gateway";
 const h1 = "An OPC UA gateway for the whole plant, and a Kepware alternative.";
 const lede = "HotLoop Gateway talks to your PLCs with nineteen native drivers, serves what it reads through an OPC UA server, keeps the history, raises ISA-18.2 alarms, and puts Safe writes in front of every command. Every driver says exactly what it was proven against.";
 const proof = "19 native drivers, each listed with what it was tested against. Free to use, no license keys.";
-const cta = { label: 'Install the Gateway', href: 'https://docs.hotloop.io/gateway/install/' };
+const cta = { label: 'Set up a free demo', href: '/free-demo/' };
 const faq = [
     { q: 'Is there an OPC UA to MQTT gateway that also keeps history?', a: 'Read devices with native drivers, publish to MQTT and Sparkplug B, serve OPC UA and keep the history, all from one Gateway binary, with the Relay as the headless MQTT side for a small box at the machine.' },
     { q: 'What are the Kepware alternatives for a plant that wants one binary?', a: 'HotLoop Gateway is one of the Kepware alternatives that adds the historian, the alarms, and Safe writes beside the drivers, and it has a free tier for home use. Business use goes through EmberNet, where it is free as well.' },
@@ -56,7 +56,7 @@ const blocks: ({ h: string } | { p: string } | { head: string[]; rows: string[][
   ] },
   { h: 'Small enough for one machine, big enough for the whole site' },
   { p: 'The same code runs from any low-cost box beside one machine to a Gateway that runs the whole site, with fleet management, multi-site roll-ups, and scheduled reports. It installs with Helm or Podman Quadlet and follows the stable release on its own.' },
-  { p: '<a href="https://docs.hotloop.io/iot/install/">Try HotLoop free on your OPC UA server.</a>' },
+  { p: '<a href="/free-demo/">Set up a free demo on your OPC UA server.</a>' },
 ];
 ---
 

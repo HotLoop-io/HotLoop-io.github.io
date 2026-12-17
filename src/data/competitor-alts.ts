@@ -31,7 +31,7 @@ const ctas = (extra: { label: string; href: string }[] = []): AltCta[] => [
 
 const withInstall = (): AltCta[] => [
   { label: 'Start the free Pilot', href: PILOT, primary: true },
-  { label: 'Install HotLoop IoT free', href: IOT },
+  { label: 'Set up a free demo free', href: IOT },
   { label: 'Talk to an engineer', href: TALK },
 ];
 
@@ -182,7 +182,7 @@ export const PAGES: AltCopy[] = [
       { q: 'Does HotLoop replace Grafana everywhere?', a: 'Operators work in Glass on the floor, and your analysts keep Grafana on the same databases.' },
       { q: 'Can Glass write to a PLC?', a: 'Yes, through Safe writes, which check permission and write an audit row before the value goes out.' },
     ],
-    closing: 'Install HotLoop IoT on any low-cost box tonight and build your first Glass screen in an afternoon.',
+    closing: 'Set up a free demo on any low-cost box tonight and build your first Glass screen in an afternoon.',
     table: `<table>
   <thead>
     <tr><th scope="col">What you need</th><th scope="col">Grafana</th><th scope="col">HotLoop</th></tr>
@@ -291,7 +291,7 @@ export const PAGES: AltCopy[] = [
       { q: 'Can HotLoop read my existing PLCs?', a: 'Yes, because it reads 19 protocols natively, your PLC programs stay exactly as they are.' },
       { q: 'What replaces the AVEVA Historian?', a: 'The Gateway\'s built-in historian, with writes to your own database.' },
     ],
-    closing: 'Install HotLoop IoT on a low-cost box, point it at one PLC and build the first Glass screen this afternoon.',
+    closing: 'Set up a free demo on a low-cost box, point it at one PLC and build the first Glass screen this afternoon.',
     table: `<table>
   <thead>
     <tr><th scope="col">What you need</th><th scope="col">AVEVA / Wonderware</th><th scope="col">HotLoop</th></tr>

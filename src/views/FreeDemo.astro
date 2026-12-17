@@ -1,0 +1,41 @@
+---
+// The one page every HotLoop call to action opens (Eric's sweep N1, 2026-12-16): HotLoop runs only on EmberNet,
+// so a free demo starts with a free EmberNet tier. The words are his, in every language the site serves.
+import Base from '../layouts/Base.astro';
+import { forPage } from '../i18n/page';
+
+const { t } = forPage(Astro.url.pathname);
+const SIGNUP = 'https://signin.embernet.ai/oauth2/start?prompt=create';
+const sections = ['a', 'b', 'c', 'd', 'e'];
+---
+
+<Base title={t('fd.title')} description={t('fd.desc')} ogAlt={t('fd.ogAlt')}>
+  <section class="page-hero">
+    <div class="wrap stack">
+      <h1>{t('fd.h1')}</h1>
+      <p class="lede">{t('fd.hero')}</p>
+      <p class="cluster"><a class="btn primary" href={SIGNUP}>{t('fd.btn')}</a></p>
+    </div>
+  </section>
+
+  {sections.map((s) => (
+    <section class="block">
+      <div class="wrap stack">
+        <h2>{t(`fd.h2${s}`)}</h2>
+        <p class="lede">{t(`fd.p${s}`)}</p>
+      </div>
+    </section>
+  ))}
+
+  <section class="block">
+    <div class="wrap stack">
+      <p class="lede">{t('fd.close')}</p>
+      <p class="cluster"><a class="btn primary" href={SIGNUP}>{t('fd.btn')}</a></p>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .page-hero { padding-block: clamp(var(--hl-s7), 7vw, var(--hl-s9)) var(--hl-s6); }
+  .stack > * + * { margin-top: var(--hl-s4); }
+</style>

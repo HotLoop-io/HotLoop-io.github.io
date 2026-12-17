@@ -10,7 +10,7 @@ import { grafanaLink, wonderwareLink, factorytalkLink, winccLink } from '../data
 
 const { locale, t, tx, to } = forPage(Astro.url.pathname);
 const url = `https://hotloop.io${to('/glass/')}`;
-const FREE = 'https://docs.hotloop.io/iot/install/';
+const FREE = '/free-demo/';
 ---
 
 <Base title={t('gl.title')} description={t('gl.desc')} ogAlt={t('gl.h1')}>

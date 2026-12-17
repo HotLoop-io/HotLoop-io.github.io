@@ -160,8 +160,8 @@
         {
           "h": "Addressing that follows your drawings",
           "p": "Write the register numbers straight from your drawings: one setting switches HotLoop to traditional 40001-style numbering, and the off-by-one bug disappears. Reads merge into blocks, so neighboring registers become one request and a busy serial line gets room to breathe. Writing a single bit of a holding register keeps the other fifteen bits intact.",
-          "c": "Start free and read your first register.",
-          "href": "https://docs.hotloop.io/iot/install/"
+          "c": "Set up a free demo and read your first register.",
+          "href": "/free-demo/"
         },
         {
           "h": "Modbus to MQTT in one step",
@@ -178,8 +178,8 @@
         {
           "h": "A Modbus TCP gateway without a license per connection",
           "p": "Hardware converters own this SERP. HotLoop is the software gateway that reads Modbus TCP and publishes the data you need, on any low-cost box next to a machine.",
-          "c": "Try HotLoop free.",
-          "href": "https://docs.hotloop.io/iot/install/"
+          "c": "Set up a free demo",
+          "href": "/free-demo/"
         }
       ]
     }
@@ -275,8 +275,8 @@
         {
           "h": "An MQTT Sparkplug B primary host done to the spec, so nothing reads stale",
           "p": "HotLoop does the things the specification asks for and most integrations skip. It publishes a retained STATE birth with a matching will, so edge nodes see the host drop instead of guessing from a timeout. It tracks every node's sequence and asks a node to re-announce itself when it skips or after the host reconnects. It matches each death to the right birth, so a stale death certificate from a previous session leaves the current session alive.",
-          "c": "Start free and connect your first node.",
-          "href": "https://docs.hotloop.io/iot/install/"
+          "c": "Set up a free demo",
+          "href": "/free-demo/"
         },
         {
           "h": "Message order kept, so a healthy node looks healthy",
@@ -299,8 +299,8 @@
         {
           "h": "MQTT Sparkplug B, ready to feed a unified namespace on day one",
           "p": "Sparkplug B stays a pile of broker demos until a gateway owns the payload. HotLoop is the Sparkplug B gateway: it speaks MQTT Sparkplug B and writes it into one namespace you own.",
-          "c": "Try HotLoop free.",
-          "href": "https://docs.hotloop.io/iot/install/"
+          "c": "Set up a free demo",
+          "href": "/free-demo/"
         }
       ]
     }
@@ -375,8 +375,8 @@
         {
           "h": "EtherNet/IP gateway software that reads every Allen-Bradley PLC on the floor",
           "p": "Bring EtherNet/IP tags into the same namespace as Modbus, OPC UA and MQTT.",
-          "c": "Try HotLoop free.",
-          "href": "https://docs.hotloop.io/iot/install/"
+          "c": "Set up a free demo",
+          "href": "/free-demo/"
         }
       ]
     },
@@ -666,8 +666,8 @@
         {
           "h": "OPC UA PubSub, next to your OPC UA gateway",
           "p": "Keep PubSub in the same stream as the rest of the plant.",
-          "c": "Try HotLoop free.",
-          "href": "https://docs.hotloop.io/iot/install/"
+          "c": "Set up a free demo",
+          "href": "/free-demo/"
         }
       ]
     },
