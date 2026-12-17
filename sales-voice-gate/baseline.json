@@ -24,6 +24,10 @@
     "SentenceLength": 35
   },
   "edge-relay": {
+    "Grade": 1,
+    "SentenceLength": 0
+  },
+  "relay": {
     "Grade": 0,
     "SentenceLength": 21
   },

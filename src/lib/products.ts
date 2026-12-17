@@ -13,7 +13,7 @@
 export type Status = 'released' | 'main' | 'building' | 'planned';
 
 // The one published version. Change it here when the next release ships.
-export const CURRENT = '4.29.0';
+export const CURRENT = '4.31.2';
 
 export const STATUS: Record<Status, { label: string; chip: 'ok' | 'info' | 'warn' | 'none' }> = {
   released: { label: 'Available now', chip: 'ok' },
@@ -86,13 +86,13 @@ export const PRODUCTS: Product[] = [
   {
     id: 'edge-relay',
     name: 'HotLoop Relay',
-    href: '/edge-relay/',
+    href: '/relay/',
     tagline: 'Reads your equipment and sends the data on, even through a dropped link.',
     summary:
       'Headless (no screen) and simple on purpose. It polls equipment with the same drivers, forwards everything upstream, and holds on to it when the uplink is down.',
     installable: true,
-    image: 'ghcr.io/hotloop-io/hotloop-edge-relay',
-    chart: 'hotloop-edge-relay',
+    image: 'ghcr.io/hotloop-io/hotloop-relay',
+    chart: 'hotloop-relay',
     databases: 'None. It holds readings until the uplink is back, and that is all',
     adds: 'Headless, no database',
   },

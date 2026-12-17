@@ -37,7 +37,8 @@ export const LINES = [
       core('iot', 'HotLoop IoT', '/iot/', 'Collect PLC data and automate one machine on a low-cost box.'),
       core('edge', 'HotLoop Edge', '/edge/', 'Everything in IoT, plus operator screens at the machine.'),
       core('gateway', 'HotLoop Gateway', '/gateway/', 'Everything, for the whole site.'),
-      core('edge-relay', 'HotLoop Relay', '/edge-relay/', 'Reads your equipment and sends the data on, even through a dropped link.'),
+      // The id stays edge-relay because the docs still live at docs.hotloop.io/edge-relay/.
+      core('edge-relay', 'HotLoop Relay', '/relay/', 'Reads your equipment and sends the data on, even through a dropped link.'),
     ],
   },
   {

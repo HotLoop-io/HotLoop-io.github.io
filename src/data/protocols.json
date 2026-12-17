@@ -131,7 +131,7 @@
         },
         {
           "label": "HotLoop Relay, the headless Modbus to MQTT box",
-          "href": "/edge-relay/"
+          "href": "/relay/"
         },
         {
           "label": "OPC UA gateway for the whole plant",
@@ -213,7 +213,7 @@
       "h1": "MQTT Sparkplug B that shows a dropped node as a dropped node",
       "intro": [
         "A node that drops quietly looks the same as a node that is fine. HotLoop plays the MQTT Sparkplug B primary host the way the spec says, so a dropped node shows as dropped, with the history and the alarms right beside it. Free to use, no license keys.",
-        "Publishing from the machine instead? The <a href=\"/edge-relay/\">Relay</a> polls equipment and forwards it as Sparkplug B."
+        "Publishing from the machine instead? The <a href=\"/relay/\">Relay</a> polls equipment and forwards it as Sparkplug B."
       ],
       "faq": [
         {
@@ -248,7 +248,7 @@
         },
         {
           "label": "HotLoop Relay, a Sparkplug B edge node",
-          "href": "/edge-relay/"
+          "href": "/relay/"
         },
         {
           "label": "Modbus to MQTT gateway",
@@ -294,7 +294,7 @@
           "h": "Plain MQTT and Sparkplug B in one driver",
           "p": "The same driver reads plain MQTT topics and Sparkplug B metrics, so one place holds both. Publishing from the machine instead? The Relay polls the equipment and forwards it as Sparkplug B. It queues readings to disk when the broker disappears and replays them in order, each marked historical, so the gap backfills itself.",
           "c": "See the Relay.",
-          "href": "/edge-relay/"
+          "href": "/relay/"
         },
         {
           "h": "MQTT Sparkplug B, ready to feed a unified namespace on day one",
