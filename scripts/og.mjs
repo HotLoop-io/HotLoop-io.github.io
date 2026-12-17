@@ -136,7 +136,7 @@ const pages = [
   ['iot', 'HotLoop IoT', `The automation base for the plant floor, built in Go. ${CURRENT} is out.`, 'Product'],
   ['edge', 'HotLoop Edge', 'IoT plus the machine layer: store-and-forward that survives a dead WAN, and an OPC UA server.', 'Product'],
   ['gateway', 'HotLoop Gateway', 'An industrial gateway with nineteen native protocols, ISA-18.2 alarms, and Safe writes.', 'Product'],
-  ['edge-relay', 'HotLoop Relay', 'Poll, forward over Sparkplug B, survive the uplink dying. No database, no UI.', 'Product'],
+  ['relay', 'HotLoop Relay', 'Poll, forward over Sparkplug B, survive the uplink dying. No database, no UI.', 'Product'],
   ['unifi', 'UniFi in HotLoop', 'Read-only Network driver, screens and events are out. Writes, Protect, Access and PDUs come next.', 'Integration'],
   ['flow', 'HotLoop Flow', 'Your Node-RED flows on a runtime built for the plant floor. Free for home use.', 'Product'],
   ['cascade', 'HotLoop Cascade', `The plant talking to everything else, with every step checkpointed. Released, ${CASCADE}: a new editor, SAML, LDAP, SCIM, and roles.`, 'Product'],

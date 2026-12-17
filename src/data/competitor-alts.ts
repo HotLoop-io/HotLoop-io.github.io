@@ -147,7 +147,7 @@ export const PAGES: AltCopy[] = [
     ctas: withInstall(),
     more: [
       { label: 'HotLoop Edge', href: '/edge/' },
-      { label: 'Relay', href: '/edge-relay/' },
+      { label: 'Relay', href: '/relay/' },
       { label: 'SCADA alternative page', href: '/scada-alternative/' },
     ],
   },
@@ -250,9 +250,9 @@ export const PAGES: AltCopy[] = [
     <tr><th scope="row">Price of the software</th><td>Hardware plus a cloud plan</td><td>Free to use. Businesses run it on EmberNet at no additional cost</td></tr>
   </tbody>
 </table>`,
-    ctas: ctas([{ label: 'Size the 15 MB relay for your next cabinet', href: '/edge-relay/' }]),
+    ctas: ctas([{ label: 'Size the 15 MB relay for your next cabinet', href: '/relay/' }]),
     more: [
-      { label: 'Relay', href: '/edge-relay/' },
+      { label: 'Relay', href: '/relay/' },
       { label: 'Modbus to MQTT', href: '/modbus-to-mqtt/' },
     ],
   },
@@ -470,10 +470,10 @@ export const PAGES: AltCopy[] = [
     <tr><th scope="row">License and price</th><td>MIT license, free</td><td>HotLoop Source License Agreement 1.0, source included, free to use</td></tr>
   </tbody>
 </table>`,
-    ctas: ctas([{ label: 'Size the 15 MB relay for your next cabinet', href: '/edge-relay/' }]),
+    ctas: ctas([{ label: 'Size the 15 MB relay for your next cabinet', href: '/relay/' }]),
     more: [
       { label: 'Node-RED alternatives', href: '/node-red-alternative/' },
-      { label: 'Relay', href: '/edge-relay/' },
+      { label: 'Relay', href: '/relay/' },
     ],
   },
   {
@@ -813,9 +813,9 @@ export const PAGES: AltCopy[] = [
     <tr><th scope="row">Price</th><td>Hardware purchase</td><td>Free to use. Businesses run it on EmberNet at no additional cost</td></tr>
   </tbody>
 </table>`,
-    ctas: ctas([{ label: 'Size the 15 MB relay for your next cabinet', href: '/edge-relay/' }]),
+    ctas: ctas([{ label: 'Size the 15 MB relay for your next cabinet', href: '/relay/' }]),
     more: [
-      { label: 'Relay', href: '/edge-relay/' },
+      { label: 'Relay', href: '/relay/' },
       { label: 'HotLoop Edge', href: '/edge/' },
     ],
   },

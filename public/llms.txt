@@ -8,7 +8,7 @@
 - [HotLoop IoT](https://hotloop.io/iot/): reads the PLC, keeps the history and raises alarms on any low-cost box.
 - [HotLoop Edge](https://hotloop.io/edge/): Everything in IoT, plus operator screens at the machine, with store-and-forward that survives a dead WAN and an OPC UA server for your SCADA.
 - [HotLoop Gateway](https://hotloop.io/gateway/): PLC historian and MQTT historian in one box, with ISA-18.2 alarm management and nineteen native drivers.
-- [HotLoop Relay](https://hotloop.io/edge-relay/): polls equipment and forwards it over Sparkplug B, buffering to disk when the uplink is down.
+- [HotLoop Relay](https://hotloop.io/relay/): polls equipment and forwards it over Sparkplug B, buffering to disk when the uplink is down.
 - [HotLoop Glass](https://hotloop.io/glass/): high performance HMI and web HMI software in a browser, on a panel, a wall and a phone.
 - [HotLoop Flow](https://hotloop.io/flow/): a Node-RED alternative in Go that runs your flows, with a ceiling on every queue.
 - [HotLoop Cascade](https://hotloop.io/cascade/): workflows that survive a reboot, started by an alarm, a webhook, a schedule or MQTT.
@@ -28,13 +28,13 @@
 - [Kepware alternative](https://hotloop.io/kepware-alternative/): one OPC UA gateway, 19 native drivers, history and alarms.
 - [Ignition Edge alternative](https://hotloop.io/ignition-edge-alternative/): screens, history and Sparkplug B store and forward at the machine.
 - [Grafana alternative](https://hotloop.io/grafana-alternative/): HotLoop Glass screens operators can act on.
-- [Ewon alternative](https://hotloop.io/ewon-alternative/): Edge Relay for remote cabinets, with a disk queue.
+- [Ewon alternative](https://hotloop.io/ewon-alternative/): HotLoop Relay for remote cabinets, with a disk queue.
 - [Wonderware alternative](https://hotloop.io/wonderware-alternative/): browser HMI and a Gateway historian.
 - [PI System alternative](https://hotloop.io/osisoft-pi-alternative/): a plant historian that keeps every reading with its quality.
-- [HighByte alternative](https://hotloop.io/highbyte-alternative/): a unified namespace from Edge Relay, broker and Gateway.
+- [HighByte alternative](https://hotloop.io/highbyte-alternative/): a unified namespace from HotLoop Relay, broker and Gateway.
 - [Telegraf alternative](https://hotloop.io/telegraf-alternative/): PLC collection with quality and a disk queue.
 - [HiveMQ alternative](https://hotloop.io/hivemq-alternative/): an MQTT broker built into the program that reads your PLCs.
-- [EMQX alternative](https://hotloop.io/emqx-alternative/): broker, drivers, Edge Relay and alarms in one program.
+- [EMQX alternative](https://hotloop.io/emqx-alternative/): broker, drivers, HotLoop Relay and alarms in one program.
 - [FactoryTalk alternative](https://hotloop.io/factorytalk-alternative/): Allen-Bradley screens in any browser.
 - [WinCC alternative](https://hotloop.io/wincc-alternative/): browser HMI for S7 PLCs.
 - [Litmus Edge alternative](https://hotloop.io/litmus-edge-alternative/): drivers, broker and historian on one box.
