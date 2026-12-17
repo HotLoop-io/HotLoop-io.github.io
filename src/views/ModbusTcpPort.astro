@@ -14,7 +14,7 @@ const eyebrow = "Modbus TCP port";
 const h1 = "Modbus TCP port 502: read every device the first time";
 const lede = "Your meter answers on port 502 and the number is still wrong. This guide gets the port, the unit ID and the word order right. Then HotLoop publishes every value to MQTT.";
 const proof = "";
-const cta = { label: 'Install HotLoop', href: 'https://docs.hotloop.io/iot/install/' };
+const cta = { label: 'Set up a free demo', href: '/free-demo/' };
 const GUIDE = 'https://docs.hotloop.io/guides/modbus-to-mqtt/';
 const faq = [
   { q: 'Can I change the Modbus TCP port?', a: 'Yes. Many devices accept another port, and HotLoop connects to any port you set.' },
@@ -31,7 +31,7 @@ type Btn = { btn: string; href: string };
 const blocks: ({ h: string } | { p: string } | Btn | { head: string[]; rows: string[][] })[] = [
   { h: 'Modbus TCP port 502 in five lines' },
   { p: '<ol><li>Modbus TCP listens on TCP port 502.</li><li>The client opens the connection. The device answers.</li><li>Each request carries a unit ID. Gateways use it to reach serial devices behind them.</li><li>Registers hold 16-bit words. A 32-bit value takes two words.</li><li>Word order varies by vendor, so test all four orders on a known value.</li></ol>' },
-  { btn: 'Install HotLoop', href: 'https://docs.hotloop.io/iot/install/' },
+  { btn: 'Set up a free demo', href: '/free-demo/' },
   { h: 'When the port is open and the value is wrong' },
   { p: 'Most bad readings come from three mistakes: a register number off by one, a unit ID pointing at the wrong device, or swapped word order. HotLoop shows all four word orders side by side, so you pick the right one in seconds.' },
   { btn: 'Read the Modbus guide', href: GUIDE },
@@ -40,7 +40,7 @@ const blocks: ({ h: string } | { p: string } | Btn | { head: string[]; rows: str
   { btn: 'Start the free EmberNet Pilot', href: 'https://signin.embernet.ai/oauth2/start?prompt=create' },
   { h: 'From Modbus TCP to MQTT in one step' },
   { p: 'HotLoop polls Modbus TCP or RTU and publishes Sparkplug B to your plant broker. A disk buffer holds readings when the link drops. HotLoop is distributed professionally only on EmberNet, at no additional cost.' },
-  { btn: 'Install HotLoop', href: 'https://docs.hotloop.io/iot/install/' },
+  { btn: 'Set up a free demo', href: '/free-demo/' },
   { head: ['Setting', 'Value'], rows: [
     ['Port', 'TCP 502'],
     ['Unit ID', '1 to 247; 255 or 0 for direct devices'],

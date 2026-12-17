@@ -9,7 +9,7 @@ export const GLASS_SECTIONS = [
     ],
     "cta": {
       "text": "Build your first Glass screen",
-      "href": "https://docs.hotloop.io/iot/install/"
+      "href": "/free-demo/"
     }
   },
   {
@@ -19,7 +19,7 @@ export const GLASS_SECTIONS = [
     ],
     "cta": {
       "text": "Build your first Glass screen",
-      "href": "https://docs.hotloop.io/iot/install/"
+      "href": "/free-demo/"
     }
   },
   {
