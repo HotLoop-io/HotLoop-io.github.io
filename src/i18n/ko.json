@@ -269,7 +269,7 @@
   "edge.nwBody": "새 컨트롤러가 늘 그렇듯, 시운전 때 이미 알고 있는 값을 하나 확인하세요. 각 드라이버의 테스트는 <a href=\"/integrations/\">연동 페이지</a>에 있습니다.",
   "edge.licP": "Edge는 나머지 제품군과 마찬가지로 HotLoop Source License Agreement 1.0을 따릅니다. 무료로 사용할 수 있고, 코드를 한 줄도 빠짐없이 읽을 수 있습니다. 가정 사용은 무료입니다. 업무용 사용은 <a href=\"/license/#business\">EmberNet</a>에서 추가 비용 없이 운영됩니다. Edge는 어떤 것의 유료 등급도 아닙니다. 속할 유료 등급 자체가 없기 때문입니다.",
   "er.title": "HotLoop Relay: Sparkplug B 엣지 노드",
-  "er.desc": "HotLoop Relay는 설비를 읽어 Sparkplug B로 전달하며, 데이터베이스와 UI가 없고, 업링크가 끊기면 디스크에 버퍼링합니다.",
+  "er.desc": "HotLoop Relay는 설비를 읽어 Sparkplug B로 전달하며, 데이터베이스와 UI가 없고, 업링크가 끊기면 디스크에 버퍼링합니다. EmberNet",
   "er.ogAlt": "HotLoop Relay, 화면 없는 Sparkplug B 엣지 노드.",
   "er.h1": "링크가 끊겨도 원격 캐비닛의 PLC 데이터를 보냅니다.",
   "er.lede": "화면이 있는 어떤 곳에서도 5km 떨어진 캐비닛에 PLC가 있고, 캐비닛에 서버를 두지 않고도 그 값을 상위로 보내고 싶으신가요? Relay가 답입니다. 저가형 박스나 소형 산업용 PC에서 동작하는 화면 없는 장비로, Gateway와 같은 드라이버로 설비를 읽고, 모든 값을 Sparkplug B(산업 데이터용 MQTT 표준)로 전달하며, 업링크가 사라지면 값을 보관합니다. 데이터베이스도, UI도, 로그인도 없고 설비에 쓸 방법도 없습니다. 그것이 장점입니다. 클릭할 것이 없는 장비는 잘못 클릭할 수 없습니다.",

@@ -269,7 +269,7 @@
   "edge.nwBody": "和任何新控制器一样，调试时请确认一个您已知的值。每个驱动的测试见<a href=\"/integrations/\">集成页面</a>。",
   "edge.licP": "Edge 和产品阵容的其余部分一样适用 HotLoop Source License Agreement 1.0。它可以免费使用，你可以读到它代码的每一行。家庭使用免费。商业使用通过 <a href=\"/license/#business\">EmberNet</a> 运行，无额外费用。Edge 不是任何东西的付费档，因为根本没有付费档可以让它成为其中一档。",
   "er.title": "HotLoop Relay：Sparkplug B 边缘节点",
-  "er.desc": "HotLoop Relay 轮询设备并通过 Sparkplug B 转发，没有数据库和界面，上行链路断开时缓存到磁盘。",
+  "er.desc": "HotLoop Relay 轮询设备并通过 Sparkplug B 转发，没有数据库和界面，上行链路断开时缓存到磁盘。 EmberNet",
   "er.ogAlt": "HotLoop Relay，没有界面的 Sparkplug B 边缘节点。",
   "er.h1": "即使链路中断，也能从远端机柜发送 PLC 数据。",
   "er.lede": "您有一台 PLC 放在柜子里，离任何带屏幕的东西都有五公里，您想把它的数字送到上层，又不想在柜子里放服务器。Relay 就是答案：一台没有界面的设备，适用于 低成本盒子 或小型工控机，用和 Gateway 相同的驱动轮询设备，通过 Sparkplug B（工业数据的 MQTT 标准）转发每一次读数，并在上行链路消失时把它们存住。没有数据库，没有界面，没有登录，也没有向机器写入的途径。这正是它的特点：一台没有任何可点之处的设备，不可能被点错。",

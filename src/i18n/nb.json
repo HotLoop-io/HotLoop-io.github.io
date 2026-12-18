@@ -269,7 +269,7 @@
   "edge.nwBody": "Som med enhver ny kontroller bør du bekrefte en verdi du allerede kjenner under igangkjøringen. Testene for hver driver står på <a href=\"/integrations/\">integrasjonssiden</a>.",
   "edge.licP": "Edge følger HotLoop Source License Agreement 1.0, som resten av produktserien. Den er gratis å bruke, og du kan lese hver linje av koden. Hjemmebruk er gratis. Forretningsbruk går gjennom <a href=\"/license/#business\">EmberNet</a>, uten ekstra kostnad. Edge er ikke et betalt nivå av noe, for det finnes ikke noe betalt nivå det kunne vært ett av.",
   "er.title": "HotLoop Relay: en Sparkplug B-kantnode",
-  "er.desc": "HotLoop Relay leser utstyr og videresender det over Sparkplug B, uten database og uten grensesnitt, og bufrer til disk når linken er nede.",
+  "er.desc": "HotLoop Relay leser utstyr og videresender det over Sparkplug B, uten database og uten grensesnitt, og bufrer til disk når linken er nede. EmberNet",
   "er.ogAlt": "HotLoop Relay, en Sparkplug B-kantnode uten skjerm.",
   "er.h1": "Send PLS-data fra fjerntliggende skap, selv når forbindelsen faller ut.",
   "er.lede": "Du har en PLS i et skap fem kilometer fra alt som har en skjerm, og du vil ha tallene oppover uten å sette en server i skapet. Relay er svaret: en boks uten skjerm for en rimelig boks eller en liten industri-PC som leser utstyret med de samme driverne som Gateway, videresender hver avlesning over Sparkplug B (MQTT-standarden for industridata) og holder på dem når linken forsvinner. Ingen database, ingen grensesnitt, ingen innlogging og ingen måte å skrive til en maskin på. Det er poenget: en boks uten noe å klikke på kan ikke klikkes feil på.",
