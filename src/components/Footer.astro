@@ -68,12 +68,25 @@ const year = new Date().getFullYear();
 
   <div class="wrap-wide bottom">
     <p class="small standards">Built to the standards your auditor checks: IEC 62443, SOC 2, ISO/IEC 27001, NIST CSF 2.0, NIST SP 800-82, NERC CIP, FIPS 203, FIPS 204, ISO 9001:2015, IEC 61850 and ISO 22301. Ask for the mapping to your audit.</p>
+    <a class="powered" href="https://embernet.ai" aria-label="Powered by EmberNet">
+      <img class="pw-light" src="/powered-by/horizontal-light.png" alt="Powered by EmberNet" width="1359" height="246" loading="lazy" decoding="async" />
+      <img class="pw-dark" src="/powered-by/horizontal-dark.png" alt="" width="1359" height="246" loading="lazy" decoding="async" />
+    </a>
     <p set:html={rich('f.licenseLine')} />
     <p class="small">&copy; {year} HotLoop LLC <span aria-hidden="true">&middot;</span> <button type="button" class="cookie-link" data-cookie-settings>{t('ck.settings')}</button></p>
   </div>
 </footer>
 
 <style>
+  .powered { display: inline-block; margin-bottom: var(--hl-s3); }
+  .powered img { display: block; height: 36px; width: auto; }
+  .powered .pw-dark { display: none; }
+  @media (prefers-color-scheme: dark) {
+    :global(:root:not([data-theme="light"])) .powered .pw-light { display: none; }
+    :global(:root:not([data-theme="light"])) .powered .pw-dark { display: block; }
+  }
+  :global(:root[data-theme="dark"]) .powered .pw-light { display: none; }
+  :global(:root[data-theme="dark"]) .powered .pw-dark { display: block; }
   footer.site { border-top: 1px solid var(--hl-border); background: var(--hl-sunken); margin-top: var(--hl-s9); }
   .top { display: grid; grid-template-columns: 1.6fr repeat(3, 1fr); gap: var(--hl-s7); padding-block: var(--hl-s8) var(--hl-s7); }
   .brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: var(--hl-ink); margin-bottom: var(--hl-s3); }
