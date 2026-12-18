@@ -269,7 +269,7 @@
   "edge.nwBody": "新しいコントローラーと同様に、試運転では既に知っている値を 1 つ確認してください。各ドライバーのテストは<a href=\"/integrations/\">連携のページ</a>にあります。",
   "edge.licP": "Edge はほかのラインアップと同じく HotLoop Source License Agreement 1.0 のもとにあります。無料で使え、コードを 1 行残らず読めます。家庭での利用は無料です。業務利用は <a href=\"/license/#business\">EmberNet</a> 上で、追加費用なしで行えます。Edge は何かの有料等級ではありません。属すべき有料等級が存在しないからです。",
   "er.title": "HotLoop Relay:Sparkplug B エッジノード",
-  "er.desc": "HotLoop Relay は設備を読み取って Sparkplug B で転送します。データベースも UI もなく、上位との接続が切れたらディスクにバッファします。",
+  "er.desc": "HotLoop Relay は設備を読み取って Sparkplug B で転送します。データベースも UI もなく、上位との接続が切れたらディスクにバッファします。 EmberNet",
   "er.ogAlt": "HotLoop Relay。画面のない Sparkplug B エッジノード。",
   "er.h1": "リンクが切れても、離れた盤の PLC データを送れます。",
   "er.lede": "画面のあるものから 5 km 離れた盤の中に PLC があり、盤にサーバーを置かずにその数値を上位へ送りたい。Relay はその答えです。低価格のボックス や小型の産業用 PC で動く画面のない機器で、Gateway と同じドライバーで設備を読み取り、すべての値を Sparkplug B(産業データのための MQTT 規格)で転送し、上位との接続が消えたら値を保持します。データベースも UI もログインもなく、機械へ書き込む手段もありません。それが特長です。クリックするものがない機器は、間違ってクリックされることがありません。",

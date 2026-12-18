@@ -269,7 +269,7 @@
   "edge.nwBody": "Như với mọi bộ điều khiển mới, hãy xác nhận một giá trị bạn đã biết khi nghiệm thu. Các bài kiểm thử của từng trình điều khiển nằm ở <a href=\"/integrations/\">trang tích hợp</a>.",
   "edge.licP": "Edge theo HotLoop Source License Agreement 1.0, như phần còn lại của dòng sản phẩm. Nó dùng miễn phí, và bạn có thể đọc từng dòng mã của nó. Dùng tại nhà là miễn phí. Việc dùng cho doanh nghiệp chạy trên <a href=\"/license/#business\">EmberNet</a>, không tốn thêm chi phí. Edge không phải hạng trả phí của bất cứ thứ gì, vì không có hạng trả phí nào để làm một phần của nó.",
   "er.title": "HotLoop Relay: một nút biên Sparkplug B",
-  "er.desc": "HotLoop Relay đọc thiết bị và chuyển tiếp qua Sparkplug B, không có cơ sở dữ liệu và không có giao diện, và đệm xuống đĩa khi đường lên mất.",
+  "er.desc": "HotLoop Relay đọc thiết bị và chuyển tiếp qua Sparkplug B, không có cơ sở dữ liệu và không có giao diện, và đệm xuống đĩa khi đường lên mất. EmberNet",
   "er.ogAlt": "HotLoop Relay, một nút biên Sparkplug B không có màn hình.",
   "er.h1": "Gửi dữ liệu PLC từ các tủ ở xa, kể cả khi đường truyền rớt.",
   "er.lede": "Bạn có một PLC trong tủ cách mọi thứ có màn hình năm cây số, và muốn đưa số liệu của nó lên trên mà không phải đặt máy chủ vào tủ. Relay là câu trả lời: một thiết bị không màn hình cho thiết bị giá rẻ hoặc PC công nghiệp nhỏ, đọc thiết bị bằng cùng trình điều khiển với Gateway, chuyển tiếp mọi số đọc qua Sparkplug B (chuẩn MQTT cho dữ liệu công nghiệp) và giữ chúng khi đường lên biến mất. Không cơ sở dữ liệu, không giao diện, không đăng nhập, và không có cách ghi vào máy. Đó chính là ưu điểm: một thiết bị không có gì để bấm thì không thể bấm sai.",
