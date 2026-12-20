@@ -425,6 +425,7 @@
   "tx.h2a": "Add the library, call one block.",
   "tx.p1": "Declare a publisher, add the variables you want out once at start, and call it every cycle. The block builds one message in a fixed buffer and sends it on a non-blocking socket, and the cost of a call is the cost of building one message, paid only on the cycles where one goes out. A bad address or a field list that does not fit becomes a state and a counter on the block, never a fault in your program, so the scan keeps scanning.",
   "tx.p2": "It sends BOOL through LREAL, STRING and TIME, and arrays, in two encodings. Variant is read by any subscriber without a layout. RawData is smaller and needs the receiver to know the layout.",
+  "tx.p2b": "It also reads the runtime's own scan times. Add FB_HLTX_TaskInfo to a task and its current, average and longest cycle and its jitter reach HotLoop and EmberCORE as plain variables.",
   "tx.l2": "Where it fits",
   "tx.h2b": "It lives inside the PLC, in the PLC's own language.",
   "tx.p3": "Your controls engineer can open it and see exactly what it does, because it runs inside the PLC's own scan as a library referenced from the project, written in Structured Text, the language every CODESYS programmer already reads.",

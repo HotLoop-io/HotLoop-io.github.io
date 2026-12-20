@@ -425,6 +425,7 @@
   "tx.h2a": "Thêm thư viện, gọi một khối.",
   "tx.p1": "Khai báo một publisher, thêm một lần lúc khởi động các biến bạn muốn đưa ra, rồi gọi nó mỗi chu kỳ. Khối dựng một thông điệp trong bộ đệm cố định và gửi qua socket không chặn, và chi phí một lần gọi là chi phí dựng một thông điệp, chỉ phải trả ở những chu kỳ có thông điệp đi ra. Địa chỉ sai hoặc danh sách trường không vừa sẽ thành một trạng thái và một bộ đếm trên khối, không bao giờ thành lỗi trong chương trình của bạn, nên vòng quét vẫn quét tiếp.",
   "tx.p2": "Nó gửi từ BOOL đến LREAL, STRING và TIME, cùng các mảng, theo hai kiểu mã hóa. Variant được mọi subscriber đọc mà không cần biết bố cục. RawData nhỏ hơn và cần bên nhận biết bố cục.",
+  "tx.p2b": "Nó cũng đọc thời gian quét của chính runtime. Thêm FB_HLTX_TaskInfo vào một tác vụ và chu kỳ hiện tại, trung bình, dài nhất cùng jitter của nó đến HotLoop và EmberCORE dưới dạng biến thông thường.",
   "tx.l2": "Nó nằm ở đâu",
   "tx.h2b": "Nó sống bên trong PLC, bằng chính ngôn ngữ của PLC.",
   "tx.p3": "Nó phải chạy ngay trong vòng quét của PLC, như một thư viện mà lập trình viên tham chiếu từ dự án, nên được viết bằng Structured Text, ngôn ngữ mà lập trình viên CODESYS nào cũng đã đọc được. Kỹ sư điều khiển của bạn có thể mở ra và thấy chính xác nó làm gì.",
