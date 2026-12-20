@@ -102,7 +102,7 @@ export const PAGES: AltCopy[] = [
     body: `
 <p>You are shopping for an Ignition Edge alternative because the per-box price multiplies with every machine you add. HotLoop Edge is the box at the machine, giving operators screens, an OPC UA server and a historian, while a queue replays readings when the network comes back, and it is free to use with no license keys.</p>
 <h2>Ignition Edge alternative: match the Edge product in your cabinet to its HotLoop twin</h2>
-<p>Ignition Edge is a family, so the swap depends on which member you run: Edge IIoT moves data off the machine for $945, and Edge Panel adds the screen for $1,950. HotLoop covers both.</p>
+<p>Ignition Edge is a family, and HotLoop replaces every member you run: Edge IIoT moves data off the machine for $945, and Edge Panel adds the screen for $1,950. HotLoop covers both.</p>
 <ul>
   <li><strong>Ignition Edge Panel</strong> matches <strong>HotLoop Edge</strong>, with Glass screens at the machine, panel mode with bigger touch targets, an OPC UA server and Sparkplug B store and forward.</li>
   <li><strong>Ignition Edge IIoT</strong> matches the <strong>HotLoop Relay</strong>, a headless box of about 15 MB that polls, forwards over Sparkplug B and holds readings on disk.</li>
@@ -160,13 +160,13 @@ export const PAGES: AltCopy[] = [
     h1: 'A Grafana alternative that lets operators acknowledge the alarm and start the pump from the same screen',
     lede: 'Grafana shows the trend, and then your operator walks to another screen to acknowledge the alarm and restart the pump. HotLoop Glass puts gauges, trends, alarm lists and gated write buttons on every panel and phone, free to use.',
     body: `
-<p>Plant teams look for a Grafana alternative the day an operator asks, "Can I press the button from here?" Grafana draws a great trend and stops at the glass, while HotLoop Glass is web HMI that reads your PLCs, shows the trend, raises ISA-18.2 alarms and writes back through Safe writes.</p>
+<p>Plant teams look for a Grafana alternative the day an operator asks, "Can I press the button from here?" Grafana draws the trend and stops at the glass, while HotLoop Glass is web HMI that reads your PLCs, shows the trend, raises ISA-18.2 alarms and writes back through Safe writes.</p>
 <h2>Grafana alternative: one screen where the operator sees the problem and fixes it</h2>
 <p>Glass builds screens from cards: gauges, numbers, trends, entity lists, write buttons, script and recipe buttons, alarm lists, cameras and a floor plan. A shared panel signs operators in by PIN or badge and signs them out when idle, so the audit names a person, and every write meets the same eight checks no matter which screen sends it.</p>
 <h2>Drop the five-part stack of collector, database, dashboards, alerts and drivers</h2>
 <p>A Grafana plant stack is a collector, a database, Grafana, an alerting setup and a PLC driver for every protocol, and each part needs its own patching. HotLoop ships the 19 drivers, the historian, the alarms and the screens in one program, so you install it on a low-cost box next to a machine and open a browser.</p>
-<h2>Keep Grafana for the boardroom while operators work in Glass</h2>
-<p>The HotLoop historian writes to PostgreSQL, TimescaleDB, SQL Server, InfluxDB, MySQL and MariaDB, and Grafana reads those databases like any other source. Operators get Glass on the floor and managers keep the Grafana dashboards they built, so nobody has to give up a screen they like.</p>
+<h2>Operators run the floor from Glass, on the same databases your reports already read</h2>
+<p>The HotLoop historian writes to PostgreSQL, TimescaleDB, SQL Server, InfluxDB, MySQL and MariaDB, and Grafana reads those databases like any other source. Operators get Glass on the floor, with alarms and writes beside the trend. Your reports keep reading the same databases.</p>
 <h2>Show grey pages so the one alarm in color cannot hide</h2>
 <p>A screen that colors everything hides the alarm, so the high-performance view draws ISA-101-style grey pages with color only on what is in alarm, and your operator sees the problem the moment it appears. A trip that cleared before anyone saw it stays on the alarm list until a person acknowledges it.</p>
 <h2>Four roles, four reasons to move the floor screens to Glass</h2>
@@ -179,7 +179,7 @@ export const PAGES: AltCopy[] = [
 <h2>The maintenance supervisor who wants to acknowledge an alarm where the trend lives</h2>
 <p>A maintenance supervisor wants to acknowledge an alarm from the screen that shows the trend, while a controls engineer is tired of patching a collector, a database and a plugin for every protocol. Both build one Glass screen against a live PLC and show the plant manager the phone view the same day.</p>`,
     faqs: [
-      { q: 'Does HotLoop replace Grafana everywhere?', a: 'Operators work in Glass on the floor, and your analysts keep Grafana on the same databases.' },
+      { q: 'Does HotLoop replace Grafana on the plant floor?', a: 'Yes. Operators work in Glass on the floor, with alarms and writes beside the trend, and your reports keep reading the same databases.' },
       { q: 'Can Glass write to a PLC?', a: 'Yes, through Safe writes, which check permission and write an audit row before the value goes out.' },
     ],
     closing: 'Set up a free demo on any low-cost box tonight and build your first Glass screen in an afternoon.',
@@ -536,7 +536,7 @@ export const PAGES: AltCopy[] = [
     description: 'Get an MQTT broker, 19 PLC drivers, a store-and-forward relay and alarms in one free program. Compare EMQX Neuron with the HotLoop Relay.',
     eyebrow: 'EMQX alternative',
     h1: 'An EMQX alternative that ships the broker, the PLC drivers and the alarms in one free program',
-    lede: 'EMQX is a strong broker, but your PLCs still need drivers and your operators still need alarms. HotLoop ships the broker, 19 native drivers, a Relay and ISA-18.2 alarms in one free program.',
+    lede: 'EMQX moves messages, but your PLCs still need drivers and your operators still need alarms. HotLoop ships the broker, 19 native drivers, a Relay and ISA-18.2 alarms in one free program.',
     body: `
 <p>An EMQX alternative for a plant has to cover more than the broker, because someone still has to read the PLCs, queue the data through outages and tell an operator when a value trips. HotLoop does all four in one program: broker, drivers, store and forward, and alarms.</p>
 <h2>EMQX alternative: four pieces you stitch together today, in one program</h2>

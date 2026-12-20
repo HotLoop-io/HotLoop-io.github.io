@@ -9,7 +9,7 @@ import { forPage } from '../i18n/page';
 const { t, rich } = forPage(Astro.url.pathname);
 
 // In the order it lands, and where each piece stands.
-const states: Status[] = ['released', 'released', 'released', 'released', 'released', 'planned'];
+const states: Status[] = ['released', 'released', 'released', 'released', 'released', 'released'];
 const order: [string, Status, string][] = states.map((s, i) => [t(`ux.o${i + 1}h`), s, t(`ux.o${i + 1}b`)]);
 const cards = [1, 2, 3, 4, 5, 6];
 const details = [1, 2, 4, 5, 6];
