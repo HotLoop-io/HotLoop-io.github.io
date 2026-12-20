@@ -425,6 +425,7 @@
   "tx.h2a": "Aggiungi la libreria, chiama un blocco.",
   "tx.p1": "Dichiara un publisher, aggiungi una volta all'avvio le variabili che vuoi far uscire e chiamalo a ogni ciclo. Il blocco costruisce un messaggio in un buffer fisso e lo invia su un socket non bloccante, e il costo di una chiamata è quello di costruire un messaggio, pagato solo nei cicli in cui ne esce uno. Un indirizzo errato o un elenco di campi che non ci sta diventa uno stato e un contatore del blocco, mai un guasto nel tuo programma, quindi lo scan continua a scandire.",
   "tx.p2": "Invia da BOOL a LREAL, STRING e TIME, più array, in due codifiche. Variant la legge qualsiasi subscriber senza conoscere il layout. RawData è più piccola e richiede che il ricevente conosca il layout.",
+  "tx.p2b": "Legge anche i tempi di scansione del runtime stesso. Aggiungi FB_HLTX_TaskInfo a un task e il suo ciclo attuale, medio e più lungo, con il jitter, arrivano a HotLoop ed EmberCORE come variabili semplici.",
   "tx.l2": "Dove si colloca",
   "tx.h2b": "Vive dentro il PLC, nel linguaggio del PLC.",
   "tx.p3": "Deve girare dentro lo scan del PLC stesso, come libreria che il programmatore richiama dal progetto, quindi è scritta in Structured Text, il linguaggio che ogni programmatore CODESYS già legge. Il tuo tecnico di automazione può aprirla e vedere esattamente cosa fa.",

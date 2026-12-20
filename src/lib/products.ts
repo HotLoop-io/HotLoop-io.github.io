@@ -178,7 +178,7 @@ export const CASCADE = '1.7.3';
 // so the files are served from hotloop.io/hotloop-transmitter/<version>/ the way the charts are
 // (that repository's gh-pages branch). Change `version` here and in the release note when the next one ships.
 export const TRANSMITTER = {
-  version: '1.3.0',
+  version: '1.4.0',
   downloads: 'https://hotloop.io/hotloop-transmitter/',
 };
 
@@ -189,7 +189,7 @@ export const TRANSMITTER = {
 // image are public. The EmberCORE App Store lists it for staff. Change `version` here and in
 // the release note (src/content/releases/codesys/) when the next chart ships.
 export const CODESYS = {
-  version: '0.3.14',
+  version: '0.3.15',
   needsCore: '4.28.0',
   chart: 'hotloop-codesys',
   chartRepo: 'https://hotloop.io/hotloop-codesys/',

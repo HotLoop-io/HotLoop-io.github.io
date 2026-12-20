@@ -425,6 +425,7 @@
   "tx.h2a": "Legg til biblioteket, kall én blokk.",
   "tx.p1": "Deklarer en publisher, legg til variablene du vil ha ut én gang ved oppstart, og kall den hver syklus. Blokken bygger én melding i en fast buffer og sender den på en ikke-blokkerende socket, og prisen for et kall er prisen for å bygge én melding, betalt bare i syklusene der en går ut. En feil adresse eller en feltliste som ikke får plass blir en tilstand og en teller på blokken, aldri en feil i programmet ditt, så skanningen fortsetter å skanne.",
   "tx.p2": "Det sender BOOL til LREAL, STRING og TIME, og matriser, i to kodinger. Variant leses av alle abonnenter uten kjennskap til oppsettet. RawData er mindre og krever at mottakeren kjenner oppsettet.",
+  "tx.p2b": "Den leser også kjøretidens egne syklustider. Legg FB_HLTX_TaskInfo til en oppgave, så når den nåværende, gjennomsnittlige og lengste syklusen og jitteren HotLoop og EmberCORE som vanlige variabler.",
   "tx.l2": "Hvor det passer",
   "tx.h2b": "Det bor inne i PLS-en, i PLS-ens eget språk.",
   "tx.p3": "Det må kjøre inne i selve PLS-skanningen, som et bibliotek programmereren henviser til fra prosjektet, så det er skrevet i Structured Text, språket alle CODESYS-programmerere allerede leser. Reguleringsingeniøren din kan åpne det og se nøyaktig hva det gjør.",

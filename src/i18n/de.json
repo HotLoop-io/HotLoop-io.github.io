@@ -425,6 +425,7 @@
   "tx.h2a": "Bibliothek hinzufügen, einen Baustein aufrufen.",
   "tx.p1": "Deklarieren Sie einen Publisher, fügen Sie beim Start einmal die Variablen hinzu, die hinaus sollen, und rufen Sie ihn in jedem Zyklus auf. Der Baustein baut eine Nachricht in einem festen Puffer und sendet sie über einen nicht blockierenden Socket. Ein Aufruf kostet so viel wie der Bau einer Nachricht, und das nur in den Zyklen, in denen eine hinausgeht. Eine falsche Adresse oder eine Feldliste, die nicht passt, wird zu einem Zustand und einem Zähler am Baustein, nie zu einem Fehler in Ihrem Programm, und der Scan scannt weiter.",
   "tx.p2": "Sie sendet BOOL bis LREAL, STRING und TIME sowie Arrays, in zwei Kodierungen. Variant liest jeder Subscriber ohne Layout. RawData ist kleiner, und der Empfänger muss das Layout kennen.",
+  "tx.p2b": "Er liest auch die Zykluszeiten der Runtime selbst. Fügen Sie FB_HLTX_TaskInfo zu einer Task hinzu, und ihr aktueller, mittlerer und längster Zyklus samt Jitter erreichen HotLoop und EmberCORE als einfache Variablen.",
   "tx.l2": "Wo sie passt",
   "tx.h2b": "Sie lebt in der SPS, in der Sprache der SPS.",
   "tx.p3": "Sie muss im Scan der SPS selbst laufen, als Bibliothek, die der Programmierer aus dem Projekt einbindet. Deshalb ist sie in Structured Text geschrieben, der Sprache, die jeder CODESYS-Programmierer ohnehin liest. Ihr Steuerungstechniker kann sie öffnen und sieht genau, was sie tut.",

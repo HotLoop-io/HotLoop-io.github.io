@@ -425,6 +425,7 @@
   "tx.h2a": "Ajoutez la bibliothèque, appelez un bloc.",
   "tx.p1": "Déclarez un éditeur, ajoutez une seule fois au démarrage les variables à sortir, et appelez-le à chaque cycle. Le bloc construit un message dans un tampon fixe et l'envoie sur un socket non bloquant, et le coût d'un appel est celui de la construction d'un message, payé seulement les cycles où il en part un. Une mauvaise adresse ou une liste de champs qui ne tient pas devient un état et un compteur du bloc, jamais un défaut dans votre programme, et le scan continue de scanner.",
   "tx.p2": "Elle envoie de BOOL à LREAL, STRING et TIME, ainsi que des tableaux, dans deux encodages. Variant est lu par n'importe quel abonné sans connaître la structure. RawData est plus compact et exige que le récepteur connaisse la structure.",
+  "tx.p2b": "Il lit aussi les temps de cycle du runtime lui-même. Ajoutez FB_HLTX_TaskInfo à une tâche et son cycle actuel, moyen et le plus long, ainsi que sa gigue, arrivent dans HotLoop et EmberCORE comme des variables simples.",
   "tx.l2": "Où elle se place",
   "tx.h2b": "Elle vit dans l'automate, dans le langage de l'automate.",
   "tx.p3": "Elle doit tourner dans le scan de l'automate lui-même, comme une bibliothèque que le programmeur référence depuis le projet, donc elle est écrite en Structured Text, le langage que tout programmeur CODESYS lit déjà. Votre ingénieur automaticien peut l'ouvrir et voir exactement ce qu'elle fait.",
