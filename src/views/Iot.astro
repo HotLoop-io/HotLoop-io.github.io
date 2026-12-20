@@ -88,7 +88,7 @@ const { locale, t, rich, to } = forPage(Astro.url.pathname);
         </div>
       </div>
       <CardDetail label={t('iot.cdLabel')}>
-        <p class="muted">{t('iot.statusNote', { released: t('st.released'), building: t('st.building'), planned: t('st.planned') })}</p>
+        <p class="muted">{t('iot.statusNote', { released: t('st.released') })}</p>
         <FeatureList features={IOT_FEATURES} />
       </CardDetail>
     </div>
