@@ -48,7 +48,7 @@ const { locale, t, rich, to } = forPage(Astro.url.pathname);
         </div>
       </div>
       <div class="cluster">
-        <a class="btn primary" href="#install">{t('iot.btnInstall')}</a>
+        <a class="btn primary" href={to('/free-demo/')}>{t('iot.btnInstall')}</a>
         <a class="btn" href={to('/products/')}>{t('iot.btnCompare')}</a>
         <a class="btn" href="https://docs.hotloop.io/edge/overview/">{t('fl.docs')}</a>
       </div>

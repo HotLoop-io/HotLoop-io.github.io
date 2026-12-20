@@ -49,7 +49,7 @@ const planned = [1, 2, 3].map((n) => [t(`cs.ph${n}`), t(`cs.ph${n}d`)]);
       <h1>{t('cs.h1')}</h1>
       <p class="lede">{t('cs.lede')}</p>
       <div class="cluster">
-        <a class="btn primary" href="#install">{t('iot.btnInstall')}</a>
+        <a class="btn primary" href={to('/free-demo/')}>{t('iot.btnInstall')}</a>
         <a class="btn" href={to('/releases/cascade/')}>{t('fl.notes')}</a>
         <a class="btn" href="https://docs.hotloop.io/cascade/overview/">{t('fl.docs')}</a>
         <a class="btn" href={to('/products/')}>{t('cs.btnLineup')}</a>
