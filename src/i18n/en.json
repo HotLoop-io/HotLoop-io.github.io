@@ -444,7 +444,7 @@
   "tx.s2": "Open the application's Library Manager, Add Library, and pick HotLoop Transmitter. Whatever it depends on comes along.",
   "tx.s3": "Declare an <code>HLTX.FB_HLTX_Publisher</code>, add your fields, and call it every cycle, as in the example above.",
   "tx.s4": "Download to the controller. The destination has to be reachable from its network, and for multicast the switches have to carry the group.",
-  "tx.note": "The <code>.compiled-library</code> file is the same library without its source, for when you don't want the Structured Text visible in the Library Manager. The <a href=\"https://docs.hotloop.io/transmitter/install/\">install page</a> in the docs lists every error the block can report, and what to do about each.",
+  "tx.note": "The <code>.compiled-library</code> file is the same library without its source, for when you want the Structured Text hidden in the Library Manager. The <a href=\"https://docs.hotloop.io/transmitter/install/\">install page</a> in the docs lists every error the block can report, and what to do about each.",
   "tx.l5": "Tested",
   "tx.h2e": "What we ran on real hardware, and what it proved",
   "tx.p7": "The full runs are on the <a href=\"https://docs.hotloop.io/transmitter/proof/\">proof page</a>, and the timing on the <a href=\"https://docs.hotloop.io/transmitter/timing/\">timing page</a>.",

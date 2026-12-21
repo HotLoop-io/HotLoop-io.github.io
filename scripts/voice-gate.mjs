@@ -21,8 +21,9 @@ const args = process.argv.slice(2);
 const writeBase = args.includes('--write-baseline');
 const dist = resolve(ROOT, args.find((a) => !a.startsWith('--')) || 'dist');
 const VALE = { version: '3.27.0', sha256: 'c80d62f6bce87b81843ac5b512a26e63213927b957adba0a64fc594570da2000' };
-const READING = new Set(['SalesVoice.Grade', 'SalesVoice.SentenceLength']);
-const INFO = new Set(['SalesVoice.HeroLength', 'SalesVoice.PageLength']);
+// GuideChain (Language Guide 2 and 10.3, runs of short flat sentences) is a ratchet too; every other SalesVoice.Guide* rule (Hold notes, negative framing, jargon, post-quantum positioning) fails on any hit.
+const READING = new Set(['SalesVoice.Grade', 'SalesVoice.SentenceLength', 'SalesVoice.GuideChain']);
+const INFO = new Set(['SalesVoice.HeroLength', 'SalesVoice.PageLength', 'SalesVoice.GuideHeading']); // GuideHeading is a warning a human reviews
 const SKIP = new Set(['license', 'terms', '404', 'privacy', 'es', 'fr', 'it', 'de', 'nb', 'bg', 'el', 'ko', 'ja', 'vi', 'hi', 'zh-hans', 'ar']);
 
 async function vale() {
@@ -89,7 +90,7 @@ for (const [file, alerts] of Object.entries(result)) {
   const route = pages.get(name);
   for (const a of alerts) {
     if (READING.has(a.Check)) {
-      (counts[route] ??= { Grade: 0, SentenceLength: 0 })[a.Check.split('.')[1]]++;
+      (counts[route] ??= { Grade: 0, SentenceLength: 0, GuideChain: 0 })[a.Check.split('.')[1]]++;
     } else if (INFO.has(a.Check)) {
       info[a.Check] = (info[a.Check] || 0) + 1;
     } else {
@@ -107,9 +108,9 @@ if (writeBase) {
 const base = existsSync(baseFile) ? JSON.parse(readFileSync(baseFile, 'utf8')) : {};
 const worse = [];
 for (const route of pages.values()) {
-  const now = counts[route] || { Grade: 0, SentenceLength: 0 };
-  const was = base[route] || { Grade: 0, SentenceLength: 0 };
-  for (const k of ['Grade', 'SentenceLength']) if (now[k] > was[k]) worse.push(`${route}: ${k} ${was[k]} -> ${now[k]}`);
+  const now = counts[route] || { Grade: 0, SentenceLength: 0, GuideChain: 0 };
+  const was = { Grade: 0, SentenceLength: 0, GuideChain: 0, ...(base[route] || {}) };
+  for (const k of ['Grade', 'SentenceLength', 'GuideChain']) if (now[k] > was[k]) worse.push(`${route}: ${k} ${was[k]} -> ${now[k]}`);
 }
 const problems = [...wording.map((w) => 'WORDING ' + w), ...(writeBase ? [] : worse.map((w) => 'READING ' + w))];
 if (problems.length) {
@@ -117,5 +118,5 @@ if (problems.length) {
   for (const p of problems) console.error('  FAIL  ' + p);
   process.exit(1);
 }
-const lower = [...pages.values()].filter((r) => { const n = counts[r] || { Grade: 0, SentenceLength: 0 }; const w = base[r] || { Grade: 0, SentenceLength: 0 }; return n.Grade < w.Grade || n.SentenceLength < w.SentenceLength; });
+const lower = [...pages.values()].filter((r) => { const n = counts[r] || { Grade: 0, SentenceLength: 0, GuideChain: 0 }; const w = { Grade: 0, SentenceLength: 0, GuideChain: 0, ...(base[r] || {}) }; return n.Grade < w.Grade || n.SentenceLength < w.SentenceLength || n.GuideChain < w.GuideChain; });
 console.log(`voice-gate: ${pages.size} English pages clean (wording rules at zero, reading counts at or under the baseline; ${lower.length} page(s) improved; page-length notes ${info['SalesVoice.PageLength'] || 0}, hero-length notes ${info['SalesVoice.HeroLength'] || 0})`);
