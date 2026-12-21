@@ -1,274 +1,352 @@
 {
   "about": {
     "Grade": 0,
-    "SentenceLength": 1
+    "SentenceLength": 1,
+    "GuideChain": 0
   },
   "cascade": {
     "Grade": 0,
-    "SentenceLength": 13
+    "SentenceLength": 12,
+    "GuideChain": 0
   },
   "codesys": {
     "Grade": 0,
-    "SentenceLength": 22
+    "SentenceLength": 22,
+    "GuideChain": 0
   },
   "codesys-webvisu-alternative": {
     "Grade": 0,
-    "SentenceLength": 13
+    "SentenceLength": 13,
+    "GuideChain": 0
   },
   "contact": {
     "Grade": 0,
-    "SentenceLength": 1
+    "SentenceLength": 1,
+    "GuideChain": 0
   },
   "edge": {
     "Grade": 0,
-    "SentenceLength": 35
+    "SentenceLength": 34,
+    "GuideChain": 0
   },
   "edge-relay": {
     "Grade": 1,
-    "SentenceLength": 0
-  },
-  "relay": {
-    "Grade": 0,
-    "SentenceLength": 21
+    "SentenceLength": 0,
+    "GuideChain": 0
   },
   "emqx-alternative": {
     "Grade": 0,
-    "SentenceLength": 10
+    "SentenceLength": 10,
+    "GuideChain": 0
   },
   "ewon-alternative": {
     "Grade": 0,
-    "SentenceLength": 13
+    "SentenceLength": 13,
+    "GuideChain": 0
   },
   "factorytalk-alternative": {
     "Grade": 0,
-    "SentenceLength": 10
+    "SentenceLength": 10,
+    "GuideChain": 0
   },
   "faq": {
     "Grade": 0,
-    "SentenceLength": 3
+    "SentenceLength": 3,
+    "GuideChain": 5
   },
   "features": {
     "Grade": 0,
-    "SentenceLength": 1
+    "SentenceLength": 1,
+    "GuideChain": 2
   },
   "flow": {
     "Grade": 0,
-    "SentenceLength": 67
+    "SentenceLength": 57,
+    "GuideChain": 0
+  },
+  "free-demo": {
+    "Grade": 0,
+    "SentenceLength": 0,
+    "GuideChain": 3
   },
   "gateway": {
     "Grade": 0,
-    "SentenceLength": 62
+    "SentenceLength": 62,
+    "GuideChain": 3
   },
   "glass": {
     "Grade": 0,
-    "SentenceLength": 19
+    "SentenceLength": 19,
+    "GuideChain": 1
   },
   "grafana-alternative": {
-    "Grade": 1,
-    "SentenceLength": 10
+    "Grade": 0,
+    "SentenceLength": 10,
+    "GuideChain": 0
   },
   "highbyte-alternative": {
     "Grade": 0,
-    "SentenceLength": 13
+    "SentenceLength": 13,
+    "GuideChain": 0
   },
   "hivemq-alternative": {
     "Grade": 0,
-    "SentenceLength": 11
+    "SentenceLength": 11,
+    "GuideChain": 0
   },
   "home": {
     "Grade": 0,
-    "SentenceLength": 19
+    "SentenceLength": 19,
+    "GuideChain": 1
   },
   "ignition-edge-alternative": {
     "Grade": 0,
-    "SentenceLength": 13
+    "SentenceLength": 13,
+    "GuideChain": 0
   },
   "integrations": {
-    "Grade": 1,
-    "SentenceLength": 12
+    "Grade": 0,
+    "SentenceLength": 12,
+    "GuideChain": 1
   },
   "integrations/bacnet": {
     "Grade": 0,
-    "SentenceLength": 5
+    "SentenceLength": 5,
+    "GuideChain": 0
   },
   "integrations/box-health": {
     "Grade": 0,
-    "SentenceLength": 1
+    "SentenceLength": 1,
+    "GuideChain": 0
   },
   "integrations/codesys": {
     "Grade": 1,
-    "SentenceLength": 5
+    "SentenceLength": 5,
+    "GuideChain": 0
   },
   "integrations/ethernet-ip": {
     "Grade": 0,
-    "SentenceLength": 2
+    "SentenceLength": 2,
+    "GuideChain": 0
   },
   "integrations/firmata": {
     "Grade": 0,
-    "SentenceLength": 1
+    "SentenceLength": 1,
+    "GuideChain": 0
   },
   "integrations/gateway-mode": {
     "Grade": 1,
-    "SentenceLength": 4
+    "SentenceLength": 4,
+    "GuideChain": 0
   },
   "integrations/http-rest": {
     "Grade": 1,
-    "SentenceLength": 2
+    "SentenceLength": 2,
+    "GuideChain": 0
   },
   "integrations/modbus": {
     "Grade": 0,
-    "SentenceLength": 14
+    "SentenceLength": 13,
+    "GuideChain": 0
   },
   "integrations/mqtt-sparkplug": {
     "Grade": 0,
-    "SentenceLength": 12
+    "SentenceLength": 12,
+    "GuideChain": 0
   },
   "integrations/mtconnect": {
     "Grade": 1,
-    "SentenceLength": 0
+    "SentenceLength": 0,
+    "GuideChain": 0
   },
   "integrations/onvif": {
-    "Grade": 1,
-    "SentenceLength": 1
+    "Grade": 0,
+    "SentenceLength": 1,
+    "GuideChain": 0
   },
   "integrations/opc-ua": {
     "Grade": 0,
-    "SentenceLength": 6
+    "SentenceLength": 6,
+    "GuideChain": 0
   },
   "integrations/opcua-pubsub": {
     "Grade": 0,
-    "SentenceLength": 6
+    "SentenceLength": 6,
+    "GuideChain": 0
   },
   "integrations/s7comm": {
     "Grade": 0,
-    "SentenceLength": 4
+    "SentenceLength": 4,
+    "GuideChain": 0
+  },
+  "integrations/serial-protocols": {
+    "Grade": 0,
+    "SentenceLength": 0,
+    "GuideChain": 1
   },
   "integrations/shelly": {
     "Grade": 0,
-    "SentenceLength": 1
+    "SentenceLength": 1,
+    "GuideChain": 0
   },
   "integrations/snmp": {
     "Grade": 0,
-    "SentenceLength": 5
+    "SentenceLength": 5,
+    "GuideChain": 0
   },
   "integrations/unifi": {
     "Grade": 0,
-    "SentenceLength": 4
+    "SentenceLength": 4,
+    "GuideChain": 0
   },
   "integrations/unifi-access": {
     "Grade": 1,
-    "SentenceLength": 1
+    "SentenceLength": 1,
+    "GuideChain": 0
   },
   "integrations/unifi-protect": {
     "Grade": 1,
-    "SentenceLength": 3
+    "SentenceLength": 3,
+    "GuideChain": 0
   },
   "iot": {
     "Grade": 0,
-    "SentenceLength": 68
+    "SentenceLength": 68,
+    "GuideChain": 3
   },
   "kepware-alternative": {
     "Grade": 1,
-    "SentenceLength": 15
+    "SentenceLength": 15,
+    "GuideChain": 0
   },
   "labview-alternative": {
     "Grade": 0,
-    "SentenceLength": 20
+    "SentenceLength": 20,
+    "GuideChain": 0
   },
   "litmus-edge-alternative": {
     "Grade": 0,
-    "SentenceLength": 10
+    "SentenceLength": 10,
+    "GuideChain": 0
   },
   "modbus-tcp-port": {
     "Grade": 0,
-    "SentenceLength": 2
+    "SentenceLength": 2,
+    "GuideChain": 1
   },
   "modbus-to-mqtt": {
     "Grade": 0,
-    "SentenceLength": 14
+    "SentenceLength": 12,
+    "GuideChain": 0
   },
   "mqtt-broker": {
     "Grade": 0,
-    "SentenceLength": 3
+    "SentenceLength": 3,
+    "GuideChain": 2
   },
   "node-red-alternative": {
     "Grade": 0,
-    "SentenceLength": 15
+    "SentenceLength": 15,
+    "GuideChain": 1
   },
   "opc-ua-gateway": {
     "Grade": 0,
-    "SentenceLength": 14
+    "SentenceLength": 14,
+    "GuideChain": 0
   },
   "osisoft-pi-alternative": {
     "Grade": 1,
-    "SentenceLength": 12
+    "SentenceLength": 12,
+    "GuideChain": 0
   },
   "products": {
     "Grade": 0,
-    "SentenceLength": 9
+    "SentenceLength": 9,
+    "GuideChain": 1
   },
   "red-lion-alternative": {
     "Grade": 0,
-    "SentenceLength": 12
+    "SentenceLength": 12,
+    "GuideChain": 0
+  },
+  "relay": {
+    "Grade": 0,
+    "SentenceLength": 21,
+    "GuideChain": 0
   },
   "releases": {
     "Grade": 0,
-    "SentenceLength": 670
+    "SentenceLength": 126,
+    "GuideChain": 102
   },
   "releases/cascade": {
     "Grade": 0,
-    "SentenceLength": 94
+    "SentenceLength": 9,
+    "GuideChain": 20
   },
   "releases/codesys": {
-    "Grade": 1,
-    "SentenceLength": 54
+    "Grade": 0,
+    "SentenceLength": 6,
+    "GuideChain": 7
   },
   "releases/core": {
     "Grade": 0,
-    "SentenceLength": 237
+    "SentenceLength": 57,
+    "GuideChain": 61
   },
   "releases/flow": {
     "Grade": 0,
-    "SentenceLength": 298
+    "SentenceLength": 54,
+    "GuideChain": 9
   },
   "releases/gateway": {
     "Grade": 1,
-    "SentenceLength": 0
+    "SentenceLength": 0,
+    "GuideChain": 0
   },
   "releases/transmitter": {
-    "Grade": 1,
-    "SentenceLength": 29
+    "Grade": 0,
+    "SentenceLength": 0,
+    "GuideChain": 5
   },
   "scada-alternative": {
     "Grade": 0,
-    "SentenceLength": 25
+    "SentenceLength": 24,
+    "GuideChain": 0
   },
   "talk-to-an-engineer": {
     "Grade": 0,
-    "SentenceLength": 1
+    "SentenceLength": 1,
+    "GuideChain": 0
   },
   "telegraf-alternative": {
     "Grade": 0,
-    "SentenceLength": 12
+    "SentenceLength": 12,
+    "GuideChain": 0
   },
   "transmitter": {
     "Grade": 0,
-    "SentenceLength": 14
+    "SentenceLength": 14,
+    "GuideChain": 1
   },
   "unifi": {
     "Grade": 0,
-    "SentenceLength": 22
+    "SentenceLength": 22,
+    "GuideChain": 1
   },
   "unified-namespace": {
     "Grade": 0,
-    "SentenceLength": 10
+    "SentenceLength": 9,
+    "GuideChain": 0
   },
   "wincc-alternative": {
     "Grade": 0,
-    "SentenceLength": 14
+    "SentenceLength": 14,
+    "GuideChain": 0
   },
   "wonderware-alternative": {
     "Grade": 0,
-    "SentenceLength": 16
+    "SentenceLength": 16,
+    "GuideChain": 0
   }
 }
