@@ -3,7 +3,7 @@ import AltI18n from '../views/AltI18n.astro';
 import { CODESYS } from '../lib/products';
 
 const extraFaq = [
-  { q: 'Can I import my existing CODESYS visualization?', a: 'Export the visualization from the IDE with Project, Export, import the file in HotLoop Glass, and it opens as a HotLoop screen on the same variables. Every element that could not be placed is listed before anything is saved.' },
+  { q: 'Can I import my existing CODESYS visualization?', a: 'Export the visualization from the IDE with Project, Export, import the file in HotLoop Glass, and it opens as a HotLoop screen on the same variables. Every element that does not map directly is listed before anything is saved.' },
   { q: 'Will HotLoop write to my PLC?', a: 'Not unless you arm a tag. Every tag the provisioner sets up is read-only. When a person arms one, HotLoop\'s Safe writes and the PLC\'s own symbol rights both get a say.' },
   { q: 'Which CODESYS runtime was it run against?', a: 'CODESYS Control for Linux SL 4.22.0.0, including a program of over 100,000 variables read in 2.4 seconds.' },
   { q: 'How do I install it?', a: `From the EmberCORE App Store or with Helm. The newest chart is ${CODESYS.version}, and it wraps HotLoop ${CODESYS.needsCore}.` },
