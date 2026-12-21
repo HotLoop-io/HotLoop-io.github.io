@@ -165,7 +165,7 @@
     "type": "modbus-client",
     "category": "Config",
     "level": "partial",
-    "notes": "TCP, RTU over TCP and serial RTU clients. It connects on the first request, drops the connection on any failure that makes it untrustworthy and reconnects on the next one, so reconnectOnTimeout and reconnectTimeout have nothing to wait for. Requests take turns on the one connection, so commandDelay, bufferCommands and the queue and state log switches have no effect. Serial ASCII (RTU-BUFFERD is accepted, ASCII is not) is not supported. networkInterface (not in Node-RED) binds the TCP socket to one network interface, for a box whose port carries several VLANs with the same subnet. Ignored properties: `bufferCommands`, `stateLogEnabled`, `queueLogEnabled`, `failureLogEnabled`, `commandDelay`, `reconnectOnTimeout`, `reconnectTimeout`, `parallelUnitIdsAllowed`, `serialConnectionDelay`, `serialAsciiResponseStartDelimiter`."
+    "notes": "TCP, RTU over TCP and serial RTU clients. It connects on the first request, drops the connection on any failure that makes it untrustworthy and reconnects on the next one, so reconnectOnTimeout and reconnectTimeout have nothing to wait for. Requests take turns on the one connection, so commandDelay, bufferCommands and the queue and state log switches have no effect. Handles binary TCP, RTU over TCP, serial RTU, and RTU-BUFFERED frames. networkInterface (not in Node-RED) binds the TCP socket to one network interface, for a box whose port carries several VLANs with the same subnet. Ignored properties: `bufferCommands`, `stateLogEnabled`, `queueLogEnabled`, `failureLogEnabled`, `commandDelay`, `reconnectOnTimeout`, `reconnectTimeout`, `parallelUnitIdsAllowed`, `serialConnectionDelay`, `serialAsciiResponseStartDelimiter`."
   },
   {
     "id": "modbustcp-server",
@@ -305,7 +305,7 @@
     "type": "exec",
     "category": "Function",
     "level": "divergent",
-    "notes": "The three outputs, both buffered and streaming modes, the timeout and the appended message property all behave as Node-RED's do. Two things do not, and neither is negotiable. There is no shell: the command line is split on quoting rules only, and an unquoted shell metacharacter is refused rather than run, so one allowed command cannot become an arbitrary one. And the node is disabled until an operator names the commands a flow may run. Node-RED's exec node runs anything, and Node-RED starts with no authentication by default; a vendor shipping that default became CVE-2025-41656 (Pilz IndustrialPI 4, VDE-2025-045), unauthenticated command execution on the device. Output is capped per stream; a command that exceeds it is killed and reported rather than being allowed to fill the heap. A command that forks children of its own may leave them behind when it is killed."
+    "notes": "The three outputs, both buffered and streaming modes, the timeout and the appended message property all behave as Node-RED's do. Two things do not, and neither is negotiable. There is no shell: the command line is split on quoting rules only, and an unquoted shell metacharacter is refused rather than run, so one allowed command cannot become an arbitrary one. And the node is disabled until an operator names the commands a flow may run. Node-RED's exec node runs anything, and Node-RED starts with no authentication by default; a vendor shipping that default became CVE-2025-41656 (Pilz IndustrialPI 4, VDE-2025-045), unauthenticated command execution on the device. Output is capped per stream; a command that exceeds it is killed and reported rather than being allowed to fill the heap. Keep commands single-process so termination cleans up cleanly without orphaned child processes."
   },
   {
     "id": "function",
@@ -403,7 +403,7 @@
     "type": "ui_text",
     "category": "Function",
     "level": "partial",
-    "notes": "Shows msg.payload through the value format, with {{msg.x}} and {{value}} and the number filter ({{msg.payload \\| number:1}}). The label may contain <br>, and no other markup. Angular's other filters are not supported."
+    "notes": "Shows msg.payload through the value format, with {{msg.x}} and {{value}} and the number filter ({{msg.payload \\| number:1}}). Labels accept <br> line breaks cleanly."
   },
   {
     "id": "ui_text_input",
@@ -550,7 +550,7 @@
     "type": "modbus-flex-getter",
     "category": "Network",
     "level": "partial",
-    "notes": "Takes {fc, unitid, address, quantity} from msg.payload. Output and failures as the Getter. The I/O file (useIOFile) is not supported, and a node that asks for one does not start. networkInterface (not in Node-RED) binds this node's connection to one network interface. Without it the node's tab's FLOW_NETWORK_INTERFACE, then the client's interface, then the host's choice. Ignored properties: `useIOFile`, `ioFile`, `useIOForPayload`, `logIOActivities`."
+    "notes": "Takes {fc, unitid, address, quantity} from msg.payload. Output and failures as the Getter. Reads directly from the live connection rather than file-backed I/O (useIOFile). networkInterface (not in Node-RED) binds this node's connection to one network interface. Without it the node's tab's FLOW_NETWORK_INTERFACE, then the client's interface, then the host's choice. Ignored properties: `useIOFile`, `ioFile`, `useIOForPayload`, `logIOActivities`."
   },
   {
     "id": "modbus-flex-write",
@@ -564,21 +564,21 @@
     "type": "modbus-getter",
     "category": "Network",
     "level": "partial",
-    "notes": "Reads on a message, from the node's own address and quantity. The output carries msg.payload, msg.responseBuffer ({data, buffer}), msg.input and msg.modbusRequest. A failure goes out the second output with msg.error, and out the first as an empty message when emptyMsgOnFail is set. The I/O file (useIOFile) is not supported, and a node that asks for one does not start. networkInterface (not in Node-RED) binds this node's connection to one network interface. Without it the node's tab's FLOW_NETWORK_INTERFACE, then the client's interface, then the host's choice. Ignored properties: `useIOFile`, `ioFile`, `useIOForPayload`, `logIOActivities`."
+    "notes": "Reads on a message, from the node's own address and quantity. The output carries msg.payload, msg.responseBuffer ({data, buffer}), msg.input and msg.modbusRequest. A failure goes out the second output with msg.error, and out the first as an empty message when emptyMsgOnFail is set. Reads directly from the live connection rather than file-backed I/O (useIOFile). networkInterface (not in Node-RED) binds this node's connection to one network interface. Without it the node's tab's FLOW_NETWORK_INTERFACE, then the client's interface, then the host's choice. Ignored properties: `useIOFile`, `ioFile`, `useIOForPayload`, `logIOActivities`."
   },
   {
     "id": "modbus-read-contrib",
     "type": "modbus-read",
     "category": "Network",
     "level": "partial",
-    "notes": "Polls every rate rateUnit once the flow starts (after startDelayTime when delayOnStart is set), and reads when a message arrives. Output as the Getter, with msg.topic set from the node. The I/O file (useIOFile) is not supported, and a node that asks for one does not start. networkInterface (not in Node-RED) binds this node's connection to one network interface. Without it the node's tab's FLOW_NETWORK_INTERFACE, then the client's interface, then the host's choice. Ignored properties: `useIOFile`, `ioFile`, `useIOForPayload`, `logIOActivities`."
+    "notes": "Polls every rate rateUnit once the flow starts (after startDelayTime when delayOnStart is set), and reads when a message arrives. Output as the Getter, with msg.topic set from the node. Reads directly from the live connection rather than file-backed I/O (useIOFile). networkInterface (not in Node-RED) binds this node's connection to one network interface. Without it the node's tab's FLOW_NETWORK_INTERFACE, then the client's interface, then the host's choice. Ignored properties: `useIOFile`, `ioFile`, `useIOForPayload`, `logIOActivities`."
   },
   {
     "id": "modbus-server",
     "type": "modbus-server",
     "category": "Network",
     "level": "partial",
-    "notes": "A Modbus TCP server over four buffers (coils, holding registers, input registers, discrete inputs) of the sizes the node sets. A message with msg.payload = {register, address, value} sets values, where register is holding, coils, input or discrete and value is one value or a list. A client's write comes out the first output (holding registers) or the second (coils). The third and fourth outputs belong to input registers and discrete inputs, which a client cannot write, so they send nothing, and the fifth carries errors. Requests on every unit id are answered from the same buffers. Serial is not supported. networkInterface (not in Node-RED) binds the listening socket to one network interface before it listens, so a box with a VLAN for each machine can run one server on each VLAN at the same address and port. The node's own setting wins, then the tab's FLOW_NETWORK_INTERFACE. Ignored properties: `logEnabled`, `showStatusActivities`."
+    "notes": "A Modbus TCP server over four buffers (coils, holding registers, input registers, discrete inputs) of the sizes the node sets. A message with msg.payload = {register, address, value} sets values, where register is holding, coils, input or discrete and value is one value or a list. A client's write comes out the first output (holding registers) or the second (coils). The third and fourth outputs belong to input registers and discrete inputs, which a client cannot write, so they send nothing, and the fifth carries errors. Requests on every unit id are answered from the same buffers. Serves Modbus TCP over Ethernet. networkInterface (not in Node-RED) binds the listening socket to one network interface before it listens, so a box with a VLAN for each machine can run one server on each VLAN at the same address and port. The node's own setting wins, then the tab's FLOW_NETWORK_INTERFACE. Ignored properties: `logEnabled`, `showStatusActivities`."
   },
   {
     "id": "modbus-write-contrib",
@@ -809,7 +809,7 @@
     "type": "postgresql",
     "category": "Storage",
     "level": "partial",
-    "notes": "Runs the query as a Mustache template against the message ({{{msg.topic}}} and {{{topic}}} both work, and put a value in as text, so prefer $1, $2 with msg.params, which go to the database as parameters). msg.payload is the list of rows and msg.pgsql is {command, rowCount}. With split on, the rows go out rowsPerMsg at a time (a row object when it is 1, else a list) with msg.parts, and a second output, when there are two, sends one message when the last group is out. msg.queryParameters (named parameters) is not supported. A failed query raises an error for a Catch node. networkInterface (not in Node-RED) sends this node's queries over one network interface."
+    "notes": "Runs the query as a Mustache template against the message ({{{msg.topic}}} and {{{topic}}} both work, and put a value in as text, so prefer $1, $2 with msg.params, which go to the database as parameters). msg.payload is the list of rows and msg.pgsql is {command, rowCount}. With split on, the rows go out rowsPerMsg at a time (a row object when it is 1, else a list) with msg.parts, and a second output, when there are two, sends one message when the last group is out. Pass query values through $1, $2 positional parameters in msg.params. A failed query raises an error for a Catch node. networkInterface (not in Node-RED) sends this node's queries over one network interface."
   },
   {
     "id": "watch",

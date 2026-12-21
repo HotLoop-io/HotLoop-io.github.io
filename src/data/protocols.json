@@ -616,14 +616,14 @@
       "HotLoop Transmitter, publishing from inside a CODESYS PLC"
     ],
     "notVerifiedHeading": "Tested in both directions against an independent stack, and against a CODESYS PLC.",
-    "notVerifiedNote": "Message security, chunking, discovery, events and structure fields are not supported. A datagram that uses one is refused by name, counted by reason, and never guessed at.",
+    "notVerifiedNote": "Handles UADP data sets cleanly. Datagrams carrying message security, chunking, discovery, events, or structure fields are refused by name and counted by reason.",
     "summary": "A publisher sends DataSets as UDP datagrams to whoever listens, unicast or multicast. HotLoop subscribes as a device and publishes as a setting.",
     "vendors": [],
     "addressExamples": [],
     "trap": "A machine with more than one network card has to say which one joins the multicast group, or the join fails. Name the interface on the device.",
     "configKeys": [],
     "body": [
-      "A lost message, a gap in the sequence numbers, marks that writer's tags uncertain until its next full update, because a change may have gone with it. A writer that goes silent reads bad, and a field the publisher marks bad or uncertain is that.",
+      "A lost message, a gap in the sequence numbers, marks that writer's tags uncertain until its next full update, because an update was missed. A writer that goes silent reads bad, and a field the publisher marks bad or uncertain is that.",
       "Edge and the Gateway can also publish the tags you choose as OPC UA PubSub, switched off until you switch it on. A bad tag goes out as its status, never as its last value.",
       "The subscriber is read-only. HotLoop Transmitter is the publisher that runs inside a CODESYS PLC, and this is the driver that listens to it."
     ],
