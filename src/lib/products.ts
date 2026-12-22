@@ -149,7 +149,7 @@ export const IOT_FEATURES: Feature[] = [
 
 // What Edge adds on top of IoT.
 export const EDGE_FEATURES: Feature[] = [
-  { name: 'Store and forward', status: 'released', note: 'A dead link leaves no hole in the historian upstream: Edge holds the readings and replays them in order, flagged as historical. It publishes upstream as a Sparkplug B edge node, which is the MQTT standard for industrial data. Off until you switch edge publishing on.' },
+  { name: 'Store and forward', status: 'released', note: 'A dead link leaves no hole in the historian upstream: Edge holds the readings and replays them in order, flagged as historical. It publishes upstream as a Sparkplug B edge node, which is the MQTT standard for industrial data. Sparkplug publishing is on from the first start, and it stays idle until you set a broker and a group.' },
   { name: 'Offline operation', status: 'released', note: 'We booted a real Edge with its uplink pointed at a link that eats every packet, and the screen, a write, a script, a recipe, an automation, and an alarm all worked. A box that reboots mid-outage comes right back. Readings are held in memory first and spill to disk only when the broker stops answering, oldest replayed first, with a cap so a long outage can\'t fill the disk.' },
   { name: 'OPC UA server', status: 'released', note: 'The SCADA you already own sees every tag without a new driver. Secured, and Ignition reads it end to end. It writes the tags you mark writable through the same write gate, and it is on from the first start.' },
   { name: 'OPC UA PubSub publishing', status: 'released', note: 'Edge can publish the tags you choose over OPC UA PubSub, full updates when values change and heartbeats when they don\'t. A bad tag goes out as bad, never as its last value. Off until you switch it on.' },
@@ -162,7 +162,7 @@ export const EDGE_FEATURES: Feature[] = [
 
 // What the Gateway adds on top of Edge.
 export const GATEWAY_FEATURES: Feature[] = [
-  { name: 'Fleet management', status: 'released', note: 'Restart a relay, ask it to re-announce itself, or send it a new device file without anybody driving out to the box. Fleet management knows every Relay you register, and the Fleet screen puts them all in one list. Off until you switch it on.' },
+  { name: 'Fleet management', status: 'released', note: 'Restart a relay, ask it to re-announce itself, or send it a new device file without anybody driving out to the box. Fleet management knows every Relay you register, and you drive it through the API and MCP. Off until you switch it on.' },
   { name: 'Multi-site roll-up', status: 'released', note: 'One Gateway shows totals from every site. A site that\'s offline shows as offline, not as a site with no alarms.' },
   { name: 'Scheduled reports', status: 'released', note: 'Historian numbers on a schedule, as CSV or HTML, stored and emailed. Only good readings count, and every row says how many it threw out.' },
 ];
