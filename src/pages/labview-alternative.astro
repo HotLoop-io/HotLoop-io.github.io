@@ -6,7 +6,7 @@ const extraFaq = [
   { q: 'Does FlowLab have loops, an error wire, and a debugger?', a: 'While and for loops carry a value from one pass to the next, an error travels on a wire of its own, and a run bar gives you highlight execution, probes, breakpoints, and step.' },
   { q: 'Can FlowLab log data for NI tools?', a: 'A TDMS log node writes a file you can open in NI\'s own tools, and a node reads NI hardware.' },
 ];
-const extraMore = [{ label: 'FlowLab in the docs', href: 'https://docs.hotloop.io/flow/flowlab/' }];
+const extraMore = [{ label: 'FlowLab in the docs', href: 'https://hotloop.io/docs/flow/flowlab/' }];
 const ni = `<p>NI describes LabVIEW as a graphical programming environment for automated production, validation, and research test systems (<a href="https://www.ni.com/en/shop/labview.html" rel="noopener">ni.com</a>), and that is the job FlowLab takes on, from the same side of the table.</p>`;
 const bench = `<h2>What's on the test bench, and what it proves</h2>
   <table>
@@ -21,7 +21,7 @@ const bench = `<h2>What's on the test bench, and what it proves</h2>
     </tbody>
   </table>
   <p>FlowLab has 37 node types of its own beside the ones for messages, and the other tabs in the same flow file keep running exactly as they did.</p>`;
-const primitive = `<p>LabVIEW keeps what a primitive does in NI's own table, not in the VI file, so a primitive arrives as a named node wired where it was. Swap it for the FlowLab node that does the same job and the diagram runs. A diagram that guessed would give numbers that look right and are wrong, and on a test bench that is the worst answer there is. <a href="https://docs.hotloop.io/guides/labview-vi-import/">Read the import guide</a>.</p>`;
+const primitive = `<p>LabVIEW keeps what a primitive does in NI's own table, not in the VI file, so a primitive arrives as a named node wired where it was. Swap it for the FlowLab node that does the same job and the diagram runs. A diagram that guessed would give numbers that look right and are wrong, and on a test bench that is the worst answer there is. <a href="https://hotloop.io/docs/guides/labview-vi-import/">Read the import guide</a>.</p>`;
 ---
 
 <AltI18n id="lv" extraFaq={extraFaq} extraMore={extraMore} extraAfter={{ 1: ni, 2: primitive, 3: bench }} />

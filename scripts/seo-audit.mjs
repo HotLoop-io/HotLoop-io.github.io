@@ -282,6 +282,24 @@ for (const [route, links] of linksByRoute) {
   }
 }
 
+// Docs now live at https://hotloop.io/docs/. A leftover docs.hotloop.io URL on a marketing page would send buyers
+// to the old hostname after the cutover. The Terms page is a vendored copy of HotLoop-io/HotLoop-io TERMS.md, so it
+// still names docs.hotloop.io until that canonical file changes.
+{
+  const TEXT = /\.(html|xml|txt)$/i;
+  for (const f of files) {
+    if (!TEXT.test(f)) continue;
+    const rel = '/' + relative(dist, f).split(sep).join('/');
+    if (rel === '/terms/index.html' || rel.endsWith('/terms/index.html')) continue;
+    const body = readFileSync(f, 'utf8');
+    if (body.includes('docs.hotloop.io')) err(rel, 'still names docs.hotloop.io; docs links belong at https://hotloop.io/docs/');
+  }
+  const llms = join(dist, 'llms.txt');
+  if (existsSync(llms) && !readFileSync(llms, 'utf8').includes('https://hotloop.io/docs/')) {
+    err('/llms.txt', 'does not link the documentation at https://hotloop.io/docs/');
+  }
+}
+
 // sitemap + robots
 const sm = files.find((f) => f.endsWith('sitemap-index.xml'));
 if (!sm) err('/', 'no sitemap-index.xml was generated');
