@@ -3,7 +3,8 @@ name: Release
 # hotloop.io is served by nginx on the mothership. A pull request builds the site, runs the audits, builds the image and
 # checks the running container against the build (every page, every redirect, the headers). A version tag (v*) does the
 # same and then pushes the image to GHCR. A pull request to embernet-iac (sites.tf) then rolls it onto the mothership.
-# A plain push to main builds and releases nothing here. docs.hotloop.io is a separate site and is not touched.
+# A plain push to main builds and releases nothing here. The docs themselves are built in HotLoop-io/docs; this image
+# serves them at https://hotloop.io/docs/ by proxying GitHub Pages, the same way it already serves the Helm charts.
 on:
   pull_request:
   push:
