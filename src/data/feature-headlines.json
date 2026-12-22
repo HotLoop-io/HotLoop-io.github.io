@@ -22,7 +22,7 @@
   "Rule blueprints": "Write a rule once and reuse it across every site",
   "Process symbols": "Process symbols that match the P&ID",
   "Equipment entities": "Equipment entities: model a machine once and reuse it everywhere",
-  "Fleet management": "Manage every box in the fleet from one screen",
+  "Fleet management": "Manage every Relay through the API, so nobody drives to the cabinet",
   "OPC UA PubSub publishing": "OPC UA PubSub publishing at line speed",
   "CODESYS symbol access": "CODESYS symbol access with zero tag mapping",
   "Procedures": "Walk a new operator through every step, so the procedure runs the same on every shift",
