@@ -387,7 +387,7 @@
   "gw.s3a": "HotLoop-boardet med levende målere for CPU, minne og disk på noden, med Glass i menyen",
   "gw.s3h": "3. Start og les.",
   "gw.s3p": "Du er innlogget, boksen rapporterer, og målerne er levende.",
-  "gw.more9": "Hvert steg med skjermbilde står i <a href=\"https://hotloop.io/docs/install/#install-from-the-embernet-app-store\">installasjonsveiledningen</a>, og på EmberNet-siden i <a href=\"https://docs.embernet.ai/docs/app-store/hotloop\">HotLoop Gateway på EmberNet</a>. Ikke på EmberNet? Helm og Podman står rett under.",
+  "gw.more9": "Hvert steg med skjermbilde står i <a href=\"https://hotloop.io/docs/install/#install-from-the-embernet-app-store\">installasjonsveiledningen</a>, og på EmberNet-siden i <a href=\"https://embernet.ai/docs/app-store/hotloop\">HotLoop Gateway på EmberNet</a>. Ikke på EmberNet? Helm og Podman står rett under.",
   "gw.h2i": "Helm, fra det publiserte charten.",
   "gw.lede10": "Alle Kubernetes, k3s inkludert. Charten har med sin egen TimescaleDB, genererer databasepassordet, agent-tokenet og en administratorkonto, og beholder alle tre gjennom oppgraderinger, så en oppgradering aldri logger deg ut av ditt eget anlegg.",
   "gw.k8sP": "Charten genererer administratorpassordet, beholder det i release-Secret, og installasjonsnotatene skriver ut kommandoen som leser det tilbake. Åpne Gateway i en nettleser, logg inn, legg til en enhet, oppdag taggene.",

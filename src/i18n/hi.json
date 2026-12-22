@@ -387,7 +387,7 @@
   "gw.s3a": "नोड के CPU, मेमोरी और डिस्क के लाइव गेज वाला HotLoop बोर्ड, मेनू में Glass के साथ",
   "gw.s3h": "3. लॉन्च करें और पढ़ें।",
   "gw.s3p": "आप साइन इन हैं, बॉक्स रिपोर्ट कर रहा है, और गेज लाइव हैं।",
-  "gw.more9": "स्क्रीनशॉट वाला हर चरण <a href=\"https://hotloop.io/docs/install/#install-from-the-embernet-app-store\">इंस्टॉल गाइड</a> में है, और EmberNet की ओर <a href=\"https://docs.embernet.ai/docs/app-store/hotloop\">EmberNet पर HotLoop Gateway</a> में। EmberNet पर नहीं हैं? Helm और Podman ठीक नीचे हैं।",
+  "gw.more9": "स्क्रीनशॉट वाला हर चरण <a href=\"https://hotloop.io/docs/install/#install-from-the-embernet-app-store\">इंस्टॉल गाइड</a> में है, और EmberNet की ओर <a href=\"https://embernet.ai/docs/app-store/hotloop\">EmberNet पर HotLoop Gateway</a> में। EmberNet पर नहीं हैं? Helm और Podman ठीक नीचे हैं।",
   "gw.h2i": "Helm, प्रकाशित चार्ट से।",
   "gw.lede10": "कोई भी Kubernetes, k3s समेत। चार्ट अपना TimescaleDB लाता है, डेटाबेस पासवर्ड, एजेंट टोकन और एडमिन खाता बनाता है, और तीनों को अपग्रेड के पार रखता है, इसलिए अपग्रेड आपको अपने ही प्लांट से कभी लॉग आउट नहीं करता।",
   "gw.k8sP": "चार्ट एडमिन पासवर्ड बनाता है, उसे रिलीज़ Secret में रखता है, और इंस्टॉल नोट वह कमांड छापते हैं जो उसे वापस पढ़ती है। ब्राउज़र में Gateway खोलें, साइन इन करें, एक डिवाइस जोड़ें, उसके टैग खोजें।",

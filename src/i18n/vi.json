@@ -387,7 +387,7 @@
   "gw.s3a": "Board HotLoop với các đồng hồ trực tiếp cho CPU, bộ nhớ và đĩa của nút, với Glass trong menu",
   "gw.s3h": "3. Khởi chạy và đọc.",
   "gw.s3p": "Bạn đã đăng nhập, thiết bị đang báo cáo và các đồng hồ chạy trực tiếp.",
-  "gw.more9": "Mọi bước có ảnh chụp màn hình nằm trong <a href=\"https://hotloop.io/docs/install/#install-from-the-embernet-app-store\">hướng dẫn cài đặt</a>, và phía EmberNet trong <a href=\"https://docs.embernet.ai/docs/app-store/hotloop\">HotLoop Gateway trên EmberNet</a>. Không dùng EmberNet? Helm và Podman ngay bên dưới.",
+  "gw.more9": "Mọi bước có ảnh chụp màn hình nằm trong <a href=\"https://hotloop.io/docs/install/#install-from-the-embernet-app-store\">hướng dẫn cài đặt</a>, và phía EmberNet trong <a href=\"https://embernet.ai/docs/app-store/hotloop\">HotLoop Gateway trên EmberNet</a>. Không dùng EmberNet? Helm và Podman ngay bên dưới.",
   "gw.h2i": "Helm, từ chart đã phát hành.",
   "gw.lede10": "Mọi Kubernetes, kể cả k3s. Chart mang theo TimescaleDB riêng, tạo mật khẩu cơ sở dữ liệu, token tác nhân và tài khoản quản trị, và giữ cả ba qua các lần nâng cấp, nên nâng cấp không bao giờ đăng xuất bạn khỏi nhà máy của chính mình.",
   "gw.k8sP": "Chart tạo mật khẩu quản trị, giữ trong Secret của bản phát hành, và ghi chú cài đặt in ra lệnh đọc lại nó. Mở Gateway trong trình duyệt, đăng nhập, thêm một thiết bị, khám phá các tag của nó.",

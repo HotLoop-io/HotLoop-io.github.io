@@ -387,7 +387,7 @@
   "gw.s3a": "Il board di HotLoop con indicatori in tempo reale di CPU, memoria e disco del nodo, con Glass nel menu",
   "gw.s3h": "3. Avvia e leggi.",
   "gw.s3p": "Hai effettuato l'accesso, il dispositivo riporta i dati e gli indicatori sono in tempo reale.",
-  "gw.more9": "Ogni passaggio con schermata è nella <a href=\"https://hotloop.io/docs/install/#install-from-the-embernet-app-store\">guida all'installazione</a>, e sul lato EmberNet in <a href=\"https://docs.embernet.ai/docs/app-store/hotloop\">HotLoop Gateway su EmberNet</a>. Non usi EmberNet? Helm e Podman sono subito sotto.",
+  "gw.more9": "Ogni passaggio con schermata è nella <a href=\"https://hotloop.io/docs/install/#install-from-the-embernet-app-store\">guida all'installazione</a>, e sul lato EmberNet in <a href=\"https://embernet.ai/docs/app-store/hotloop\">HotLoop Gateway su EmberNet</a>. Non usi EmberNet? Helm e Podman sono subito sotto.",
   "gw.h2i": "Helm, dal chart pubblicato.",
   "gw.lede10": "Qualsiasi Kubernetes, k3s compreso. Il chart porta la sua TimescaleDB, genera la password del database, il token agente e un account amministratore, e li mantiene tutti e tre negli aggiornamenti, così un aggiornamento non ti disconnette mai dal tuo stabilimento.",
   "gw.k8sP": "Il chart genera la password amministratore, la conserva nel Secret della release, e le note di installazione stampano il comando che la rilegge. Apri il Gateway in un browser, accedi, aggiungi un dispositivo, scopri i suoi tag.",

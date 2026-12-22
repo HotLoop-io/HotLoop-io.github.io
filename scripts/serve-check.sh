@@ -149,5 +149,16 @@ if [ -n "${DOCS_REDIRECT:-}" ]; then
   [ "$code" = 301 ] && [ "$loc" = "https://hotloop.io/docs/gateway/overview/?x=1" ] && ok || bad "docs.hotloop.io forward: $code $loc"
 fi
 
+# 12. a product's section address and /docs/intro land on a real page (DOCS=1), so no address a reader types answers 404.
+if [ -n "${DOCS:-}" ]; then
+  for pair in "/docs/gateway/|/docs/gateway/overview/" "/docs/es/iot|/docs/es/iot/overview/" "/docs/intro|/docs/"; do
+    from=${pair%%|*}; to=${pair##*|}
+    hdr=$(c -o /dev/null -D - -w 'code=%{http_code}\n' "$@" "$base$from")
+    code=$(sed -n 's/^code=//p' <<<"$hdr")
+    loc=$(grep -i '^location:' <<<"$hdr" | tr -d '\r' | sed 's/^[Ll]ocation: //')
+    [ "$code" = 301 ] && [ "$loc" = "$to" ] && ok || bad "$from -> $code $loc (want 301 $to)"
+  done
+fi
+
 echo "serve-check: $pass passed, $fail failed"
 [ "$fail" = 0 ]
