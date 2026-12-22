@@ -58,7 +58,7 @@
         },
         {
           "label": "OPC UA to MQTT as Sparkplug B, step by step",
-          "href": "https://docs.hotloop.io/guides/opc-ua-to-mqtt/"
+          "href": "https://hotloop.io/docs/guides/opc-ua-to-mqtt/"
         },
         {
           "label": "Every integration and how far it has been proven",

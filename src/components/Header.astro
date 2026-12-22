@@ -33,7 +33,7 @@ const active = (href: string) => path === href || path.startsWith(href);
       {links.map((l) => (
         <a href={to(l.href)} aria-current={active(l.href) ? 'page' : undefined}>{l.label}</a>
       ))}
-      <a href="https://docs.hotloop.io">{t('c.docs')}</a>
+      <a href="https://hotloop.io/docs/">{t('c.docs')}</a>
     </nav>
 
     <div class="actions">
@@ -49,7 +49,7 @@ const active = (href: string) => path === href || path.startsWith(href);
         </summary>
         <nav aria-label={t('c.mobile')} class="sheet">
           {links.map((l) => <a href={to(l.href)}>{l.label}</a>)}
-          <a href="https://docs.hotloop.io">{t('c.docs')}</a>
+          <a href="https://hotloop.io/docs/">{t('c.docs')}</a>
           <a href="https://github.com/HotLoop-io">GitHub</a>
         </nav>
       </details>

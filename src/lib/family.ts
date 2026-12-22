@@ -6,7 +6,7 @@ import { CURRENT, CASCADE, TRANSMITTER, CODESYS } from './products';
 export const FAMILY_SENTENCE =
   'Pick the one product that fits the job instead of paying for a suite. HotLoop is eight products for the plant floor: IoT, Edge, Gateway and Relay grow with a site, while Flow draws logic, Cascade runs workflows, HotLoop for CODESYS adds PLC screens and Transmitter sends PLC values out.';
 
-const DOCS = 'https://docs.hotloop.io';
+const DOCS = 'https://hotloop.io/docs';
 
 export type Member = {
   id: string;
@@ -37,7 +37,7 @@ export const LINES = [
       core('iot', 'HotLoop IoT', '/iot/', 'Collect PLC data and automate one machine on a low-cost box.'),
       core('edge', 'HotLoop Edge', '/edge/', 'Everything in IoT, plus operator screens at the machine.'),
       core('gateway', 'HotLoop Gateway', '/gateway/', 'Everything, for the whole site.'),
-      // The id stays edge-relay because the docs still live at docs.hotloop.io/edge-relay/.
+      // The id stays edge-relay because the docs still live at hotloop.io/docs/edge-relay/.
       core('edge-relay', 'HotLoop Relay', '/relay/', 'Reads your equipment and sends the data on, even through a dropped link.'),
     ],
   },

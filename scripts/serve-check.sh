@@ -11,6 +11,7 @@
 # right place; www forwards; an unknown path is a real 404; HSTS with preload and the security headers are on; a
 # directory without its slash gets a 301; /sitemap.xml lists only pages that answer 200; the bot rules; and, with
 # CHARTS=1, the five Helm chart repositories answer (through GitHub Pages, whether or not hotloop.io is still the org site's custom domain).
+# DOCS=1, /docs/ answers 200 through the GitHub Pages proxy. DOCS_REDIRECT=1, Host docs.hotloop.io answers a 301 to https://hotloop.io/docs/.
 # Exits non-zero if anything fails.
 set -u
 base=${1:?usage: serve-check.sh <base-url> [curl args]}; shift
@@ -110,6 +111,12 @@ for ua in 'Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.ht
   [ "$(code_of -A "$ua")" = 200 ] && ok || bad "user agent '$ua' is not served"
 done
 
+# 8b. /docs without its slash is a 301 to /docs/, the same as every other directory on this site.
+hdr=$(c -o /dev/null -D - -w 'code=%{http_code}\n' "$@" "$base/docs")
+code=$(sed -n 's/^code=//p' <<<"$hdr")
+loc=$(grep -i '^location:' <<<"$hdr" | tr -d '\r' | sed 's/^[Ll]ocation: //')
+[ "$code" = 301 ] && [ "${loc#https://hotloop.io}" = "/docs/" ] && ok || bad "/docs -> $code $loc (want 301 /docs/)"
+
 # 9. the chart repositories (CHARTS=1): each index.yaml answers 200 with a chart list, a chart archive downloads for the
 #    newest version it names, and helm's own user agent is not refused there.
 if [ -n "${CHARTS:-}" ]; then
@@ -123,6 +130,23 @@ if [ -n "${CHARTS:-}" ]; then
   done
   hdr=$(c -o /dev/null -D - -w 'code=%{http_code}\n' "$@" "$base/hotloop")
   [ "$(sed -n 's/^code=//p' <<<"$hdr")" = 301 ] && ok || bad "/hotloop without its slash is not a 301"
+fi
+
+# 10. the documentation proxy (DOCS=1): /docs/ answers 200 with a docs page, after the companion docs build is live
+#     on GitHub Pages under /docs/.
+if [ -n "${DOCS:-}" ]; then
+  code=$(c -o /tmp/serve-check-docs.$$ -w '%{http_code}' "$@" "$base/docs/")
+  [ "$code" = 200 ] && grep -qi 'HotLoop' /tmp/serve-check-docs.$$ && ok || bad "/docs/ -> $code (want the documentation)"
+  rm -f /tmp/serve-check-docs.$$
+fi
+
+# 11. the old docs hostname (DOCS_REDIRECT=1): once Traefik sends docs.hotloop.io to this pod, every path 301s to
+#     the same path under https://hotloop.io/docs/.
+if [ -n "${DOCS_REDIRECT:-}" ]; then
+  hdr=$(c -o /dev/null -D - -w 'code=%{http_code}\n' -H 'Host: docs.hotloop.io' "$base/gateway/overview/?x=1")
+  code=$(sed -n 's/^code=//p' <<<"$hdr")
+  loc=$(grep -i '^location:' <<<"$hdr" | tr -d '\r' | sed 's/^[Ll]ocation: //')
+  [ "$code" = 301 ] && [ "$loc" = "https://hotloop.io/docs/gateway/overview/?x=1" ] && ok || bad "docs.hotloop.io forward: $code $loc"
 fi
 
 echo "serve-check: $pass passed, $fail failed"
