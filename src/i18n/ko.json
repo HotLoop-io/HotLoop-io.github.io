@@ -387,7 +387,7 @@
   "gw.s3a": "노드의 CPU, 메모리, 디스크 실시간 게이지가 있는 HotLoop 보드, 메뉴에 Glass 표시",
   "gw.s3h": "3. 실행하고 읽습니다.",
   "gw.s3p": "로그인된 상태이고, 장비가 보고 중이며, 게이지가 실시간으로 움직입니다.",
-  "gw.more9": "스크린샷이 있는 모든 단계는 <a href=\"https://hotloop.io/docs/install/#install-from-the-embernet-app-store\">설치 가이드</a>에 있고, EmberNet 쪽은 <a href=\"https://docs.embernet.ai/docs/app-store/hotloop\">EmberNet의 HotLoop Gateway</a>에 있습니다. EmberNet을 쓰지 않나요? Helm과 Podman이 바로 아래에 있습니다.",
+  "gw.more9": "스크린샷이 있는 모든 단계는 <a href=\"https://hotloop.io/docs/install/#install-from-the-embernet-app-store\">설치 가이드</a>에 있고, EmberNet 쪽은 <a href=\"https://embernet.ai/docs/app-store/hotloop\">EmberNet의 HotLoop Gateway</a>에 있습니다. EmberNet을 쓰지 않나요? Helm과 Podman이 바로 아래에 있습니다.",
   "gw.h2i": "공개된 차트로 설치하는 Helm.",
   "gw.lede10": "k3s를 포함한 모든 Kubernetes. 차트가 자체 TimescaleDB를 가져오고, 데이터베이스 비밀번호, 에이전트 토큰, 관리자 계정을 생성하며, 업그레이드 중에도 세 가지를 모두 유지하므로 업그레이드로 내 공장에서 로그아웃되는 일은 없습니다.",
   "gw.k8sP": "차트는 관리자 비밀번호를 생성해 릴리스 Secret에 보관하고, 설치 안내가 이를 다시 읽는 명령을 출력합니다. 브라우저에서 Gateway를 열고, 로그인하고, 장치를 추가하고, 태그를 검색하세요.",

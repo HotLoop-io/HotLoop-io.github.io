@@ -387,7 +387,7 @@
   "gw.s3a": "The HotLoop board with live gauges for CPU, memory, and disk on the node, with Glass in the menu",
   "gw.s3h": "3. Launch and read.",
   "gw.s3p": "You are signed in, the box is reporting, and the gauges are live.",
-  "gw.more9": "Every step with a screenshot is in the <a href=\"https://hotloop.io/docs/install/#install-from-the-embernet-app-store\">install guide</a>, and on the EmberNet side in <a href=\"https://docs.embernet.ai/docs/app-store/hotloop\">HotLoop Gateway on EmberNet</a>. Not on EmberNet? Helm and Podman are right below.",
+  "gw.more9": "Every step with a screenshot is in the <a href=\"https://hotloop.io/docs/install/#install-from-the-embernet-app-store\">install guide</a>, and on the EmberNet side in <a href=\"https://embernet.ai/docs/app-store/hotloop\">HotLoop Gateway on EmberNet</a>. Not on EmberNet? Helm and Podman are right below.",
   "gw.h2i": "Install with Helm from the published chart in one command",
   "gw.lede10": "Any Kubernetes, k3s included. The chart brings its own TimescaleDB, generates the database password, the agent token and an admin account, and keeps all three across upgrades, so an upgrade never logs you out of your own plant.",
   "gw.k8sP": "The chart generates the admin password, keeps it in the release Secret, and the install notes print the command that reads it back. Open the Gateway in a browser, sign in, add a device, discover its tags.",

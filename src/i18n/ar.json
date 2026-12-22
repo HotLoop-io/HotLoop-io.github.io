@@ -387,7 +387,7 @@
   "gw.s3a": "لوحة HotLoop مع مؤشرات حية لوحدة المعالجة والذاكرة والقرص على العقدة، مع Glass في القائمة",
   "gw.s3h": "3. شغّل واقرأ.",
   "gw.s3p": "أنت مسجَّل الدخول، والجهاز يبلّغ، والمؤشرات حية.",
-  "gw.more9": "كل خطوة مع لقطة شاشة في <a href=\"https://hotloop.io/docs/install/#install-from-the-embernet-app-store\">دليل التثبيت</a>، وعلى جانب EmberNet في <a href=\"https://docs.embernet.ai/docs/app-store/hotloop\">HotLoop Gateway على EmberNet</a>. لست على EmberNet؟ Helm وPodman تحت مباشرة.",
+  "gw.more9": "كل خطوة مع لقطة شاشة في <a href=\"https://hotloop.io/docs/install/#install-from-the-embernet-app-store\">دليل التثبيت</a>، وعلى جانب EmberNet في <a href=\"https://embernet.ai/docs/app-store/hotloop\">HotLoop Gateway على EmberNet</a>. لست على EmberNet؟ Helm وPodman تحت مباشرة.",
   "gw.h2i": "Helm، من الـ chart المنشور.",
   "gw.lede10": "أي Kubernetes، بما فيه k3s. يأتي الـ chart بقاعدة TimescaleDB خاصة به، ويولّد كلمة مرور قاعدة البيانات ورمز الوكيل وحساب مسؤول، ويحتفظ بالثلاثة عبر الترقيات، فلا تُخرجك الترقية أبدًا من مصنعك.",
   "gw.k8sP": "يولّد الـ chart كلمة مرور المسؤول ويحتفظ بها في Secret الإصدار، وتطبع ملاحظات التثبيت الأمر الذي يقرؤها. افتح Gateway في متصفح، وسجّل الدخول، وأضف جهازًا، واكتشف وسومه.",

@@ -387,7 +387,7 @@
   "gw.s3a": "ノードの CPU、メモリ、ディスクのライブゲージがある HotLoop ボード、メニューに Glass がある",
   "gw.s3h": "3. 起動して読む。",
   "gw.s3p": "サインイン済みで、機器が報告しており、ゲージはライブです。",
-  "gw.more9": "スクリーンショット付きの全手順は<a href=\"https://hotloop.io/docs/install/#install-from-the-embernet-app-store\">インストールガイド</a>に、EmberNet 側は <a href=\"https://docs.embernet.ai/docs/app-store/hotloop\">EmberNet の HotLoop Gateway</a> にあります。EmberNet をお使いでないなら、すぐ下に Helm と Podman があります。",
+  "gw.more9": "スクリーンショット付きの全手順は<a href=\"https://hotloop.io/docs/install/#install-from-the-embernet-app-store\">インストールガイド</a>に、EmberNet 側は <a href=\"https://embernet.ai/docs/app-store/hotloop\">EmberNet の HotLoop Gateway</a> にあります。EmberNet をお使いでないなら、すぐ下に Helm と Podman があります。",
   "gw.h2i": "公開済みのチャートから Helm で。",
   "gw.lede10": "k3s を含むあらゆる Kubernetes。チャートは独自の TimescaleDB を持ち、データベースのパスワード、エージェントトークン、管理者アカウントを生成し、アップグレードをまたいで 3 つとも保持するので、アップグレードで自分のプラントからログアウトされることはありません。",
   "gw.k8sP": "チャートは管理者パスワードを生成してリリースの Secret に保管し、インストールノートがそれを読み出すコマンドを表示します。ブラウザーで Gateway を開き、サインインして、デバイスを追加し、タグを検出してください。",

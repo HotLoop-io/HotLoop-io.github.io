@@ -387,7 +387,7 @@
   "gw.s3a": "Board на HotLoop с живи индикатори за процесор, памет и диск на възела, с Glass в менюто",
   "gw.s3h": "3. Стартирайте и четете.",
   "gw.s3p": "Влезли сте, устройството докладва и индикаторите са живи.",
-  "gw.more9": "Всяка стъпка със снимка на екрана е в <a href=\"https://hotloop.io/docs/install/#install-from-the-embernet-app-store\">ръководството за инсталиране</a>, а от страна на EmberNet в <a href=\"https://docs.embernet.ai/docs/app-store/hotloop\">HotLoop Gateway в EmberNet</a>. Не сте в EmberNet? Helm и Podman са точно отдолу.",
+  "gw.more9": "Всяка стъпка със снимка на екрана е в <a href=\"https://hotloop.io/docs/install/#install-from-the-embernet-app-store\">ръководството за инсталиране</a>, а от страна на EmberNet в <a href=\"https://embernet.ai/docs/app-store/hotloop\">HotLoop Gateway в EmberNet</a>. Не сте в EmberNet? Helm и Podman са точно отдолу.",
   "gw.h2i": "Helm, от публикувания чарт.",
   "gw.lede10": "Всеки Kubernetes, включително k3s. Чартът носи собствена TimescaleDB, генерира паролата на базата данни, токена на агента и администраторски акаунт и запазва и трите при надграждане, така че надграждането никога не ви изкарва от собствения ви завод.",
   "gw.k8sP": "Чартът генерира администраторската парола, пази я в Secret на версията, а бележките към инсталацията отпечатват командата, която я чете обратно. Отворете Gateway в браузър, влезте, добавете устройство, открийте таговете му.",

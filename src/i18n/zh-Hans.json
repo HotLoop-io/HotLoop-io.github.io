@@ -387,7 +387,7 @@
   "gw.s3a": "带有节点 CPU、内存和磁盘实时仪表的 HotLoop board，菜单中有 Glass",
   "gw.s3h": "3. 启动并读取。",
   "gw.s3p": "您已登录，设备在上报，仪表是实时的。",
-  "gw.more9": "每一步的截图都在<a href=\"https://hotloop.io/docs/install/#install-from-the-embernet-app-store\">安装指南</a>里，EmberNet 一侧则在 <a href=\"https://docs.embernet.ai/docs/app-store/hotloop\">EmberNet 上的 HotLoop Gateway</a>。不在 EmberNet 上？Helm 和 Podman 就在下面。",
+  "gw.more9": "每一步的截图都在<a href=\"https://hotloop.io/docs/install/#install-from-the-embernet-app-store\">安装指南</a>里，EmberNet 一侧则在 <a href=\"https://embernet.ai/docs/app-store/hotloop\">EmberNet 上的 HotLoop Gateway</a>。不在 EmberNet 上？Helm 和 Podman 就在下面。",
   "gw.h2i": "Helm，用已发布的 chart。",
   "gw.lede10": "任何 Kubernetes，包括 k3s。chart 自带 TimescaleDB，生成数据库密码、代理令牌和管理员账号，并在升级中保留这三样，所以升级不会把您从自己的工厂里登出。",
   "gw.k8sP": "chart 生成管理员密码，存在发布的 Secret 里，安装说明会打印读取它的命令。在浏览器里打开 Gateway，登录，添加一台设备，发现它的点位。",

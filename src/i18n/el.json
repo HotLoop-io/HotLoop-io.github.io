@@ -387,7 +387,7 @@
   "gw.s3a": "Το board του HotLoop με ζωντανούς δείκτες CPU, μνήμης και δίσκου του κόμβου, με το Glass στο μενού",
   "gw.s3h": "3. Ανοίξτε και διαβάστε.",
   "gw.s3p": "Είστε συνδεδεμένοι, το κουτί αναφέρει και οι δείκτες είναι ζωντανοί.",
-  "gw.more9": "Κάθε βήμα με στιγμιότυπο είναι στον <a href=\"https://hotloop.io/docs/install/#install-from-the-embernet-app-store\">οδηγό εγκατάστασης</a>, και από την πλευρά του EmberNet στο <a href=\"https://docs.embernet.ai/docs/app-store/hotloop\">HotLoop Gateway στο EmberNet</a>. Δεν είστε στο EmberNet; Το Helm και το Podman είναι ακριβώς από κάτω.",
+  "gw.more9": "Κάθε βήμα με στιγμιότυπο είναι στον <a href=\"https://hotloop.io/docs/install/#install-from-the-embernet-app-store\">οδηγό εγκατάστασης</a>, και από την πλευρά του EmberNet στο <a href=\"https://embernet.ai/docs/app-store/hotloop\">HotLoop Gateway στο EmberNet</a>. Δεν είστε στο EmberNet; Το Helm και το Podman είναι ακριβώς από κάτω.",
   "gw.h2i": "Helm, από το δημοσιευμένο chart.",
   "gw.lede10": "Οποιοδήποτε Kubernetes, και το k3s. Το chart φέρνει τη δική του TimescaleDB, δημιουργεί τον κωδικό της βάσης δεδομένων, το token του πράκτορα και έναν λογαριασμό διαχειριστή, και κρατά και τα τρία στις αναβαθμίσεις, οπότε μια αναβάθμιση δεν σας αποσυνδέει ποτέ από το δικό σας εργοστάσιο.",
   "gw.k8sP": "Το chart δημιουργεί τον κωδικό διαχειριστή, τον κρατά στο Secret της έκδοσης, και οι σημειώσεις εγκατάστασης τυπώνουν την εντολή που τον διαβάζει πίσω. Ανοίξτε το Gateway σε πρόγραμμα περιήγησης, συνδεθείτε, προσθέστε μια συσκευή, ανακαλύψτε τα tags της.",
