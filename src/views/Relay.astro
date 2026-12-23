@@ -6,7 +6,7 @@ import { ignitionLink, ewonLink, telegrafLink, redLionFlexLink } from '../data/c
 import FamilyLine from '../components/FamilyLine.astro';
 import JsonLd from '../components/JsonLd.astro';
 import CardDetail from '../components/CardDetail.astro';
-import { product } from '../lib/products';
+import { product, CHART_VERSION } from '../lib/products';
 import { forPage } from '../i18n/page';
 
 const { t, rich, to } = forPage(Astro.url.pathname);
@@ -101,7 +101,7 @@ const v = latest.data.version;
 <pre><code>helm repo add hotloop https://hotloop.io/hotloop
 helm repo update
 helm install press-line-3 hotloop/hotloop-relay \
-  --version {v} --namespace hotloop --create-namespace \
+  --version {CHART_VERSION} --namespace hotloop --create-namespace \
   --set edgePublish.broker=tcp://gateway.plant.local:1883 \
   --set edgePublish.group=Plant1 \
   -f devices.yaml</code></pre>

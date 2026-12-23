@@ -13,7 +13,12 @@
 export type Status = 'released' | 'main' | 'building' | 'planned';
 
 // The one published version. Change it here when the next release ships.
-export const CURRENT = '4.31.3';
+export const CURRENT = '4.32.10';
+
+// The newest HotLoop core chart in the hotloop.io chart index, which is what `helm install --version` can fetch.
+// A release that builds amd64 only keeps its charts out of the index until the multi-arch build that follows it,
+// so this trails CURRENT while one is in flight. release-fresh.mjs fails when the index holds a newer one.
+export const CHART_VERSION = '4.32.4';
 
 export const STATUS: Record<Status, { label: string; chip: 'ok' | 'info' | 'warn' | 'none' }> = {
   released: { label: 'Available now', chip: 'ok' },
@@ -171,7 +176,7 @@ export const GATEWAY_FEATURES: Feature[] = [
 // so it lives beside PRODUCTS. 0.1.1 was its first release, 1.0.0 the editor and identity
 // release. A 0.1.0 tag exists and never published anything. The repository is private, the
 // image and chart are public. Change it here when the next release ships.
-export const CASCADE = '1.8.2';
+export const CASCADE = '1.9.4';
 
 // HotLoop Transmitter is its own release line: a CODESYS library (HotLoop-io/hotloop-transmitter)
 // that publishes PLC values as OPC UA PubSub. 1.3.0 shipped on 2026-11-24 (1.2.0 on 2026-11-23). The repository is private,
