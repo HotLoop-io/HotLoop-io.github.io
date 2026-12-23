@@ -7,7 +7,7 @@ import CardDetail from '../components/CardDetail.astro';
 import FamilyLine from '../components/FamilyLine.astro';
 import JsonLd from '../components/JsonLd.astro';
 import FeatureList from '../components/FeatureList.astro';
-import { CURRENT, EDGE_FEATURES } from '../lib/products';
+import { CURRENT, EDGE_FEATURES, CHART_VERSION } from '../lib/products';
 import { forPage } from '../i18n/page';
 
 const { locale, t, rich, to } = forPage(Astro.url.pathname);
@@ -122,7 +122,7 @@ const { locale, t, rich, to } = forPage(Astro.url.pathname);
           <h3>{t('iot.hK8s')}</h3>
 <pre><code>helm repo add hotloop https://hotloop.io/hotloop
 helm repo update
-helm install hotloop hotloop/hotloop-edge --version {CURRENT} \
+helm install hotloop hotloop/hotloop-edge --version {CHART_VERSION} \
   --namespace hotloop --create-namespace</code></pre>
           <p class="muted">{t('edge.k8sP')}</p>
         </div>

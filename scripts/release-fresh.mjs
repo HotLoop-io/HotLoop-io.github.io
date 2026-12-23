@@ -10,7 +10,7 @@
 //
 // The indexes are served from hotloop.io itself, so no token and no private repo is read. A
 // release is live when its chart is in the index, which is the last thing a release publishes.
-import { readdirSync } from 'node:fs';
+import { readdirSync, readFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -41,6 +41,14 @@ for (const { dir, index, name } of LINES) {
   const mine = notes.at(-1);
   if (cmp(live, mine) > 0) failures.push(`${name}: ${live} is live and the newest note on this site is ${mine}. Add src/content/releases/${dir}/${live}.md and bump the version constant in src/lib/products.ts.`);
   else console.log(`${name}: ${mine} on the site, ${live} live`);
+  // The install snippets pin CHART_VERSION, the newest core chart the index serves. A release that builds amd64 only stays out
+  // of the index until its multi-arch build, so CHART_VERSION can trail CURRENT, and it must never trail the index itself.
+  if (dir === 'core') {
+    const pinned = /export const CHART_VERSION = '([\d.]+)'/.exec(readFileSync(resolve(root, 'src/lib/products.ts'), 'utf8'))?.[1];
+    if (!pinned) failures.push('HotLoop core: CHART_VERSION is missing from src/lib/products.ts');
+    else if (cmp(live, pinned) > 0) failures.push(`HotLoop core: the chart index serves ${live} and the install snippets pin ${pinned}. Bump CHART_VERSION in src/lib/products.ts.`);
+    else if (cmp(pinned, live) > 0) failures.push(`HotLoop core: the install snippets pin ${pinned} and the chart index only serves ${live}, so helm install would not find it. Lower CHART_VERSION in src/lib/products.ts.`);
+  }
 }
 
 // HotLoop Transmitter has no chart and no index. Its files are served from
