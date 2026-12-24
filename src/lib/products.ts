@@ -13,12 +13,12 @@
 export type Status = 'released' | 'main' | 'building' | 'planned';
 
 // The one published version. Change it here when the next release ships.
-export const CURRENT = '4.32.23';
+export const CURRENT = '4.32.24';
 
 // The newest HotLoop core chart in the hotloop.io chart index, which is what `helm install --version` can fetch.
 // A release that builds amd64 only keeps its charts out of the index until the multi-arch build that follows it,
 // so this trails CURRENT while one is in flight. release-fresh.mjs fails when the index holds a newer one.
-export const CHART_VERSION = '4.32.18';
+export const CHART_VERSION = '4.32.24';
 
 export const STATUS: Record<Status, { label: string; chip: 'ok' | 'info' | 'warn' | 'none' }> = {
   released: { label: 'Available now', chip: 'ok' },
