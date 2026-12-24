@@ -25,14 +25,11 @@ export type AltCopy = {
 
 const ctas = (extra: { label: string; href: string }[] = []): AltCta[] => [
   { label: 'Set up a free demo', href: IOT, primary: true },
-  { label: 'Set up a free demo', href: IOT },
   ...extra,
 ];
 
 const withInstall = (): AltCta[] => [
   { label: 'Set up a free demo', href: IOT, primary: true },
-  { label: 'Set up a free demo', href: IOT },
-  { label: 'Set up a free demo', href: IOT },
 ];
 
 export const PAGES: AltCopy[] = [
