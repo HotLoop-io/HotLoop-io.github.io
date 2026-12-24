@@ -1160,7 +1160,6 @@
   "pr.ethernet-ip.b1": "Der Datentyp kommt vom Tag oder von einem expliziten Suffix, das Vorrang hat.",
   "pr.ethernet-ip.b2": "Lesezugriffe werden gebündelt und fallen auf Einzelzugriffe zurück, wenn ein Bündel scheitert, sodass ein schlechter Tag-Pfad die anderen neunzehn nicht blind macht.",
   "pr.ethernet-ip.trap": "Die Steuerung weist einen Lesezugriff ab, dessen deklarierter Typ nicht passt, also muss der Typ irgendwoher kommen. Unbekannt fällt auf ein REAL zurück, was die meisten Prozesswerte sind.",
-  "pr.ethernet-ip.nvn": "Prüfen Sie bei der Inbetriebnahme einen Wert, den Sie an der Steuerung schon kennen, bevor Sie einem Bildschirm trauen.",
   "pr.s7comm.va1": "Dekodier- und Kodiertests auf Frame-Ebene",
   "pr.s7comm.va2": "Auf einem Bare-Metal-Host ausgeführt (2026-11-17)",
   "pr.s7comm.sum": "Siemens S7-300, S7-400, S7-1200 und S7-1500, über ISO-on-TCP nach Rack und Steckplatz.",

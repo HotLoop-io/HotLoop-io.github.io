@@ -1160,7 +1160,6 @@
   "pr.ethernet-ip.b1": "Il tipo di dato viene dal tag, o da un suffisso esplicito, che prevale.",
   "pr.ethernet-ip.b2": "Le letture sono raggruppate, con ripiego su letture singole quando un gruppo fallisce, così un percorso di tag sbagliato non acceca gli altri diciannove.",
   "pr.ethernet-ip.trap": "Il controllore rifiuta una lettura il cui tipo dichiarato non corrisponde, quindi il tipo deve venire da qualche parte. Sconosciuto ripiega su un REAL, che è ciò che sono la maggior parte dei valori di processo.",
-  "pr.ethernet-ip.nvn": "Alla messa in servizio controlla un valore che conosci già sul controllore prima di fidarti di una schermata.",
   "pr.s7comm.va1": "Test di decodifica e codifica a livello di frame",
   "pr.s7comm.va2": "Eseguito su un host con hardware nudo (2026-11-17)",
   "pr.s7comm.sum": "Siemens S7-300, S7-400, S7-1200 e S7-1500, su ISO-on-TCP per rack e slot.",

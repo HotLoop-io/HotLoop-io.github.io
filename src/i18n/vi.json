@@ -1160,7 +1160,6 @@
   "pr.ethernet-ip.b1": "Kiểu dữ liệu đến từ tag, hoặc từ một hậu tố tường minh, hậu tố được ưu tiên.",
   "pr.ethernet-ip.b2": "Các lần đọc được gộp lô, rồi quay về đọc đơn khi một lô thất bại, nên một đường dẫn tag xấu không làm mù mười chín tag còn lại.",
   "pr.ethernet-ip.trap": "Bộ điều khiển từ chối một lần đọc có kiểu khai báo không khớp, nên kiểu phải đến từ đâu đó. Không rõ sẽ quay về REAL, loại mà hầu hết giá trị quá trình thuộc về.",
-  "pr.ethernet-ip.nvn": "Hãy kiểm tra khi đưa vào vận hành một giá trị bạn đã biết trên bộ điều khiển trước khi tin vào một màn hình.",
   "pr.s7comm.va1": "Kiểm thử giải mã và mã hóa ở mức khung",
   "pr.s7comm.va2": "Chạy trên một host phần cứng trần (2026-11-17)",
   "pr.s7comm.sum": "Siemens S7-300, S7-400, S7-1200 và S7-1500, qua ISO-on-TCP theo rack và khe.",

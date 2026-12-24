@@ -1160,7 +1160,6 @@
   "pr.ethernet-ip.b1": "Datatypen kommer fra taggen, eller fra et eksplisitt suffiks, som vinner.",
   "pr.ethernet-ip.b2": "Lesinger samles, med tilbakefall til enkeltlesinger når en samling feiler, så én dårlig taggbane ikke gjør de nitten andre blinde.",
   "pr.ethernet-ip.trap": "Kontrolleren avviser en lesing der den deklarerte typen ikke stemmer, så typen må komme fra et sted. Ukjent faller tilbake til en REAL, som de fleste prosessverdier er.",
-  "pr.ethernet-ip.nvn": "Sjekk en verdi du allerede kjenner på kontrolleren ved igangkjøring før du stoler på en skjerm.",
   "pr.s7comm.va1": "Tester av dekoding og koding på rammenivå",
   "pr.s7comm.va2": "Kjørt på en vert med bar maskinvare (2026-11-17)",
   "pr.s7comm.sum": "Siemens S7-300, S7-400, S7-1200 og S7-1500, over ISO-on-TCP etter rack og spor.",
