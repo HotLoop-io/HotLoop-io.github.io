@@ -836,7 +836,7 @@
   {
     "id": "box-health",
     "name": "Box health",
-    "h1": "Get Box health device data into HotLoop with zero glue code",
+    "h1": "Get box health data into HotLoop with zero glue code",
     "aka": [
       "Box health",
       "Host health"
