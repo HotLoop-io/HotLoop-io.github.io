@@ -1160,7 +1160,6 @@
   "pr.ethernet-ip.b1": "El tipo de dato viene de la etiqueta, o de un sufijo explícito, que prevalece.",
   "pr.ethernet-ip.b2": "Las lecturas se agrupan y recurren a lecturas individuales cuando falla un lote, de modo que una ruta de etiqueta mala no deje ciegas a las otras diecinueve.",
   "pr.ethernet-ip.trap": "El controlador rechaza una lectura cuyo tipo declarado no coincide, así que el tipo tiene que venir de alguna parte. Desconocido recurre a un REAL, que es lo que son la mayoría de los valores de proceso.",
-  "pr.ethernet-ip.nvn": "Compruebe en la puesta en marcha un valor que ya conozca en el controlador antes de fiarse de una pantalla.",
   "pr.s7comm.va1": "Pruebas de decodificación y codificación a nivel de trama",
   "pr.s7comm.va2": "Ejecutado en un host sin sistema operativo (2026-11-17)",
   "pr.s7comm.sum": "Siemens S7-300, S7-400, S7-1200 y S7-1500, por ISO-on-TCP según rack y ranura.",

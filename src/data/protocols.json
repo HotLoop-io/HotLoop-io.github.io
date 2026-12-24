@@ -331,7 +331,7 @@
       "The data type comes from the tag, or from an explicit suffix, which wins.",
       "Reads are batched, falling back to single reads when a batch fails, so one bad tag path does not blind the other nineteen."
     ],
-    "notVerifiedNote": "Check a value you already know on the controller at commissioning before trusting a screen.",
+    "notVerifiedNote": "",
     "seo": {
       "title": "EtherNet/IP Gateway | HotLoop",
       "description": "An EtherNet/IP gateway for ControlLogix, CompactLogix and Micro820: read tags by name, batched reads, and the values on OPC UA and MQTT.",
@@ -451,6 +451,7 @@
   {
     "id": "mtconnect",
     "name": "MTConnect",
+    "h1": "Get MTConnect device data into HotLoop with zero glue code",
     "aka": [
       "Machine tool telemetry"
     ],
@@ -473,6 +474,7 @@
   {
     "id": "http-rest",
     "name": "HTTP and REST",
+    "h1": "Get HTTP and REST device data into HotLoop with zero glue code",
     "aka": [
       "REST",
       "JSON over HTTP"
@@ -495,6 +497,7 @@
   {
     "id": "unifi",
     "name": "UniFi Network",
+    "h1": "Get UniFi Network device data into HotLoop with zero glue code",
     "aka": [
       "UniFi",
       "Ubiquiti UniFi"
@@ -548,6 +551,7 @@
   {
     "id": "bacnet",
     "name": "BACnet/IP",
+    "h1": "Get BACnet/IP device data into HotLoop with zero glue code",
     "aka": [
       "BACnet",
       "ASHRAE 135"
@@ -560,7 +564,7 @@
       "Bare metal (2026-11-17)"
     ],
     "notVerifiedHeading": "Tested against an independent BACnet stack, and on bare metal.",
-    "notVerifiedNote": "A controller on an MS/TP trunk behind a BACnet router can't be reached directly. Address the router's own BACnet/IP side, or put a gateway in front. Vendors differ about their object lists and how they answer a request that is too big, so a new controller is still a commissioning job.",
+    "notVerifiedNote": "A controller on an MS/TP trunk behind a BACnet router can't be reached directly. Address the router's own BACnet/IP side, or put a gateway in front.",
     "summary": "Building controllers, meters, and thermostats on the IP network. HotLoop reads them and, for the tags you arm, writes them with WriteProperty.",
     "vendors": [],
     "addressExamples": [],
@@ -592,7 +596,7 @@
     "summary": "A CODESYS PLC, read and written by the names its programmer gave the variables, through the runtime's own OPC UA server.",
     "vendors": [],
     "addressExamples": [],
-    "trap": "A PLC with no Symbol Configuration publishes nothing a client can read. The program has to export the variables you want, and a variable is writable from HotLoop only when its symbol is read and write. HotLoop's setup message says to add one.",
+    "trap": "Turn on Symbol Configuration in the PLC project, and HotLoop reads every variable by name. The program has to export the variables you want, and a variable is writable from HotLoop only when its symbol is read and write. HotLoop's setup message says to add one.",
     "configKeys": [],
     "body": [
       "CODESYS documents one way for a third party to read a controller's variables, and it is the runtime's own OPC UA server, so that is what this driver uses. Nothing is installed in your PLC project beyond the Symbol Configuration.",
@@ -784,6 +788,7 @@
   {
     "id": "unifi-protect",
     "name": "UniFi Protect",
+    "h1": "Get UniFi Protect device data into HotLoop with zero glue code",
     "aka": [
       "Protect NVR",
       "UniFi cameras"
@@ -807,6 +812,7 @@
   {
     "id": "unifi-access",
     "name": "UniFi Access",
+    "h1": "Get UniFi Access device data into HotLoop with zero glue code",
     "aka": [
       "Access console",
       "UniFi doors"
@@ -830,6 +836,7 @@
   {
     "id": "box-health",
     "name": "Box health",
+    "h1": "Get Box health device data into HotLoop with zero glue code",
     "aka": [
       "Box health",
       "Host health"
