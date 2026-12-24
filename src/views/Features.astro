@@ -10,7 +10,7 @@ import { forPage } from '../i18n/page';
 import { GROUPS, SECTIONS, START } from '../lib/features';
 import matrix from '../data/features-matrix.json';
 
-const { locale, t, rich, to } = forPage(Astro.url.pathname);
+const { locale, t, rich, tx, to } = forPage(Astro.url.pathname);
 const en = locale.code === 'en';
 const slug = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const names = new Set(SECTIONS.map((s) => s.slug));
@@ -19,7 +19,7 @@ const COLS = ['IoT', 'Edge', 'Gateway', 'Relay', 'Flow', 'Cascade', 'HotLoop for
 const rowName = (n: string) => (names.has(slug(n)) ? t(`fp.s.${slug(n)}.n`) : t(`fp.mr.${slug(n)}`));
 const cell = (c: string) => (c === '—' ? null : c === 'Yes' ? t('fp.mYes') : names.has(slug(c)) ? t(`fp.s.${slug(c)}.n`) : t(`fp.mc.${slug(c)}`));
 const btn = (type: string, group: string) =>
-  type === 'free' ? { label: t('fp.free'), href: START[group] } : type === 'talk' ? { label: t('c.talk'), href: to('/talk-to-an-engineer/') } : { label: t('c.quote'), href: to('/contact/') };
+  type === 'free' ? { label: t('fp.free'), href: START[group] } : type === 'talk' ? { label: tx('Set up a free demo'), href: to('/free-demo/') } : { label: tx('Set up a free demo'), href: to('/free-demo/') };
 const url = `https://hotloop.io${to('/features/')}`;
 ---
 
@@ -53,7 +53,7 @@ const url = `https://hotloop.io${to('/features/')}`;
       <h1>{t('fp.h1')}</h1>
       <p class="lede" set:html={rich('fp.intro')} />
       <div class="cluster">
-        <a class="btn primary" href={to('/talk-to-an-engineer/')}>{t('c.talk')}</a>
+        <a class="btn primary" href={to('/free-demo/')}>{tx('Set up a free demo')}</a>
         <a class="btn" href="#matrix">{t('fp.matrixLink')}</a>
       </div>
       <nav class="jump" aria-label={t('fp.navLabel')}>
@@ -134,8 +134,8 @@ const url = `https://hotloop.io${to('/features/')}`;
           <p class="muted" set:html={t('fp.endP')} />
         </div>
         <div class="cluster">
-          <a class="btn primary" href={to('/talk-to-an-engineer/')}>{t('c.talk')}</a>
-          <a class="btn" href={to('/contact/')}>{t('c.quote')}</a>
+          <a class="btn primary" href={to('/free-demo/')}>{tx('Set up a free demo')}</a>
+          <a class="btn" href={to('/free-demo/')}>{tx('Set up a free demo')}</a>
         </div>
       </div>
     </div>

@@ -1,6 +1,6 @@
 // English competitor pages. Titles, heroes, headings, body, FAQs, closing lines and
 // button labels come from the rewritten sales copy. Tables and button URLs stay.
-import { PILOT, TALK, IOT } from './competitor-links';
+import { IOT } from './competitor-links';
 
 export type AltCta = { label: string; href: string; primary?: boolean };
 export type AltCopy = {
@@ -24,15 +24,15 @@ export type AltCopy = {
 };
 
 const ctas = (extra: { label: string; href: string }[] = []): AltCta[] => [
-  { label: 'Start the free Pilot', href: PILOT, primary: true },
-  { label: 'Talk to an engineer', href: TALK },
+  { label: 'Set up a free demo', href: IOT, primary: true },
+  { label: 'Set up a free demo', href: IOT },
   ...extra,
 ];
 
 const withInstall = (): AltCta[] => [
-  { label: 'Start the free Pilot', href: PILOT, primary: true },
-  { label: 'Set up a free demo free', href: IOT },
-  { label: 'Talk to an engineer', href: TALK },
+  { label: 'Set up a free demo', href: IOT, primary: true },
+  { label: 'Set up a free demo', href: IOT },
+  { label: 'Set up a free demo', href: IOT },
 ];
 
 export const PAGES: AltCopy[] = [
@@ -453,7 +453,7 @@ export const PAGES: AltCopy[] = [
 <p>A data engineer maintains a Telegraf config with a plugin for every protocol and no idea what a bad reading means, while a controls engineer needs the plant data to survive a night offline. Both run the Relay on one PLC for a day and compare the gap-free history.</p>`,
     faqs: [
       { q: 'Can I keep InfluxDB?', a: 'Yes, since the Gateway\'s historian targets include InfluxDB.' },
-      { q: 'Does HotLoop run on a Raspberry Pi class board?', a: 'Yes, because the Relay runs on low-cost boards, 32-bit ARM included.' },
+      { q: 'Does HotLoop run on a low-cost box next to a machine?', a: 'Yes, because the Relay runs on low-cost boards, 32-bit ARM included.' },
     ],
     closing: 'Start the free Pilot, put one relay on a PLC and compare it to your Telegraf input for a day.',
     table: `<table>

@@ -119,8 +119,8 @@ const heroCtas = copy ? copy.ctas.slice(0, 2) : null;
       {more.map((m) => <li><a href={m.href}>{m.label}</a></li>)}
     </ul>
     <div class="cluster asks">
-      <a class="btn primary" href={to('/contact/')}>{t('c.quote')}</a>
-      <a class="btn" href={to('/talk-to-an-engineer/')}>{t('c.talk')}</a>
+      <a class="btn primary" href={to('/free-demo/')}>{tx('Set up a free demo')}</a>
+      <a class="btn" href={to('/free-demo/')}>{tx('Set up a free demo')}</a>
     </div>
     <p class="family">{t('f.family')} <Fragment set:html={rich('alt.free')} /></p>
   </article>

@@ -123,8 +123,8 @@ const breadcrumbs = {
         <h2>{t('alt.more')}</h2>
         <ul class="more">{[...seo.links, ...(EMBERNET_LINKS[entry.id] ?? [])].map((m) => <li><a href={go(m.href)}>{tx(m.label)}</a></li>)}</ul>
         <div class="cluster">
-          <a class="btn primary" href={to('/contact/')}>{t('c.quote')}</a>
-          <a class="btn" href={to('/talk-to-an-engineer/')}>{t('c.talk')}</a>
+          <a class="btn primary" href={to('/free-demo/')}>{tx('Set up a free demo')}</a>
+          <a class="btn" href={to('/free-demo/')}>{tx('Set up a free demo')}</a>
         </div>
       </>
     )}

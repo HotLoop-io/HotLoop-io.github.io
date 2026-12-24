@@ -5,7 +5,7 @@ import Base from '../layouts/Base.astro';
 import JsonLd from '../components/JsonLd.astro';
 import { forPage } from '../i18n/page';
 
-const { t, rich, to } = forPage(Astro.url.pathname);
+const { t, rich, tx, to } = forPage(Astro.url.pathname);
 const k = (s: string) => `mqb.${s}`;
 const url = `https://hotloop.io${to('/mqtt-broker/')}`;
 const rows = Array.from({ length: 10 }, (_, i) => ({ k: t(k(`r${i + 1}k`)), v: t(k(`r${i + 1}v`)) }));
@@ -31,8 +31,8 @@ const rows = Array.from({ length: 10 }, (_, i) => ({ k: t(k(`r${i + 1}k`)), v: t
       <h1>{t(k('h1'))}</h1>
       <p class="lede">{t(k('lede'))}</p>
       <div class="cluster">
-        <a class="btn primary" href={to('/talk-to-an-engineer/')}>{t('c.talk')}</a>
-        <a class="btn" href={to('/contact/')}>{t('c.quote')}</a>
+        <a class="btn primary" href={to('/free-demo/')}>{tx('Set up a free demo')}</a>
+        <a class="btn" href={to('/free-demo/')}>{tx('Set up a free demo')}</a>
       </div>
       <p class="proof"><strong>{t(k('line'))}</strong></p>
     </div>
@@ -71,8 +71,8 @@ const rows = Array.from({ length: 10 }, (_, i) => ({ k: t(k(`r${i + 1}k`)), v: t
     <h2>{t(k('s10.h'))}</h2>
     <p>{t(k('s10.p'))}</p>
     <div class="cluster asks">
-      <a class="btn primary" href={to('/talk-to-an-engineer/')}>{t('c.talk')}</a>
-      <a class="btn" href={to('/contact/')}>{t('c.quote')}</a>
+      <a class="btn primary" href={to('/free-demo/')}>{tx('Set up a free demo')}</a>
+      <a class="btn" href={to('/free-demo/')}>{tx('Set up a free demo')}</a>
       <a class="btn" href={to('/free-demo/')}>{t(k('cta3'))}</a>
     </div>
   </article>

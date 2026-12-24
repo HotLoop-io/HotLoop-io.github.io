@@ -10,7 +10,7 @@ import { HOME_ALT_LINKS } from '../data/competitor-links';
 import { LINES } from '../lib/family';
 import { forPage } from '../i18n/page';
 
-const { locale, t, rich, to } = forPage(Astro.url.pathname);
+const { locale, t, rich, tx, to } = forPage(Astro.url.pathname);
 import { latestPublished } from '../lib/released';
 
 const protocols = await getCollection('protocols');
@@ -70,8 +70,8 @@ const fmt = (d: Date) =>
         </ul>
         <p class="reason" set:html={rich('h.reason')} />
         <div class="cluster">
-          <a class="btn primary" href={to('/talk-to-an-engineer/')}>{t('h.talk')}</a>
-          <a class="btn" href={to('/contact/')}>{t('c.quote')}</a>
+          <a class="btn primary" href={to('/free-demo/')}>{tx('Set up a free demo')}</a>
+          <a class="btn" href={to('/free-demo/')}>{tx('Set up a free demo')}</a>
         </div>
       </div>
     </div>
@@ -102,7 +102,7 @@ const fmt = (d: Date) =>
           </a>
           <a class="btn" href={to('/products/')}>{t('h.cta.lineup')}</a>
           <a class="btn" href="/flow/">{t('h.cta.flow')}</a>
-          <a class="btn" href="https://fireballindustries.com/get-a-quote/">{t('h.cta.fireball')}</a>
+          <a class="btn" href={to('/free-demo/')}>{tx('Set up a free demo')}</a>
         </div>
       </div>
       <LoopInstrument />
@@ -243,8 +243,8 @@ const fmt = (d: Date) =>
         </div>
         <div class="cluster">
           <a class="btn primary" href="/license/">{t('h.licBtn')}</a>
-          <a class="btn" href={to('/contact/')}>{t('c.quote')}</a>
-          <a class="btn" href={to('/talk-to-an-engineer/')}>{t('h.talk')}</a>
+          <a class="btn" href={to('/free-demo/')}>{tx('Set up a free demo')}</a>
+          <a class="btn" href={to('/free-demo/')}>{tx('Set up a free demo')}</a>
         </div>
       </div>
     </div>
