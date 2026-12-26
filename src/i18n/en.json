@@ -301,7 +301,7 @@
   "er.k8sP2": "Your devices and tags go in the devices file. If a device carries a password, keep the whole file in a Kubernetes Secret, because plain values are readable by anyone in the namespace.",
   "er.hPi": "On a low-cost box or an industrial PC",
   "er.piP1": "For a box outside any cluster. A plain service file turns the container into a service: it starts on boot with nobody logged in, restarts when it dies, and logs to the system journal. It needs a current OS release. It follows the stable release and rolls a bad update back.",
-  "er.piP2": "The <a href=\"https://hotloop.io/docs/edge-relay/install/\">install guide</a> has the service files, the device file, and the few lines to start it. Check its status page once and you're done. A broker that takes anonymous connections is a legitimate setup on an isolated OT network, not a mistake.",
+  "er.piP2": "The <a href=\"https://hotloop.io/docs/relay/install/\">install guide</a> has the service files, the device file, and the few lines to start it. Check its status page once and you're done. A broker that takes anonymous connections is a legitimate setup on an isolated OT network, not a mistake.",
   "er.h2e": "Tested on real CODESYS runtimes, so you don't find out at commissioning",
   "er.lede3": "It was run end to end against a real MQTT broker, Modbus devices, HTTP endpoints, and an OPC UA server, with live config reload proven the same way. It was also run on bare metal (2026-11-17).",
   "er.licP": "The Relay is under the HotLoop Source License Agreement 1.0, like the rest of the lineup. It is free to use, and you can read every line of its code. Home use is free. Business use runs on <a href=\"/license/#business\">EmberNet</a>, at no additional cost.",

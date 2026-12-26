@@ -301,7 +301,7 @@
   "er.k8sP2": "Thiết bị và tag của bạn nằm trong tệp thiết bị. Nếu một thiết bị có mật khẩu, hãy giữ cả tệp trong một Kubernetes Secret, vì giá trị dạng thường ai trong namespace cũng đọc được.",
   "er.hPi": "Trên thiết bị giá rẻ hoặc PC công nghiệp",
   "er.piP1": "Cho thiết bị ngoài cụm. Một tệp dịch vụ đơn giản biến container thành dịch vụ: nó khởi động khi bật máy mà không cần ai đăng nhập, khởi động lại khi chết và ghi nhật ký vào journal hệ thống. Nó cần bản hệ điều hành mới. Nó bám theo bản stable và quay lui bản cập nhật xấu.",
-  "er.piP2": "<a href=\"https://hotloop.io/docs/edge-relay/install/\">Hướng dẫn cài đặt</a> có các tệp dịch vụ, tệp thiết bị và vài dòng để khởi động. Xem trang trạng thái của nó một lần là xong. Một broker nhận kết nối ẩn danh là cấu hình hợp lệ trên mạng OT cô lập, không phải lỗi.",
+  "er.piP2": "<a href=\"https://hotloop.io/docs/relay/install/\">Hướng dẫn cài đặt</a> có các tệp dịch vụ, tệp thiết bị và vài dòng để khởi động. Xem trang trạng thái của nó một lần là xong. Một broker nhận kết nối ẩn danh là cấu hình hợp lệ trên mạng OT cô lập, không phải lỗi.",
   "er.h2e": "Đã chạy những gì, để bạn không phát hiện khi nghiệm thu. CODESYS",
   "er.lede3": "Nó đã chạy từ đầu đến cuối với một broker MQTT thật, thiết bị Modbus, điểm cuối HTTP và máy chủ OPC UA, với việc nạp lại cấu hình khi đang chạy được chứng minh theo cùng cách. Nó cũng đã chạy trên phần cứng vật lý (2026-11-17).",
   "er.licP": "Relay theo HotLoop Source License Agreement 1.0, như phần còn lại của dòng sản phẩm. Nó dùng miễn phí, và bạn có thể đọc từng dòng mã của nó. Dùng tại nhà là miễn phí. Việc dùng cho doanh nghiệp chạy trên <a href=\"/license/#business\">EmberNet</a>, không tốn thêm chi phí.",
