@@ -23,7 +23,7 @@
     ],
     "seo": {
       "title": "OPC UA gateway driver: subscriptions and Ignition | HotLoop",
-      "description": "The OPC UA gateway driver in HotLoop subscribes instead of polling, addresses nodes by name, and was run against Ignition 8.3.9 in both directions.",
+      "description": "The OPC UA gateway driver in HotLoop subscribes instead of polling, addresses nodes by name, and was run against Ignition in both directions.",
       "h1": "OPC UA gateway driver: it subscribes instead of polling",
       "intro": [
         "Point the HotLoop Gateway at any OPC UA server and it takes values when they change, not on every scan. That is less polling traffic on your network. Ignition 8.3.9 was run in both directions with a user name and password over a secured channel.",
