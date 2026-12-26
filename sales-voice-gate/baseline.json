@@ -35,17 +35,17 @@
     "GuideChain": 0
   },
   "emqx-alternative": {
-    "Grade": 0,
+    "Grade": 1,
     "SentenceLength": 10,
     "GuideChain": 0
   },
   "ewon-alternative": {
-    "Grade": 0,
+    "Grade": 1,
     "SentenceLength": 13,
     "GuideChain": 0
   },
   "factorytalk-alternative": {
-    "Grade": 0,
+    "Grade": 1,
     "SentenceLength": 10,
     "GuideChain": 0
   },
@@ -80,17 +80,17 @@
     "GuideChain": 1
   },
   "grafana-alternative": {
-    "Grade": 0,
+    "Grade": 1,
     "SentenceLength": 10,
     "GuideChain": 0
   },
   "highbyte-alternative": {
-    "Grade": 0,
+    "Grade": 1,
     "SentenceLength": 13,
     "GuideChain": 0
   },
   "hivemq-alternative": {
-    "Grade": 0,
+    "Grade": 1,
     "SentenceLength": 11,
     "GuideChain": 0
   },
@@ -100,7 +100,7 @@
     "GuideChain": 1
   },
   "ignition-edge-alternative": {
-    "Grade": 0,
+    "Grade": 1,
     "SentenceLength": 13,
     "GuideChain": 0
   },
@@ -320,7 +320,7 @@
     "GuideChain": 0
   },
   "telegraf-alternative": {
-    "Grade": 0,
+    "Grade": 1,
     "SentenceLength": 12,
     "GuideChain": 0
   },
@@ -340,12 +340,12 @@
     "GuideChain": 0
   },
   "wincc-alternative": {
-    "Grade": 0,
+    "Grade": 1,
     "SentenceLength": 14,
     "GuideChain": 0
   },
   "wonderware-alternative": {
-    "Grade": 0,
+    "Grade": 1,
     "SentenceLength": 16,
     "GuideChain": 0
   }

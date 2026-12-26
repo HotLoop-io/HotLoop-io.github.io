@@ -62,15 +62,22 @@ for (const f of walk(dist).filter((f) => f.endsWith('index.html'))) {
   const main = root.querySelector('main') || root;
   main.querySelectorAll('script,style,svg,nav,footer,header').forEach((e) => e.remove());
   const lines = [];
+  const buttons = [];
   for (const el of main.querySelectorAll('h1,h2,h3,p,li,button,a')) {
     if (el.tagName !== 'A' && el.querySelector('a') && el.tagName === 'LI') continue;
     const text = el.text.replace(/\s+/g, ' ').trim();
     if (!text) continue;
+    // A button label is a label, not a sentence: it goes to its own file so the wording rules still read it
+    // while the reading rules (grade, sentence length, chains) measure prose only. Counting every label as a
+    // one-word sentence made a page's grade fall when a button was added and rise when one was removed.
+    if (el.tagName === 'BUTTON' || (el.tagName === 'A' && /\bbtn\b/.test(el.getAttribute('class') || ''))) { buttons.push(text + '\n'); continue; }
     lines.push((el.tagName === 'H1' ? '# ' : /^H[23]$/.test(el.tagName) ? '## ' : '') + text + '\n');
   }
-  const name = `hotloop.io__${route.split(sep).join('-')}.page.md`;
+  const base = `hotloop.io__${route.split(sep).join('-')}`;
+  const name = `${base}.page.md`;
   writeFileSync(join(work, name), lines.join('\n'));
   pages.set(name, route);
+  if (buttons.length) { writeFileSync(join(work, `${base}.btn.md`), buttons.join('\n')); pages.set(`${base}.btn.md`, route); }
 }
 
 const bin = await vale();
@@ -107,7 +114,7 @@ if (writeBase) {
 }
 const base = existsSync(baseFile) ? JSON.parse(readFileSync(baseFile, 'utf8')) : {};
 const worse = [];
-for (const route of pages.values()) {
+for (const route of new Set(pages.values())) {
   const now = counts[route] || { Grade: 0, SentenceLength: 0, GuideChain: 0 };
   const was = { Grade: 0, SentenceLength: 0, GuideChain: 0, ...(base[route] || {}) };
   for (const k of ['Grade', 'SentenceLength', 'GuideChain']) if (now[k] > was[k]) worse.push(`${route}: ${k} ${was[k]} -> ${now[k]}`);
