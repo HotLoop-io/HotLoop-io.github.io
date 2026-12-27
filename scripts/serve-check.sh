@@ -71,6 +71,8 @@ fi
 for r in hotloop hotloop-flow hotloop-cascade hotloop-codesys; do
   code=$(c -o /tmp/serve-check-repo.$$ -w '%{http_code}' "$@" "$base/$r/")
   [ "$code" = 200 ] && grep -q "helm repo add $r https://hotloop.io/$r" /tmp/serve-check-repo.$$ && ok || bad "/$r/ -> $code (want the chart repository page)"
+  code=$(c -o /tmp/serve-check-repo.$$ -w '%{http_code}' "$@" "$base/$r")
+  [ "$code" = 200 ] && grep -q "helm repo add $r https://hotloop.io/$r" /tmp/serve-check-repo.$$ && ok || bad "/$r without its slash -> $code (want the chart repository page, no hop)"
 done
 rm -f /tmp/serve-check-repo.$$
 
@@ -128,8 +130,8 @@ if [ -n "${CHARTS:-}" ]; then
     code=$(c -o /dev/null -w '%{http_code}' -A 'Go-http-client/1.1' "$@" "$base/${tgz#https://hotloop.io/}")
     [ "$code" = 200 ] && ok || bad "$tgz -> $code"
   done
-  hdr=$(c -o /dev/null -D - -w 'code=%{http_code}\n' "$@" "$base/hotloop")
-  [ "$(sed -n 's/^code=//p' <<<"$hdr")" = 301 ] && ok || bad "/hotloop without its slash is not a 301"
+  code=$(c -o /dev/null -w '%{http_code}' "$@" "$base/hotloop")
+  [ "$code" = 200 ] && ok || bad "/hotloop without its slash -> $code (want 200)"
 fi
 
 # 10. the documentation proxy (DOCS=1): /docs/ answers 200 with a docs page, after the companion docs build is live
