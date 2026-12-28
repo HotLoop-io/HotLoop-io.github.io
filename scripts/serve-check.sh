@@ -95,7 +95,8 @@ while IFS= read -r u; do
   path=/${u#https://hotloop.io/}
   code=$(c -o /dev/null -w '%{http_code}' "$@" "$base$path")
   [ "$code" = 200 ] && ok || bad "sitemap lists $u -> $code"
-done < <(c "$@" "$base/sitemap.xml" | grep -o '<loc>[^<]*</loc>' | sed 's/<[^>]*>//g')
+done < <(c "$@" "$base/sitemap-0.xml" | grep -o '<loc>[^<]*</loc>' | sed 's/<[^>]*>//g')
+c "$@" "$base/sitemap.xml" | grep -q '<sitemapindex' && ok || bad "/sitemap.xml is not the sitemap index, so its pages would be listed twice"
 
 # 8. the bot rules: scraping libraries and the two spam referrers get 403 on a page, every allowlisted crawler, curl and
 #    wget get it.

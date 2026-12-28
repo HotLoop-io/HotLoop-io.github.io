@@ -53,12 +53,12 @@ export default defineConfig({
       ...(SITEMAP_LANGUAGES ? { i18n: { defaultLocale: 'en', locales: LANGS } } : {}),
     }),
     // Crawlers and monitors ask for /sitemap.xml by habit. The plugin writes sitemap-0.xml (one file at this
-    // size) and an index; this copies the list to /sitemap.xml so all three addresses answer.
+    // size) and an index; this copies the index to /sitemap.xml so every address answers and no page is listed in two sitemap files.
     {
       name: 'sitemap-xml-alias',
       hooks: {
         'astro:build:done': ({ dir }) => {
-          const from = fileURLToPath(new URL('sitemap-0.xml', dir));
+          const from = fileURLToPath(new URL('sitemap-index.xml', dir));
           if (existsSync(from)) copyFileSync(from, fileURLToPath(new URL('sitemap.xml', dir)));
         },
       },
