@@ -30,3 +30,5 @@ This site ships as a container image. A version tag `v*` runs `.github/workflows
 4. The Google Analytics and Clarity tags are on every changed page.
 5. Run `secrets/access/keyword-coverage` again, read the IndexNow ping, and send the list of shipped URLs to Scout, who re-checks them live.
 6. Read the production logs of the new pods once.
+7. The SEO gate reads clean live and blocks the release when it does not. From the codex, `secrets/access/seogate`: `go run . check -host hotloop.io` prints SEOOK (every sitemap URL answers 200 itself, its canonical is the sitemap loc, nothing is noindex, no URL sits in two sitemaps, the JSON-LD is valid, and a Googlebot-like burst never gets a 429 or 5xx). CI ran the same check against the container before the tag.
+8. Search Console's own verdict: `reindex-all.sh apply`, then once Google has recrawled, `seogate inspect -domain hotloop.io -f <the changed URLs>` under a minted token reads SEOOK. A URL Google has not crawled yet reads SEOWAIT; any other verdict that is not PASS, or a Google canonical that is not the page's own, is a failure and the release is not done.

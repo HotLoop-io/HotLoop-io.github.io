@@ -95,7 +95,8 @@ while IFS= read -r u; do
   path=/${u#https://hotloop.io/}
   code=$(c -o /dev/null -w '%{http_code}' "$@" "$base$path")
   [ "$code" = 200 ] && ok || bad "sitemap lists $u -> $code"
-done < <(c "$@" "$base/sitemap.xml" | grep -o '<loc>[^<]*</loc>' | sed 's/<[^>]*>//g')
+done < <(c "$@" "$base/sitemap-0.xml" | grep -o '<loc>[^<]*</loc>' | sed 's/<[^>]*>//g')
+c "$@" "$base/sitemap.xml" | grep -q '<sitemapindex' && ok || bad "/sitemap.xml is not the sitemap index, so its pages would be listed twice"
 
 # 8. the bot rules: scraping libraries and the two spam referrers get 403 on a page, every allowlisted crawler, curl and
 #    wget get it.
@@ -161,6 +162,12 @@ if [ -n "${DOCS:-}" ]; then
     [ "$code" = 301 ] && [ "$loc" = "$to" ] && ok || bad "$from -> $code $loc (want 301 $to)"
   done
 fi
+
+# Search crawlers are never throttled. A 429 or 503 to Googlebot reads in Search Console as "Server error (5xx)" and slows the whole site's crawl, so a burst of 120
+# Googlebot requests at once must come back with none refused (bead 23ca53, seogate).
+bot_ua='Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)'
+refused_bot=$(for _ in $(seq 1 120); do curl -s -o /dev/null --max-time 30 -A "$bot_ua" -w '%{http_code}\n' "$@" "$base/" & done | grep -cE '^(429|5[0-9][0-9])$')
+[ "$refused_bot" = 0 ] && ok || bad "a burst of 120 Googlebot requests had $refused_bot refused (want 0)"
 
 echo "serve-check: $pass passed, $fail failed"
 [ "$fail" = 0 ]
