@@ -89,6 +89,12 @@ jobs:
           WWW_BASE=http://localhost:3000 WWW_ARGS='-H Host:www.hotloop.io' \
             scripts/serve-check.sh http://localhost:3000 -H 'Host: hotloop.io'
 
+      # The SEO gate (bead 23ca53): every sitemap URL answers 200 itself, canonical equals the sitemap loc, no noindex, no URL in two sitemaps, valid JSON-LD,
+      # and a Googlebot-like burst is never answered 429 or 5xx. Search Console's own verdict is read after the release (RELEASE_CHECKLIST.md).
+      - name: SEO gate against the running container
+        working-directory: tools/seogate
+        run: go run . check -host hotloop.io -resolve https://hotloop.io=http://localhost:3000 -burst-rps 15 -burst-secs 10 -sample 800 -workers 8 -pace 50ms
+
       - name: Login to GHCR
         if: github.ref_type == 'tag'
         uses: docker/login-action@v4

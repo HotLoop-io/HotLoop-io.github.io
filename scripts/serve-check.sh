@@ -162,5 +162,11 @@ if [ -n "${DOCS:-}" ]; then
   done
 fi
 
+# Search crawlers are never throttled. A 429 or 503 to Googlebot reads in Search Console as "Server error (5xx)" and slows the whole site's crawl, so a burst of 120
+# Googlebot requests at once must come back with none refused (bead 23ca53, seogate).
+bot_ua='Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)'
+refused_bot=$(for _ in $(seq 1 120); do curl -s -o /dev/null --max-time 30 -A "$bot_ua" -w '%{http_code}\n' "$@" "$base/" & done | grep -cE '^(429|5[0-9][0-9])$')
+[ "$refused_bot" = 0 ] && ok || bad "a burst of 120 Googlebot requests had $refused_bot refused (want 0)"
+
 echo "serve-check: $pass passed, $fail failed"
 [ "$fail" = 0 ]
