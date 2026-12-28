@@ -189,11 +189,11 @@ func walkSitemap(f *fetcher, host, sm string, seenFiles map[string]int, out *sit
 			return
 		}
 	}
-	seenFiles[sm]++
-	if seenFiles[sm] > 1 {
-		fail(host, "sitemap-dup", sm, "sitemap file listed more than once")
+	// A file two different indexes both list is read once: Google reads it once too, and no URL is doubled. A file one index lists twice is a duplicate.
+	if seenFiles[sm] > 0 {
 		return
 	}
+	seenFiles[sm]++
 	r := f.get(sm, googlebotUA)
 	if r.err != nil || r.status != 200 {
 		d := "no answer"
@@ -214,8 +214,15 @@ func walkSitemap(f *fetcher, host, sm string, seenFiles map[string]int, out *sit
 		fail(host, "sitemap-fetch", sm, "not valid sitemap XML: "+err.Error())
 		return
 	}
+	inIndex := map[string]bool{}
 	for _, s := range d.Sitemaps {
-		walkSitemap(f, host, normLoc(s.Loc), seenFiles, out)
+		c := normLoc(s.Loc)
+		if inIndex[c] {
+			fail(host, "sitemap-dup", c, "sitemap file listed twice in "+sm)
+			continue
+		}
+		inIndex[c] = true
+		walkSitemap(f, host, c, seenFiles, out)
 	}
 	inFile := map[string]bool{}
 	for _, u := range d.URLs {
@@ -255,6 +262,18 @@ func loadSitemap(f *fetcher, host string) *siteMap {
 	}
 	out := &siteMap{urlFiles: map[string][]string{}}
 	seen := map[string]int{}
+	// /sitemap.xml is the address crawlers and Search Console submissions use by habit: when it answers, it is a sitemap too, advertised or not.
+	hasDefault := false
+	for _, s := range roots {
+		if s == base+"/sitemap.xml" {
+			hasDefault = true
+		}
+	}
+	if !hasDefault {
+		if d := f.get(base+"/sitemap.xml", googlebotUA); d.err == nil && d.status == 200 && strings.Contains(string(d.body), "<loc>") {
+			roots = append(roots, base+"/sitemap.xml")
+		}
+	}
 	for _, s := range roots {
 		walkSitemap(f, host, s, seen, out)
 	}
