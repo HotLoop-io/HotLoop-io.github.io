@@ -109,7 +109,8 @@ func newFetcher(resolve []string) *fetcher {
 		}
 	}
 	f.client = &http.Client{
-		Timeout:       40 * time.Second,
+		// 120 s: a 50 MB sitemap at 40 s needs 10 Mbit/s sustained, which a loaded runner can miss.
+		Timeout:       120 * time.Second,
 		CheckRedirect: func(*http.Request, []*http.Request) error { return http.ErrUseLastResponse },
 		Transport: &http.Transport{
 			TLSClientConfig:     &tls.Config{MinVersion: tls.VersionTLS12},
@@ -124,7 +125,13 @@ type resp struct {
 	hdr    http.Header
 	body   []byte
 	err    error
+	tooBig bool // body ran past maxBody and was cut
 }
+
+// maxBody is the sitemap protocol's own per-file limit, 50MB (52,428,800 bytes) uncompressed,
+// from https://www.sitemaps.org/protocol.html, plus 1 MiB of margin. A file over it is
+// reported as over the limit, never read short and parsed.
+const maxBody = 50<<20 + 1<<20
 
 func (f *fetcher) get(u string, ua string) resp {
 	real := u
@@ -155,8 +162,11 @@ func (f *fetcher) get(u string, ua string) resp {
 			time.Sleep(time.Second)
 			continue
 		}
-		b, _ := io.ReadAll(io.LimitReader(hr.Body, 6<<20))
+		b, _ := io.ReadAll(io.LimitReader(hr.Body, maxBody+1))
 		hr.Body.Close()
+		if len(b) > maxBody {
+			return resp{status: hr.StatusCode, hdr: hr.Header, body: b[:maxBody], tooBig: true}
+		}
 		return resp{status: hr.StatusCode, hdr: hr.Header, body: b}
 	}
 	return r
@@ -209,10 +219,17 @@ func walkSitemap(f *fetcher, host, sm string, seenFiles map[string]int, out *sit
 		fail(host, "sitemap-fetch", sm, d)
 		return
 	}
+	if r.tooBig {
+		fail(host, "sitemap-fetch", sm, "sitemap over the 50 MB protocol limit (52,428,800 bytes uncompressed)")
+		return
+	}
 	var d sitemapDoc
 	if err := xml.Unmarshal(r.body, &d); err != nil {
 		fail(host, "sitemap-fetch", sm, "not valid sitemap XML: "+err.Error())
 		return
+	}
+	if len(d.URLs) > 50000 || len(d.Sitemaps) > 50000 {
+		fail(host, "sitemap-fetch", sm, "sitemap over the 50,000 entry protocol limit")
 	}
 	inIndex := map[string]bool{}
 	for _, s := range d.Sitemaps {
