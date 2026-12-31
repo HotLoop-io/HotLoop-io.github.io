@@ -145,6 +145,12 @@ if [ -n "${DOCS:-}" ]; then
   code=$(c -o /tmp/serve-check-docs.$$ -w '%{http_code}' "$@" "$base/docs/serve-check-missing-page/")
   [ "$code" = 404 ] && grep -qi 'HotLoop' /tmp/serve-check-docs.$$ && ok || bad "/docs/serve-check-missing-page/ -> $code (want 404 with the docs page)"
   rm -f /tmp/serve-check-docs.$$
+  # an encoded path that exists answers 200 (%69 is the letter i), and an encoded line break in a missing path is neither sent upstream nor echoed
+  code=$(c -o /dev/null -w '%{http_code}' "$@" "$base/docs/%69ot/overview/")
+  [ "$code" = 200 ] && ok || bad "/docs/%69ot/overview/ -> $code (want 200)"
+  hdr=$(c -o /dev/null -D - -w 'code=%{http_code}\n' "$@" "$base/docs/x%0d%0aX-Test:%201")
+  code=$(sed -n 's/^code=//p' <<<"$hdr")
+  [ "$code" = 404 ] && ! grep -qi '^x-test' <<<"$hdr" && ok || bad "/docs/x%0d%0aX-Test:%201 -> $code, or X-Test came back (want 404 and no X-Test)"
 fi
 
 # 11. the old docs hostname (DOCS_REDIRECT=1): once Traefik sends docs.hotloop.io to this pod, every path 301s to
