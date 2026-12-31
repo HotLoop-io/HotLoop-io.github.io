@@ -1,0 +1,533 @@
+---
+import Base from '../../layouts/Base.astro';
+import JsonLd from '../../components/JsonLd.astro';
+
+const site = Astro.site!.href.replace(/\/$/, '');
+const canonical = `${site}/white-papers/escaping-kepware-wonderware-scada-tag-tax/`;
+
+const articleLd = {
+  '@context': 'https://schema.org',
+  '@type': 'TechArticle',
+  headline: 'Escaping the Kepware, Wonderware, and Legacy SCADA Tag Tax',
+  description: 'End per-driver Kepware, Wonderware, FactoryTalk, WinCC, and HighByte fees. Deploy HotLoop with 19 native drivers on the $0 EmberNET Free Pilot today.',
+  author: {
+    '@type': 'Person',
+    name: 'Eric Seme',
+    jobTitle: 'CEO, Fireball Industries',
+  },
+  publisher: {
+    '@type': 'Organization',
+    name: 'HotLoop LLC',
+    url: site,
+  },
+  datePublished: '2026-12-31',
+  dateModified: '2026-12-31',
+  mainEntityOfPage: canonical,
+};
+---
+
+<Base
+  title="Escape the Kepware & Wonderware Tag Tax | HotLoop"
+  description="End per-driver Kepware, Wonderware, FactoryTalk, WinCC, and HighByte fees. Deploy HotLoop with 19 native drivers on the $0 EmberNET Free Pilot today."
+  type="article"
+  ogAlt="HotLoop white paper on escaping Kepware, Wonderware, FactoryTalk, WinCC, and HighByte licensing fees"
+>
+  <JsonLd slot="head" data={articleLd} />
+
+  <article class="wp-page">
+    <header class="wp-hero">
+      <div class="wp-wrap">
+        <div class="wp-crumb mono">
+          <a href="/">HotLoop</a>
+          <span aria-hidden="true">/</span>
+          <a href="/white-papers/">White Papers</a>
+        </div>
+        <span class="wp-eyebrow mono">WHITE PAPER · PLANT DATA</span>
+        <h1>Escaping the Kepware, Wonderware, and Legacy SCADA Tag Tax</h1>
+        <p class="wp-subtitle">Plant-Wide PLC Data Without Per-Driver Fees</p>
+        <div class="wp-meta mono">
+          <span>By Eric Seme, CEO, Fireball Industries</span>
+          <span aria-hidden="true">·</span>
+          <time datetime="2026-12-31">December 31, 2026</time>
+          <span aria-hidden="true">·</span>
+          <span>6 min read</span>
+        </div>
+        <div class="wp-hero-actions">
+          <a class="wp-btn wp-btn-primary" href="https://signin.embernet.ai/oauth2/start?prompt=create">Deploy HotLoop on EmberNET</a>
+          <a class="wp-link-arrow" href="/talk-to-an-engineer/">Talk to an engineer <span aria-hidden="true">-&gt;</span></a>
+        </div>
+
+        <div class="wp-kpi-bar">
+          <div class="wp-kpi">
+            <div class="wp-kpi-n mono">$0</div>
+            <div class="wp-kpi-l">Extra HotLoop software cost on EmberNET</div>
+          </div>
+          <div class="wp-kpi">
+            <div class="wp-kpi-n mono">19</div>
+            <div class="wp-kpi-l">Native PLC drivers built into one tool</div>
+          </div>
+          <div class="wp-kpi">
+            <div class="wp-kpi-n mono">1m 07s</div>
+            <div class="wp-kpi-l">App Store click to live PLC data</div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div class="wp-body wp-wrap">
+      <section class="wp-section">
+        <p class="wp-lead">
+          Picture the Tuesday every plant manager knows by heart. You roll a new line onto the floor and wire up the PLC. You ask your team for 500 tags in the historian to track cycle times and fault codes.
+        </p>
+        <p>
+          Twenty minutes later, your engineer walks back in holding a five-figure quote. The new skid speaks Siemens S7comm, not Allen-Bradley, so Kepware wants a new driver pack. Those 500 tags push Wonderware past its cap, while HighByte wants $18,500 a year before one tag moves.
+        </p>
+        <p>
+          You bought the PLC and pulled the wire, yet legacy vendors treat your data like a toll road. Every new brand, tag jump, or floor screen triggers another bill on your desk.
+        </p>
+        <p>
+          That tag tax is why Fireball Industries backed <strong>HotLoop on EmberNET</strong>. <strong>HotLoop LLC</strong> built HotLoop as a separate, source-available suite that ships on EmberNET at <strong>$0 extra cost</strong>. Your plant gets 19 native PLC drivers, a historian, ISA-18.2 alarms, and web HMI with zero tag fees.
+        </p>
+      </section>
+
+      <section class="wp-section">
+        <h2>Five ways legacy SCADA and OPC vendors tax your plant data</h2>
+        <p>
+          Every factory floor has good machines stuck behind bad software math. Teams waste weeks counting tags and seats instead of boosting output. Here is how five legacy vendors keep the meter running:
+        </p>
+        <div class="wp-vendor-list">
+          <div class="wp-vendor-item">
+            <h3>Kepware (KEPServerEX) bills you for every new PLC brand</h3>
+            <p>
+              You pay by driver and suite, plus 20% yearly support or a recurring plan. Kepware stops at raw tags, so you still buy a historian, alarms, and write guards.
+            </p>
+          </div>
+          <div class="wp-vendor-item">
+            <h3>Wonderware (AVEVA) turns every new sensor into a tier jump</h3>
+            <p>
+              Paid seats step from 500 to 60,000 tags. List runs $1,850 for 1,000 tags up to $20,600 for Unlimited Pro. Otherwise AVEVA pushes Flex credits on Windows boxes your team hates to patch.
+            </p>
+          </div>
+          <div class="wp-vendor-item">
+            <h3>Rockwell FactoryTalk meters every panel, screen, and tab</h3>
+            <p>
+              Display tiers, 3,000-tag caps, client seats, and Optix tokens (XS 5 to XL 21) add up fast. Alarms and web views burn extra tokens, so 20 lines stack bills plant-wide.
+            </p>
+          </div>
+          <div class="wp-vendor-item">
+            <h3>Siemens WinCC penalizes high-rate tag logging</h3>
+            <p>
+              PowerTag tiers run from 128 and 512 up to 2,048, 4,096, and 100,000+. Extra seats, web add-ons, and yearly update plans turn each new register into a budget fight.
+            </p>
+          </div>
+          <div class="wp-vendor-item">
+            <h3>HighByte Intelligence Hub charges five figures to move data</h3>
+            <p>
+              Yearly plans start at <strong>$18,500/yr</strong> for Pro and reach <strong>$50,000/yr</strong> for Factory Starter. Data Center Starter hits <strong>$65,000/yr</strong>, and you still buy a historian, alarms, and HMI.
+            </p>
+          </div>
+        </div>
+        <p class="wp-proof-callout">
+          Live lines at <strong>Shepherd Boy Farms</strong> and <strong>DayGlo</strong> already left that tax behind with HotLoop on EmberNET.
+        </p>
+      </section>
+
+      <section class="wp-section">
+        <h2>Compare the multi-line bill: legacy tag taxes vs. HotLoop on EmberNET</h2>
+        <p>
+          Every finance lead asks what happens to the bill at 5, 15, or 30 lines across plants. Legacy vendors send custom quotes and 20% hikes, while EmberNET posts flat rates with HotLoop at <strong>$0 extra cost</strong>.
+        </p>
+
+        <div class="wp-table-wrap">
+          <table class="wp-table">
+            <thead>
+              <tr>
+                <th>Platform</th>
+                <th>Pricing Model</th>
+                <th>Next Bill Trigger</th>
+                <th>Historian, Alarms &amp; HMI</th>
+                <th>Multi-Line Reality</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Kepware</strong></td>
+                <td>Per-driver quotes (+ 20% yearly support or plan)</td>
+                <td>Each new PLC brand or plug-in adds a SKU</td>
+                <td>None. Stops at raw tags.</td>
+                <td>Hits five figures fast before SCADA or storage.</td>
+              </tr>
+              <tr>
+                <td><strong>Wonderware (AVEVA)</strong></td>
+                <td>Tag tiers ($1,850 to $20,600+ list) or Flex credits</td>
+                <td>Higher tag tiers, Windows seats, Historian tags</td>
+                <td>Split across separate paid tools.</td>
+                <td>Windows boxes compound fees and patch work each year.</td>
+              </tr>
+              <tr>
+                <td><strong>Rockwell FactoryTalk</strong></td>
+                <td>Display tiers (ME 30 to 500), seats, or Optix tokens (XS 5 to XL 21)</td>
+                <td>Each new panel, seat, display jump, or token</td>
+                <td>Tied to Rockwell hardware and add-ons.</td>
+                <td>20+ lines multiply panel and seat bills plant-wide.</td>
+              </tr>
+              <tr>
+                <td><strong>Siemens WinCC</strong></td>
+                <td>PowerTag tiers (128 to 100,000+) + seats + yearly SUS</td>
+                <td>Tag caps, web clients, or TIA Portal upgrades</td>
+                <td>Locked to Siemens TIA workflows.</td>
+                <td>Tag jumps and yearly plans punish dense logging.</td>
+              </tr>
+              <tr>
+                <td><strong>HighByte</strong></td>
+                <td><strong>$18,500/yr</strong> Pro, <strong>$50,000/yr</strong> Factory, <strong>$65,000/yr</strong> Data Center</td>
+                <td>Adding more plants or data center hubs</td>
+                <td>DataOps hub only. No historian, alarms, or HMI.</td>
+                <td>Five-figure yearly bill before screens or history.</td>
+              </tr>
+              <tr class="wp-row-hl">
+                <td><strong>HotLoop on EmberNET</strong></td>
+                <td><strong>HotLoop: $0 extra.</strong> EmberNET: <strong>$0 Pilot</strong> (3 control planes), <strong>$2,500/mo</strong> Starter, <strong>$5,000/mo</strong> Pro, Enterprise</td>
+                <td>Extra EmberNET control planes ($320/mo each) for new sites</td>
+                <td><strong>All built in:</strong> 19 drivers, historian, ISA-18.2 alarms, Safe writes, Flow, Cascade, Glass HMI.</td>
+                <td>Zero per-tag, per-driver, per-panel, or per-user fees.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>
+          Start on the <strong>$0 EmberNET Free Pilot</strong> with up to 3 control planes and no time limit. Scale to <strong>Starter ($2,500/mo)</strong> or <strong>Pro ($5,000/mo)</strong>, adding control planes at <strong>$320/mo</strong> per site.
+        </p>
+        <p>
+          Want Fireball Industries, a CODESYS System Partner, to commission the rollout turnkey? Baseline setup runs <strong>$9,600 to $12,000</strong> in one to three weeks.
+        </p>
+      </section>
+
+      <section class="wp-section">
+        <h2>Replace five contracts with one suite built by HotLoop LLC</h2>
+        <p>
+          <strong>HotLoop LLC</strong> built HotLoop under the <strong>HotLoop Source License 1.0</strong> and ships it free on EmberNET. You inspect the code, own every tag map, and stay protected by EmberNET's No Kill Switch rule.
+        </p>
+        <p>
+          Stop stitching five vendor contracts together when HotLoop packs the whole floor stack into one suite:
+        </p>
+        <ul class="wp-list">
+          <li><strong>HotLoop Gateway</strong> replaces Kepware and standalone historians in one binary. It logs locally or writes to PostgreSQL, TimescaleDB, SQL Server, InfluxDB, MySQL, and MariaDB.</li>
+          <li><strong>HotLoop IoT, Edge, and Relay (15 MB)</strong> keep polling and saving tags to disk when the WAN drops.</li>
+          <li><strong>HotLoop Glass</strong> serves ISA-101 web HMIs to panels, tablets, and phones with PIN login and zero seat caps.</li>
+          <li><strong>HotLoop Flow</strong> runs your Node-RED flows in a 45.6 MB image with sub-second startup.</li>
+          <li><strong>HotLoop Cascade</strong> links alarms to ERP, CMMS, and local AI agents over MCP with no cloud bill.</li>
+          <li><strong>HotLoop for CODESYS</strong> reads 100,000+ tags in 2.4 seconds. <strong>Transmitter</strong> streams OPC UA with zero open ports.</li>
+        </ul>
+        <p>
+          Every install packs <strong>19 native drivers</strong> right into the binary alongside <strong>8 gateway-mode protocols</strong>. That covers OPC UA, Modbus TCP and RTU, EtherNet/IP (ControlLogix, CompactLogix, Micro820), and Siemens S7. It also includes CODESYS, MQTT, Sparkplug B, MTConnect, BACnet/IP, Serial, SNMP, and HTTP/REST.
+        </p>
+        <div class="wp-partner-note">
+          <h3>Already running Ignition as your main SCADA?</h3>
+          <p>
+            Keep it, because HotLoop Gateway works both ways with Ignition 8.3.9 over OPC UA. Your Ignition screens stay untouched while HotLoop handles edge polling, disk buffering, and multi-brand PLCs.
+          </p>
+        </div>
+      </section>
+
+      <section class="wp-section">
+        <h2>Stop alarm storms and bad writes before they hit live machines</h2>
+        <p>
+          Cheap tags mean nothing if a dead probe wakes night shift or a bad script hits a live PLC. Most OPC tools pass raw numbers upstream, which leaves your team writing fragile checks on every machine.
+        </p>
+        <p>
+          HotLoop fixes that inside the core by stamping failed polls with bad quality right away. Built-in <strong>ISA-18.2 alarms</strong> track ack and clear states apart, so night trips wait until signed off. Teams also get 24-hour shelving and alerts to email, webhook, Discord, ntfy, or Gotify.
+        </p>
+        <p>
+          Every write from Glass, Flow, or Cascade crosses one <strong>Safe writes</strong> gate that runs eight fixed checks. It verifies arming and hard limits, logs the audit trail first, and blocks bad commands instead of clipping them.
+        </p>
+      </section>
+
+      <section class="wp-section">
+        <h2>Go from App Store click to live PLC data in 1 minute 7 seconds</h2>
+        <p>
+          Legacy OPC rollouts burn weeks on Windows builds, keys, firewalls, and VPN tickets. On EmberNET, HotLoop installs in one click with SSO. Live PLC data flows in <strong>1 minute 7 seconds</strong>.
+        </p>
+        <p>
+          Under HotLoop, EmberNET adds Plasma edge firewalls, EmberFLUX post-quantum mesh on port 443, and three-node high availability. Automated 24/7 EmberSecurity runs on every plan, and you talk straight to the engineers who built it.
+        </p>
+      </section>
+
+      <section class="wp-close-box">
+        <span class="wp-close-eyebrow mono">PROVE IT THIS WEEK FOR $0</span>
+        <h2>Retire your first legacy OPC or HMI node in one afternoon</h2>
+        <p>
+          Put the <strong>$0 EmberNET Free Pilot</strong> (3 control planes, unlimited tags) on a spare box beside one PLC. Deploy HotLoop Gateway in under 84 seconds and check the exact tags your server polls today. <strong>Shepherd Boy Farms</strong> and <strong>DayGlo</strong> already run live lines on this stack.
+        </p>
+        <div class="wp-hero-actions">
+          <a class="wp-btn wp-btn-primary" href="https://signin.embernet.ai/oauth2/start?prompt=create">Deploy HotLoop on the $0 Free Pilot</a>
+          <a class="wp-link-arrow wp-link-light" href="/talk-to-an-engineer/">Scope a 1-to-3-week migration <span aria-hidden="true">-&gt;</span></a>
+        </div>
+        <div class="wp-related mono">
+          <a href="/kepware-alternative/">Compare HotLoop vs. Kepware -&gt;</a>
+          <a href="/wonderware-alternative/">Compare HotLoop vs. Wonderware -&gt;</a>
+          <a href="/highbyte-alternative/">Compare HotLoop vs. HighByte -&gt;</a>
+        </div>
+      </section>
+    </div>
+  </article>
+</Base>
+
+<style>
+  .wp-wrap {
+    max-width: 860px;
+    margin-inline: auto;
+    padding-inline: clamp(20px, 4vw, 36px);
+  }
+  .wp-hero {
+    background: var(--hl-sunken);
+    padding-block: clamp(36px, 5vw, 72px);
+    border-bottom: 1px solid var(--hl-border);
+  }
+  .wp-crumb {
+    display: flex;
+    gap: 8px;
+    font-size: 0.78rem;
+    color: var(--hl-ink-soft);
+    margin-bottom: 16px;
+  }
+  .wp-crumb a { color: var(--hl-link); text-decoration: none; }
+  .wp-crumb a:hover { text-decoration: underline; }
+  :global(:root[data-theme='dark']) .wp-crumb a { color: var(--hl-orange); }
+
+  .wp-eyebrow {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    color: var(--hl-link);
+    margin-bottom: 12px;
+  }
+  :global(:root[data-theme='dark']) .wp-eyebrow { color: var(--hl-orange); }
+
+  .wp-hero h1 {
+    font-size: clamp(2rem, 4.2vw, 3.25rem);
+    font-weight: 600;
+    line-height: 1.06;
+    letter-spacing: -0.02em;
+    color: var(--hl-ink);
+    margin: 0 0 12px;
+  }
+  .wp-subtitle {
+    font-size: 1.2rem;
+    color: var(--hl-ink-soft);
+    margin: 0 0 18px;
+  }
+  .wp-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 12px;
+    font-size: 0.8rem;
+    color: var(--hl-ink-soft);
+  }
+  .wp-hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 16px 24px;
+    margin-top: 24px;
+  }
+  .wp-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 44px;
+    padding: 0 20px;
+    border-radius: 8px;
+    font-size: 0.9375rem;
+    font-weight: 600;
+    text-decoration: none;
+    border: 0;
+  }
+  .wp-btn-primary {
+    background: var(--hl-orange);
+    color: var(--hl-on-accent);
+  }
+  .wp-btn-primary:hover { background: var(--hl-orange-hover); }
+  .wp-link-arrow {
+    font-size: 0.9375rem;
+    font-weight: 500;
+    color: var(--hl-link);
+    text-decoration: none;
+  }
+  .wp-link-arrow:hover { text-decoration: underline; text-underline-offset: 4px; }
+  :global(:root[data-theme='dark']) .wp-link-arrow { color: var(--hl-orange); }
+
+  .wp-kpi-bar {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    margin-top: 32px;
+  }
+  .wp-kpi {
+    background: var(--hl-card);
+    border-radius: 12px;
+    padding: 18px 20px;
+  }
+  .wp-kpi-n {
+    font-size: 1.75rem;
+    font-weight: 600;
+    color: var(--hl-ink);
+    line-height: 1.1;
+  }
+  .wp-kpi-l {
+    margin-top: 6px;
+    font-size: 0.85rem;
+    line-height: 1.4;
+    color: var(--hl-ink-soft);
+  }
+
+  .wp-body {
+    padding-block: clamp(40px, 5vw, 72px);
+  }
+  .wp-section {
+    margin-bottom: 48px;
+  }
+  .wp-section h2 {
+    font-size: clamp(1.5rem, 2.6vw, 2rem);
+    font-weight: 600;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    color: var(--hl-ink);
+    margin: 0 0 16px;
+  }
+  .wp-section p {
+    font-size: 1.03rem;
+    line-height: 1.68;
+    color: var(--hl-ink-soft);
+    margin: 0 0 16px;
+  }
+  .wp-lead {
+    font-size: 1.12rem !important;
+    color: var(--hl-ink) !important;
+  }
+
+  .wp-vendor-list {
+    display: grid;
+    gap: 16px;
+    margin: 24px 0;
+  }
+  .wp-vendor-item {
+    background: var(--hl-sunken);
+    border-radius: 12px;
+    padding: 20px 24px;
+  }
+  .wp-vendor-item h3 {
+    font-size: 1.08rem;
+    font-weight: 600;
+    color: var(--hl-ink);
+    margin: 0 0 6px;
+  }
+  .wp-vendor-item p {
+    font-size: 0.96rem;
+    margin: 0;
+  }
+
+  .wp-proof-callout,
+  .wp-partner-note {
+    background: var(--hl-sunken);
+    border-left: 3px solid var(--hl-orange);
+    border-radius: 0 12px 12px 0;
+    padding: 18px 22px;
+    margin-top: 20px;
+  }
+  .wp-partner-note h3 {
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: var(--hl-ink);
+    margin: 0 0 6px;
+  }
+  .wp-partner-note p { margin: 0; font-size: 0.96rem; }
+
+  .wp-table-wrap {
+    overflow-x: auto;
+    margin: 24px 0;
+    border-radius: 12px;
+    border: 1px solid var(--hl-border);
+  }
+  .wp-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.875rem;
+    line-height: 1.45;
+    background: var(--hl-card);
+  }
+  .wp-table th,
+  .wp-table td {
+    text-align: left;
+    padding: 14px 14px;
+    border-bottom: 1px solid var(--hl-border);
+    vertical-align: top;
+    color: var(--hl-ink-soft);
+  }
+  .wp-table th {
+    background: var(--hl-sunken);
+    color: var(--hl-ink);
+    font-weight: 600;
+    font-size: 0.8rem;
+  }
+  .wp-table td strong { color: var(--hl-ink); }
+  .wp-row-hl td {
+    background: var(--hl-orange-tint);
+    color: var(--hl-ink);
+  }
+
+  .wp-list {
+    padding-left: 20px;
+    margin: 0 0 18px;
+    color: var(--hl-ink-soft);
+    display: grid;
+    gap: 10px;
+    line-height: 1.6;
+  }
+  .wp-list strong { color: var(--hl-ink); }
+
+  .wp-close-box {
+    background: #0E1116;
+    color: #F5F3EF;
+    border-radius: 16px;
+    padding: clamp(28px, 4vw, 44px);
+    margin-top: 48px;
+  }
+  .wp-close-eyebrow {
+    display: inline-block;
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+    color: #F59E0B;
+    margin-bottom: 10px;
+  }
+  .wp-close-box h2 {
+    color: #FFFFFF;
+    font-size: clamp(1.5rem, 2.8vw, 2.15rem);
+    font-weight: 600;
+    margin: 0 0 12px;
+  }
+  .wp-close-box p {
+    color: #B6BCC6;
+    line-height: 1.6;
+    margin: 0;
+  }
+  .wp-link-light { color: #F5F3EF; }
+  .wp-link-light:hover { color: #F59E0B; }
+  .wp-related {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 24px;
+    margin-top: 24px;
+    padding-top: 18px;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    font-size: 0.8rem;
+  }
+  .wp-related a { color: #D1D5DB; text-decoration: none; }
+  .wp-related a:hover { color: #F59E0B; text-decoration: underline; }
+
+  @media (max-width: 720px) {
+    .wp-kpi-bar { grid-template-columns: 1fr; }
+  }
+</style>
