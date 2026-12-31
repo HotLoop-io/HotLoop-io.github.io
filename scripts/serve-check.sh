@@ -141,6 +141,10 @@ if [ -n "${DOCS:-}" ]; then
   code=$(c -o /tmp/serve-check-docs.$$ -w '%{http_code}' "$@" "$base/docs/")
   [ "$code" = 200 ] && grep -qi 'HotLoop' /tmp/serve-check-docs.$$ && ok || bad "/docs/ -> $code (want the documentation)"
   rm -f /tmp/serve-check-docs.$$
+  # a docs page that does not exist still answers 404 with the docs 404 page, after the one fresh read of Pages that a new page needs
+  code=$(c -o /tmp/serve-check-docs.$$ -w '%{http_code}' "$@" "$base/docs/serve-check-missing-page/")
+  [ "$code" = 404 ] && grep -qi 'HotLoop' /tmp/serve-check-docs.$$ && ok || bad "/docs/serve-check-missing-page/ -> $code (want 404 with the docs page)"
+  rm -f /tmp/serve-check-docs.$$
 fi
 
 # 11. the old docs hostname (DOCS_REDIRECT=1): once Traefik sends docs.hotloop.io to this pod, every path 301s to
