@@ -1,5 +1,901 @@
 ---
-import Home from '../views/Home.astro';
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import LoopInstrument from '../components/LoopInstrument.astro';
+import { LINES } from '../lib/family';
+import { latestPublished } from '../lib/released';
+
+const protocols = await getCollection('protocols');
+const nodes = await getCollection('nodes');
+const releases = await getCollection('releases');
+
+const nativeCount = protocols.filter((p) => p.data.verification !== 'gateway-mode').length;
+const gwOut = releases
+  .filter((r) => r.data.product === 'core' && r.data.published)
+  .sort((a, b) => b.data.version.localeCompare(a.data.version, undefined, { numeric: true }))[0];
+
+const lineBadges = LINES.map((l) => {
+  const rel = latestPublished(releases, l.id);
+  return {
+    id: l.id,
+    label: l.label,
+    version: rel?.data.version ?? '',
+    href: l.members[0]?.href ?? '/products/',
+  };
+});
+
+const sixPains = [
+  {
+    num: '01',
+    tag: 'Drivers',
+    title: 'Swap out Kepware without paying per tag',
+    body: 'Connect 19 native PLC protocols from one binary. Add lines and brands with zero extra driver packs.',
+    href: '/kepware-alternative/',
+    cta: 'Compare against Kepware',
+  },
+  {
+    num: '02',
+    tag: 'Alarms',
+    title: 'The trip that cleared at 3 a.m. stays on the list',
+    body: 'Built-in ISA-18.2 alarm tracking keeps transient trips visible until an operator signs them off.',
+    href: '/gateway/',
+    cta: 'Inspect alarm handling',
+  },
+  {
+    num: '03',
+    tag: 'Historian',
+    title: 'Keep every reading on any low-cost box',
+    body: 'Record high-rate PLC telemetry right beside the machine with no per-tag tiers or Windows server bloat.',
+    href: '/edge/',
+    cta: 'Explore HotLoop Edge',
+  },
+  {
+    num: '04',
+    tag: 'Dead WAN',
+    title: 'Lose the WAN, keep every reading',
+    body: 'HotLoop Relay buffers every sample to disk during uplink drops and replays the full gap on reconnect.',
+    href: '/relay/',
+    cta: 'Inspect HotLoop Relay',
+  },
+  {
+    num: '05',
+    tag: 'Flows',
+    title: 'Run Node-RED flows without the bog-down',
+    body: 'Import existing flows into a 45.6 MB container with 117 node types and sub-second startup.',
+    href: '/flow/',
+    cta: 'Inspect HotLoop Flow',
+  },
+  {
+    num: '06',
+    tag: 'Outbound',
+    title: 'Send plant data out without opening a port',
+    body: 'Stream live tags out over outbound-only OPC UA links while keeping inbound firewall rules locked shut.',
+    href: '/transmitter/',
+    cta: 'Inspect Transmitter',
+  },
+];
 ---
 
-<Home />
+<Base
+  title="HotLoop | Get the Data Out of Every PLC Without Tag Fees"
+  description="Connect 19 native PLC protocols, built-in ISA-18.2 alarms, historian, and web HMI on any low-cost box. Zero per-tag fees. Deploy free on EmberNET."
+  ogAlt="HotLoop industrial automation gateway, historian, alarms, and web HMI running on hardware beside your PLCs."
+>
+  <!-- BAND 1: Split Hero with live product UI right -->
+  <section class="hl-band hl-hero">
+    <div class="hl-wrap hl-hero-grid">
+      <div class="hl-hero-copy">
+        <div class="hl-status-pill mono">
+          <span class="hl-dot" aria-hidden="true"></span>
+          <span>HotLoop Core {gwOut.data.version}</span>
+          <span class="hl-sep" aria-hidden="true">/</span>
+          <span>{nativeCount} Native Drivers</span>
+          <span class="hl-sep" aria-hidden="true">/</span>
+          <span>Source Available</span>
+        </div>
+        <h1>Get the data out of every PLC.</h1>
+        <p class="hl-hero-sub">
+          Your machine data sits locked behind different PLC protocols and per-tag fees. HotLoop connects to every brand and keeps every reading, on hardware you already own.
+        </p>
+        <div class="hl-actions">
+          <a class="hl-btn hl-btn-primary" href="/free-demo/">Set up a free demo</a>
+          <a class="hl-link-arrow" href="#live-loop">
+            Watch a control loop run <span aria-hidden="true">-&gt;</span>
+          </a>
+        </div>
+        <div class="hl-hero-meta">
+          <a class="hl-wp-link" href="/white-papers/escaping-kepware-wonderware-scada-tag-tax/">
+            Read the Kepware and HighByte white paper <span aria-hidden="true">-&gt;</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="hl-hero-visual">
+        <div class="hl-panel hl-bezel">
+          <div class="hl-bezel-bar mono">
+            <span class="hl-bezel-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="hl-bezel-title">hotloop-glass :: plant-a / line-1</span>
+            <span class="hl-bezel-ok">LIVE · 0 TAG FEES</span>
+          </div>
+          <div class="hl-bezel-screen">
+            <img
+              class="hl-shot-light"
+              src="/glass/glass-full.png"
+              alt="HotLoop Glass ISA-101 operator interface showing live PLC tags, trends, and equipment states"
+              width="1440"
+              height="900"
+              loading="eager"
+              fetchpriority="high"
+            />
+            <img
+              class="hl-shot-dark"
+              src="/glass/glass-full-dark.png"
+              alt="HotLoop Glass ISA-101 operator interface in dark theme showing live PLC tags and trends"
+              width="1440"
+              height="900"
+              loading="eager"
+            />
+          </div>
+          <div class="hl-bezel-foot mono">
+            <span>OPC UA · Modbus · EtherNet/IP · S7comm · CODESYS</span>
+            <span>45.6 MB Flow</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BAND 2: 3-up Stats Strip + Customer Proof -->
+  <section class="hl-band hl-band-stone hl-stats-band">
+    <div class="hl-wrap">
+      <div class="hl-stats-head">
+        <h2>Nineteen drivers. One program. Zero license keys.</h2>
+        <p class="hl-measure">
+          Skip the dongle hunt and per-driver add-ons. Every protocol compiles straight into one binary that runs on any low-cost box next to your machine.
+        </p>
+      </div>
+      <div class="hl-stats-grid">
+        <div class="hl-stat-item">
+          <div class="hl-stat-num mono">{nativeCount}</div>
+          <div class="hl-stat-label">Native PLC drivers compiled in</div>
+          <p class="hl-stat-note">Modbus, EtherNet/IP, Siemens S7, OPC UA, CODESYS, MQTT, Sparkplug B, and more.</p>
+        </div>
+        <div class="hl-stat-item">
+          <div class="hl-stat-num mono">{nodes.length}</div>
+          <div class="hl-stat-label">Flow node types ready out of the box</div>
+          <p class="hl-stat-note">Import existing Node-RED flows and run them without runtime stalls.</p>
+        </div>
+        <div class="hl-stat-item">
+          <div class="hl-stat-num mono">45.6<span class="hl-unit">MB</span></div>
+          <div class="hl-stat-label">HotLoop Flow container image</div>
+          <p class="hl-stat-note">Starts in under a second on plant-floor x86 or ARM64 hardware.</p>
+        </div>
+      </div>
+
+      <div class="hl-proof-strip" aria-label="Production deployments">
+        <span class="hl-proof-label mono">LIVE IN PRODUCTION AT</span>
+        <div class="hl-proof-logos">
+          <img class="hl-logo-dayglo" src="/customers/dayglo-logo.svg" alt="DayGlo" height="28" loading="lazy" />
+          <img class="hl-logo-sbf" src="/customers/shepherd-boy-farms-logo.png" alt="Shepherd Boy Farms" height="34" loading="lazy" />
+        </div>
+        <div class="hl-release-bar mono" aria-label="Current published release lines">
+          {lineBadges.map((b) => (
+            <a class="hl-rel-pill" href={b.href}>
+              {b.label} line, {b.version}
+            </a>
+          ))}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BAND 3: Six Pain Pillars (6-up borderless tile grid) -->
+  <section class="hl-band">
+    <div class="hl-wrap">
+      <div class="hl-section-head">
+        <span class="hl-eyebrow mono">PLANT-FLOOR REALITY</span>
+        <h2>Six ways plant data gets stuck, lost, or overpriced.</h2>
+        <p class="hl-measure">
+          Legacy OPC servers and tag-metered SCADA stacks turn every new skid into a renewal quote. HotLoop removes all six bottlenecks in one suite.
+        </p>
+      </div>
+      <div class="hl-pillar-grid">
+        {sixPains.map((p) => (
+          <a class="hl-tile" href={p.href}>
+            <div class="hl-tile-top mono">
+              <span class="hl-tile-num">{p.num}</span>
+              <span class="hl-tile-tag">{p.tag}</span>
+            </div>
+            <h3>{p.title}</h3>
+            <p>{p.body}</p>
+            <span class="hl-tile-cta">{p.cta} <span aria-hidden="true">-&gt;</span></span>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- BAND 4: Pillar : Drivers + Kepware replacement -->
+  <section class="hl-band hl-band-stone">
+    <div class="hl-wrap hl-split">
+      <div class="hl-split-copy">
+        <span class="hl-eyebrow mono">01 / CONNECTIVITY</span>
+        <h2>Swap out Kepware without paying per tag.</h2>
+        <p>
+          Stop buying a new driver pack every time a Siemens, Allen-Bradley, or Modbus machine hits your floor. HotLoop Gateway and HotLoop IoT speak {nativeCount} native protocols plus eight gateway-mode protocols with zero per-tag ceilings.
+        </p>
+        <p>
+          Already running Ignition? Keep your screens. HotLoop Gateway is verified in both directions with Ignition over OPC UA so you replace expensive edge pollers without rewriting a single view.
+        </p>
+        <div class="hl-inline-links mono">
+          <a href="/gateway/">HotLoop Gateway</a>
+          <a href="/iot/">HotLoop IoT</a>
+          <a href="/integrations/">{nativeCount} native drivers</a>
+        </div>
+        <div class="hl-actions">
+          <a class="hl-btn hl-btn-primary" href="/kepware-alternative/">Compare HotLoop vs. Kepware</a>
+          <a class="hl-link-arrow" href="/white-papers/escaping-kepware-wonderware-scada-tag-tax/">
+            Read the tag-tax white paper <span aria-hidden="true">-&gt;</span>
+          </a>
+        </div>
+      </div>
+      <div class="hl-split-media">
+        <div class="hl-panel hl-shot-frame">
+          <img
+            class="hl-shot-light"
+            src="/codesys/device.png"
+            alt="HotLoop device and driver browser showing live PLC connections and tags"
+            width="1280"
+            height="800"
+            loading="lazy"
+          />
+          <img
+            class="hl-shot-dark"
+            src="/codesys/device-dark.png"
+            alt="HotLoop device and driver browser in dark theme"
+            width="1280"
+            height="800"
+            loading="lazy"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BAND 5: Pillar : Alarms + Historian + Glass HMI (flipped) -->
+  <section class="hl-band">
+    <div class="hl-wrap hl-split hl-split-flip">
+      <div class="hl-split-media">
+        <div class="hl-panel hl-shot-frame">
+          <img
+            class="hl-shot-light"
+            src="/codesys/alarms.png"
+            alt="HotLoop ISA-18.2 alarm list showing unacknowledged transient trips and shelving controls"
+            width="1280"
+            height="800"
+            loading="lazy"
+          />
+          <img
+            class="hl-shot-dark"
+            src="/codesys/alarms-dark.png"
+            alt="HotLoop ISA-18.2 alarm list in dark theme"
+            width="1280"
+            height="800"
+            loading="lazy"
+          />
+        </div>
+      </div>
+      <div class="hl-split-copy">
+        <span class="hl-eyebrow mono">02 / ALARMS &amp; HISTORIAN</span>
+        <h2>The trip that cleared at 3 a.m. stays on the list.</h2>
+        <p>
+          A dead sensor should never flood the night shift with false low-level alarms. HotLoop stamps failed polls with bad quality right away and tracks acknowledged and cleared states separately under ISA-18.2.
+        </p>
+        <p>
+          Every reading lands in the built-in historian and draws on HotLoop Glass ISA-101 web HMIs across panel PCs, tablets, and phones with zero concurrent-viewer fees.
+        </p>
+        <div class="hl-inline-links mono">
+          <a href="/edge/">HotLoop Edge</a>
+          <a href="/glass/">HotLoop Glass</a>
+          <a href="/wonderware-alternative/">Replace Wonderware</a>
+        </div>
+        <div class="hl-actions">
+          <a class="hl-btn hl-btn-primary" href="/glass/">Inspect HotLoop Glass</a>
+          <a class="hl-link-arrow" href="/features/">
+            Review all gateway capabilities <span aria-hidden="true">-&gt;</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BAND 6: Pillar : Dead WAN + Flows + Cascade (Two-up UI cards) -->
+  <section class="hl-band hl-band-stone">
+    <div class="hl-wrap">
+      <div class="hl-section-head">
+        <span class="hl-eyebrow mono">03 / RESILIENT EDGE &amp; AUTOMATION</span>
+        <h2>Lose the WAN, keep every reading.</h2>
+        <p class="hl-measure">
+          Cell links drop and fiber cuts happen mid-shift. HotLoop buffers telemetry to local disk, runs your logic locally, and syncs clean gaps the moment connectivity returns.
+        </p>
+      </div>
+      <div class="hl-two-up">
+        <article class="hl-feature-box">
+          <div class="hl-feature-img">
+            <img class="hl-shot-light" src="/flow/editor.png" alt="HotLoop Flow visual editor running plant logic flows" width="1280" height="800" loading="lazy" />
+            <img class="hl-shot-dark" src="/flow/editor-dark.png" alt="HotLoop Flow visual editor in dark theme" width="1280" height="800" loading="lazy" />
+          </div>
+          <div class="hl-feature-body">
+            <h3>HotLoop Flow and Relay keep lines moving offline</h3>
+            <p>
+              Buffer every tag through a dead WAN with the 15 MB Relay collector and run {nodes.length} Flow node types in a 45.6 MB container with sub-second startup.
+            </p>
+            <div class="hl-inline-links mono">
+              <a href="/relay/">Inspect Relay -&gt;</a>
+              <a href="/flow/">Inspect Flow -&gt;</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="hl-feature-box">
+          <div class="hl-feature-img">
+            <img class="hl-shot-light" src="/cascade/workflows.png" alt="HotLoop Cascade workflow automation chaining plant events to ERP and CMMS" width="1280" height="800" loading="lazy" />
+            <img class="hl-shot-dark" src="/cascade/workflows-dark.png" alt="HotLoop Cascade workflow automation in dark theme" width="1280" height="800" loading="lazy" />
+          </div>
+          <div class="hl-feature-body">
+            <h3>HotLoop Cascade and CODESYS cut glue code to zero</h3>
+            <p>
+              Chain alarms to ERP, CMMS, and private AI agents without a cloud bill, and read 100,000+ CODESYS variables in 2.4 seconds beside the controller.
+            </p>
+            <div class="hl-inline-links mono">
+              <a href="/cascade/">Inspect Cascade -&gt;</a>
+              <a href="/codesys/">Inspect CODESYS -&gt;</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- BAND 7: Pillar : Outbound Data + Live Control Loop -->
+  <section class="hl-band" id="live-loop">
+    <div class="hl-wrap hl-loop-grid">
+      <div class="hl-split-copy">
+        <span class="hl-eyebrow mono">04 / SAFE WRITES &amp; OUTBOUND STREAMING</span>
+        <h2>Send plant data out without opening a port.</h2>
+        <p>
+          HotLoop Transmitter pushes live OPC UA values over outbound-only connections so your IT team never punches an inbound hole into the controls network.
+        </p>
+        <p>
+          Every setpoint from an operator screen, a Flow rule, or a Cascade agent passes through one Safe writes gate that checks arming state and hard limits before touching the PLC. Try the live loop beside this text.
+        </p>
+        <div class="hl-actions">
+          <a class="hl-btn hl-btn-primary" href="/transmitter/">Inspect HotLoop Transmitter</a>
+          <a class="hl-link-arrow" href="/products/">
+            Compare all eight products <span aria-hidden="true">-&gt;</span>
+          </a>
+        </div>
+      </div>
+      <div class="hl-loop-stage">
+        <LoopInstrument />
+      </div>
+    </div>
+  </section>
+
+  <!-- BAND 8A: EmberNET Distribution + Independence Band -->
+  <section class="hl-band hl-band-stone hl-partner-band">
+    <div class="hl-wrap hl-split">
+      <div class="hl-split-copy">
+        <span class="hl-eyebrow mono">PRODUCTION DISTRIBUTION</span>
+        <h2>Run HotLoop in production on EmberNET.</h2>
+        <p>
+          HotLoop is built by HotLoop LLC and distributed professionally on EmberNET at no additional cost. Click once in the EmberNET App Store and hit live PLC telemetry in 1 minute 7 seconds with zero license keys and zero per-tag fees.
+        </p>
+        <p>
+          You inspect the source code under the HotLoop Source License Agreement 1.0, own every tag map and historian database, and talk directly to the engineers who build the software.
+        </p>
+        <div class="hl-actions">
+          <a class="hl-btn hl-btn-primary" href="/white-papers/escaping-kepware-wonderware-scada-tag-tax/">Read the Kepware and HighByte white paper</a>
+          <a class="hl-link-arrow" href="/license/">
+            Read the HotLoop license <span aria-hidden="true">-&gt;</span>
+          </a>
+        </div>
+      </div>
+      <div class="hl-split-media">
+        <div class="hl-panel hl-shot-frame">
+          <img
+            src="/embernet-install/hotloop-install-08-board-live.webp"
+            alt="HotLoop running live inside an EmberNET plant cluster after one-click App Store install"
+            width="1280"
+            height="720"
+            loading="lazy"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BAND 8B: Dark Close -->
+  <section class="hl-close">
+    <div class="hl-wrap hl-close-inner">
+      <span class="hl-close-eyebrow mono">ZERO LICENSE KEYS · $0 FREE PILOT ON EMBERNET</span>
+      <h2>Start on one machine today, free.</h2>
+      <p>
+        Put HotLoop on a spare box beside one live PLC. Verify your exact tags against your current OPC server in an afternoon with zero per-driver renewals.
+      </p>
+      <div class="hl-actions hl-close-actions">
+        <a class="hl-btn hl-btn-primary" href="/free-demo/">Set up a free demo</a>
+        <a class="hl-link-arrow hl-link-light" href="/talk-to-an-engineer/">
+          Talk to an engineer <span aria-hidden="true">-&gt;</span>
+        </a>
+      </div>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .hl-wrap {
+    max-width: 1200px;
+    margin-inline: auto;
+    padding-inline: clamp(20px, 4vw, 48px);
+  }
+  .hl-band {
+    padding-block: clamp(56px, 7vw, 104px);
+    background: var(--hl-bg);
+  }
+  .hl-band-stone {
+    background: var(--hl-sunken);
+  }
+  .hl-eyebrow {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--hl-link);
+    margin-bottom: 12px;
+  }
+  :global(:root[data-theme='dark']) .hl-eyebrow { color: var(--hl-orange); }
+
+  h1, h2, h3 {
+    font-weight: 600;
+    color: var(--hl-ink);
+    letter-spacing: -0.02em;
+  }
+  .hl-hero h1 {
+    font-size: clamp(2.5rem, 4.6vw, 4.25rem);
+    line-height: 1.03;
+    max-width: 14ch;
+    margin: 0;
+  }
+  .hl-band h2 {
+    font-size: clamp(1.85rem, 3.2vw, 2.85rem);
+    line-height: 1.08;
+    max-width: 20ch;
+    margin: 0 0 16px;
+  }
+  .hl-measure {
+    max-width: 560px;
+    color: var(--hl-ink-soft);
+    font-size: 1rem;
+    line-height: 1.55;
+    margin: 0;
+  }
+
+  /* Flat 8px rectangular buttons */
+  .hl-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 16px 24px;
+    margin-top: 24px;
+  }
+  .hl-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 44px;
+    padding: 0 20px;
+    border-radius: 8px;
+    font-size: 0.9375rem;
+    font-weight: 600;
+    text-decoration: none;
+    border: 0;
+    box-shadow: none;
+    transition: background-color 140ms ease, transform 140ms ease;
+  }
+  .hl-btn-primary {
+    background: var(--hl-orange);
+    color: var(--hl-on-accent);
+  }
+  .hl-btn-primary:hover {
+    background: var(--hl-orange-hover);
+    transform: translateY(-1px);
+  }
+  .hl-link-arrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.9375rem;
+    font-weight: 500;
+    color: var(--hl-link);
+    text-decoration: none;
+  }
+  .hl-link-arrow:hover {
+    color: var(--hl-link-hover);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+  :global(:root[data-theme='dark']) .hl-link-arrow { color: var(--hl-orange); }
+
+  /* Band 1: Hero */
+  .hl-hero {
+    padding-block: clamp(32px, 4.5vw, 64px) clamp(48px, 6vw, 88px);
+  }
+  .hl-hero-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr);
+    gap: clamp(28px, 4vw, 56px);
+    align-items: center;
+  }
+  .hl-hero-copy {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .hl-status-pill {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 12px;
+    border-radius: 6px;
+    background: var(--hl-sunken);
+    color: var(--hl-ink-soft);
+    font-size: 0.78rem;
+    margin-bottom: 20px;
+  }
+  .hl-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #16A34A;
+    flex: none;
+  }
+  .hl-sep { opacity: 0.45; }
+  .hl-hero-sub {
+    margin: 18px 0 0;
+    max-width: 50ch;
+    font-size: 1.0625rem;
+    line-height: 1.55;
+    color: var(--hl-ink-soft);
+  }
+  .hl-hero-meta {
+    margin-top: 20px;
+    padding-top: 16px;
+    border-top: 1px solid var(--hl-border);
+    width: 100%;
+    max-width: 460px;
+  }
+  .hl-wp-link {
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--hl-ink);
+    text-decoration: none;
+  }
+  .hl-wp-link:hover { color: var(--hl-link); text-decoration: underline; text-underline-offset: 4px; }
+
+  /* Product Bezel Visual */
+  .hl-panel {
+    border-radius: 16px;
+    overflow: hidden;
+    background: var(--hl-sunken);
+  }
+  .hl-bezel {
+    background: #14161A;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+  }
+  .hl-bezel-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 10px 14px;
+    background: #0E1116;
+    color: #9CA3AF;
+    font-size: 0.72rem;
+  }
+  .hl-bezel-dots {
+    display: inline-flex;
+    gap: 6px;
+  }
+  .hl-bezel-dots i {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #374151;
+    display: block;
+  }
+  .hl-bezel-title { color: #E5E7EB; }
+  .hl-bezel-ok { color: #F59E0B; font-weight: 600; }
+  .hl-bezel-screen img,
+  .hl-shot-frame img,
+  .hl-feature-img img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  .hl-bezel-foot {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 9px 14px;
+    background: #0E1116;
+    color: #9CA3AF;
+    font-size: 0.72rem;
+  }
+  .hl-shot-dark { display: none !important; }
+  :global(:root[data-theme='dark']) .hl-shot-light { display: none !important; }
+  :global(:root[data-theme='dark']) .hl-shot-dark { display: block !important; }
+
+  /* Band 2: Stats + Proof */
+  .hl-stats-band {
+    padding-block: clamp(44px, 5vw, 72px);
+  }
+  .hl-stats-head {
+    margin-bottom: 32px;
+  }
+  .hl-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+  }
+  .hl-stat-item {
+    background: var(--hl-card);
+    border-radius: 12px;
+    padding: 24px;
+  }
+  .hl-stat-num {
+    font-size: clamp(2.25rem, 3.6vw, 3.25rem);
+    font-weight: 600;
+    line-height: 1;
+    color: var(--hl-ink);
+    letter-spacing: -0.03em;
+  }
+  .hl-unit {
+    font-size: 1.15rem;
+    margin-left: 4px;
+    color: var(--hl-link);
+  }
+  :global(:root[data-theme='dark']) .hl-unit { color: var(--hl-orange); }
+  .hl-stat-label {
+    margin-top: 10px;
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--hl-ink);
+  }
+  .hl-stat-note {
+    margin: 6px 0 0;
+    font-size: 0.875rem;
+    line-height: 1.45;
+    color: var(--hl-ink-soft);
+  }
+
+  .hl-proof-strip {
+    margin-top: 32px;
+    padding-top: 24px;
+    border-top: 1px solid var(--hl-border);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px 28px;
+  }
+  .hl-proof-label {
+    font-size: 0.72rem;
+    letter-spacing: 0.08em;
+    color: var(--hl-ink-soft);
+  }
+  .hl-proof-logos {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+  }
+  .hl-proof-logos img {
+    height: 30px;
+    width: auto;
+    object-fit: contain;
+    opacity: 0.9;
+  }
+  :global(:root[data-theme='dark']) .hl-proof-logos img {
+    filter: brightness(0) invert(1);
+    opacity: 0.85;
+  }
+  .hl-release-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .hl-rel-pill {
+    font-size: 0.72rem;
+    color: var(--hl-ink-soft);
+    background: var(--hl-card);
+    padding: 4px 10px;
+    border-radius: 6px;
+    text-decoration: none;
+  }
+  .hl-rel-pill:hover { color: var(--hl-link); }
+
+  /* Band 3: Six Pain Pillars */
+  .hl-section-head {
+    margin-bottom: 36px;
+  }
+  .hl-pillar-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+  }
+  .hl-tile {
+    display: flex;
+    flex-direction: column;
+    background: var(--hl-sunken);
+    border-radius: 12px;
+    padding: 24px;
+    text-decoration: none;
+    color: inherit;
+    transition: transform 140ms ease;
+  }
+  .hl-tile:hover { transform: translateY(-2px); }
+  .hl-tile-top {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.75rem;
+    color: var(--hl-link);
+    margin-bottom: 12px;
+  }
+  :global(:root[data-theme='dark']) .hl-tile-top { color: var(--hl-orange); }
+  .hl-tile h3 {
+    font-size: 1.2rem;
+    line-height: 1.22;
+    margin: 0 0 10px;
+  }
+  .hl-tile p {
+    font-size: 0.9375rem;
+    line-height: 1.5;
+    color: var(--hl-ink-soft);
+    margin: 0 0 16px;
+    flex: 1;
+  }
+  .hl-tile-cta {
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--hl-link);
+  }
+  :global(:root[data-theme='dark']) .hl-tile-cta { color: var(--hl-orange); }
+
+  /* Alternating Split Rows */
+  .hl-split,
+  .hl-loop-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr);
+    gap: clamp(28px, 4.5vw, 64px);
+    align-items: center;
+  }
+  .hl-split-copy p {
+    max-width: 560px;
+    font-size: 1rem;
+    line-height: 1.55;
+    color: var(--hl-ink-soft);
+    margin: 0 0 14px;
+  }
+  .hl-inline-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 18px;
+    margin-top: 16px;
+    font-size: 0.82rem;
+  }
+  .hl-inline-links a {
+    color: var(--hl-ink);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+  .hl-inline-links a:hover { color: var(--hl-link); }
+  .hl-shot-frame {
+    padding: 12px;
+    background: var(--hl-card);
+    border-radius: 16px;
+  }
+  .hl-shot-frame img {
+    border-radius: 10px;
+  }
+
+  /* Two-up UI Feature Boxes */
+  .hl-two-up {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+  }
+  .hl-feature-box {
+    background: var(--hl-card);
+    border-radius: 16px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+  .hl-feature-img {
+    padding: 16px 16px 0;
+    background: var(--hl-card);
+  }
+  .hl-feature-img img {
+    border-radius: 10px;
+  }
+  .hl-feature-body {
+    padding: 24px;
+  }
+  .hl-feature-body h3 {
+    font-size: 1.35rem;
+    line-height: 1.2;
+    margin: 0 0 10px;
+  }
+  .hl-feature-body p {
+    font-size: 0.95rem;
+    line-height: 1.55;
+    color: var(--hl-ink-soft);
+    margin: 0;
+  }
+
+  /* Live Loop Stage */
+  .hl-loop-stage {
+    background: var(--hl-sunken);
+    border-radius: 16px;
+    padding: 20px;
+  }
+
+  /* Dark Close */
+  .hl-close {
+    background: #0E1116;
+    color: #F5F3EF;
+    padding-block: clamp(64px, 8vw, 112px);
+  }
+  .hl-close-inner {
+    max-width: 760px;
+  }
+  .hl-close-eyebrow {
+    display: inline-block;
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+    color: #F59E0B;
+    margin-bottom: 14px;
+  }
+  .hl-close h2 {
+    color: #FFFFFF;
+    font-size: clamp(2rem, 3.6vw, 3.25rem);
+    line-height: 1.06;
+    margin: 0 0 16px;
+  }
+  .hl-close p {
+    color: #B6BCC6;
+    font-size: 1.0625rem;
+    line-height: 1.55;
+    max-width: 540px;
+    margin: 0;
+  }
+  .hl-link-light { color: #F5F3EF; }
+  .hl-link-light:hover { color: #F59E0B; }
+
+  @media (max-width: 960px) {
+    .hl-hero-grid,
+    .hl-split,
+    .hl-loop-grid,
+    .hl-two-up,
+    .hl-stats-grid,
+    .hl-pillar-grid {
+      grid-template-columns: 1fr;
+    }
+    .hl-split-flip .hl-split-media { order: 2; }
+    .hl-hero { padding-top: 24px; }
+    .hl-hero h1 { font-size: clamp(2.15rem, 9vw, 3rem); }
+    .hl-bezel-foot { flex-direction: column; gap: 4px; }
+  }
+</style>
