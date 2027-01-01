@@ -66,6 +66,11 @@ const active = (href: string) => path === href || path.startsWith(href);
   </div>
 </header>
 
+<style is:global>
+  /* If the search script is slow or down, the box stays out of sight and the header holds its shape: nothing breaks and no error shows. */
+  ember-site-search:not(:defined), .searchmenu:has(ember-site-search:not(:defined)) { visibility: hidden; }
+</style>
+
 <style>
   header.site {
     position: sticky; top: 0; z-index: 50;
