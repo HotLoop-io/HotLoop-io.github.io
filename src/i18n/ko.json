@@ -1,9 +1,9 @@
 {
   "c.search": "모든 페이지 검색",
-  "s.title": "HotLoop, EmberNet, Fireball의 모든 페이지 검색",
-  "s.desc": "HotLoop, 문서, EmberNet, Fireball, 스토어의 모든 페이지를 검색하고 각 결과를 해당 사이트에서 여세요.",
+  "s.title": "HotLoop, EmberNET, Fireball의 모든 페이지 검색",
+  "s.desc": "HotLoop, 문서, EmberNET, Fireball, 스토어의 모든 페이지를 검색하고 각 결과를 해당 사이트에서 여세요.",
   "s.h1": "어느 사이트에서든 필요한 페이지를 찾으세요",
-  "s.lede": "한 번의 검색으로 HotLoop, 문서, EmberNet, Fireball, 스토어를 모두 훑어 정확한 페이지로 바로 이동합니다.",
+  "s.lede": "한 번의 검색으로 HotLoop, 문서, EmberNET, Fireball, 스토어를 모두 훑어 정확한 페이지로 바로 이동합니다.",
   "s.none": "{q}와(과) 일치하는 페이지가 없습니다.",
   "s.more": "더 보기",
   "s.all": "모든 결과 보기",

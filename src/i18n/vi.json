@@ -1,9 +1,9 @@
 {
   "c.search": "Tìm trong mọi trang",
-  "s.title": "Tìm trong mọi trang của HotLoop, EmberNet và Fireball",
-  "s.desc": "Tìm trong từng trang của HotLoop, tài liệu, EmberNet, Fireball và Cửa hàng, rồi mở mỗi kết quả trên đúng trang web của nó.",
+  "s.title": "Tìm trong mọi trang của HotLoop, EmberNET và Fireball",
+  "s.desc": "Tìm trong từng trang của HotLoop, tài liệu, EmberNET, Fireball và Cửa hàng, rồi mở mỗi kết quả trên đúng trang web của nó.",
   "s.h1": "Tìm đúng trang bạn cần trên bất kỳ trang web nào của chúng tôi",
-  "s.lede": "Một lần tìm kiếm bao phủ HotLoop, tài liệu, EmberNet, Fireball và Cửa hàng, nên bạn đến thẳng trang cần tìm.",
+  "s.lede": "Một lần tìm kiếm bao phủ HotLoop, tài liệu, EmberNET, Fireball và Cửa hàng, nên bạn đến thẳng trang cần tìm.",
   "s.none": "Không có trang nào khớp với {q}.",
   "s.more": "Xem thêm",
   "s.all": "Xem tất cả kết quả",

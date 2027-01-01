@@ -1,9 +1,9 @@
 {
   "c.search": "搜索所有页面",
-  "s.title": "搜索 HotLoop、EmberNet 和 Fireball 的所有页面",
-  "s.desc": "搜索 HotLoop、文档、EmberNet、Fireball 和商店的每一个页面，并在其所属网站上打开每条结果。",
+  "s.title": "搜索 HotLoop、EmberNET 和 Fireball 的所有页面",
+  "s.desc": "搜索 HotLoop、文档、EmberNET、Fireball 和商店的每一个页面，并在其所属网站上打开每条结果。",
   "s.h1": "在我们任何一个网站上找到你需要的页面",
-  "s.lede": "一次搜索覆盖 HotLoop、文档、EmberNet、Fireball 和商店，让你直达所需页面。",
+  "s.lede": "一次搜索覆盖 HotLoop、文档、EmberNET、Fireball 和商店，让你直达所需页面。",
   "s.none": "没有与 {q} 匹配的页面。",
   "s.more": "显示更多",
   "s.all": "查看全部结果",

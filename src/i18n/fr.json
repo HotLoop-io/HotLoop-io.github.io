@@ -1,9 +1,9 @@
 {
   "c.search": "Rechercher dans toutes les pages",
-  "s.title": "Recherchez toutes les pages de HotLoop, EmberNet et Fireball",
-  "s.desc": "Recherchez dans chaque page de HotLoop, sa documentation, EmberNet, Fireball et la boutique, et ouvrez chaque résultat sur son propre site.",
+  "s.title": "Recherchez toutes les pages de HotLoop, EmberNET et Fireball",
+  "s.desc": "Recherchez dans chaque page de HotLoop, sa documentation, EmberNET, Fireball et la boutique, et ouvrez chaque résultat sur son propre site.",
   "s.h1": "Trouvez la page qu'il vous faut sur n'importe lequel de nos sites",
-  "s.lede": "Une seule recherche couvre HotLoop, la documentation, EmberNet, Fireball et la boutique, pour arriver sur la page exacte.",
+  "s.lede": "Une seule recherche couvre HotLoop, la documentation, EmberNET, Fireball et la boutique, pour arriver sur la page exacte.",
   "s.none": "Aucune page ne correspond à {q}.",
   "s.more": "Afficher plus",
   "s.all": "Voir tous les résultats",
