@@ -45,7 +45,7 @@ export const GLASS_SECTIONS = [
   {
     "h2": "Free to use, and in production today",
     "body": [
-      "Skip the HMI license entirely. Glass has no license keys, its source is public under the HotLoop Source License Agreement 1.0, and home use and business use through EmberNet are both free. HotLoop already runs <a href=\"https://fireballindustries.com/case-studies/end-of-line-test-network/\">live production lines</a> with nineteen native drivers feeding the screens, and Fireball Industries, HotLoop's commercial partner, provides support, SLAs and warranties."
+      "Skip the HMI license entirely. Glass has no license keys, its source is public under the HotLoop Source License Agreement 1.0, and home use and business use through EmberNET are both free. HotLoop already runs <a href=\"https://fireballindustries.com/case-studies/end-of-line-test-network/\">live production lines</a> with nineteen native drivers feeding the screens, and Fireball Industries, HotLoop's commercial partner, provides support, SLAs and warranties."
     ],
     "cta": {
       "text": "Read which license applies to you.",
