@@ -53,7 +53,7 @@ export const PAGES: AltCopy[] = [
   <li><strong>Operations:</strong> a dead sensor shows as a dead sensor and bad quality stays visible, so nobody trusts a frozen number.</li>
   <li><strong>Engineering:</strong> drivers are compiled into the binary, so you install no plugin and buy no driver pack.</li>
   <li><strong>IT:</strong> one container, one Helm chart or Podman Quadlet file, and no license server to patch.</li>
-  <li><strong>Finance:</strong> home use is free, and businesses run HotLoop on EmberNet at no additional cost, starting with a free Pilot.</li>
+  <li><strong>Finance:</strong> home use is free, and businesses run HotLoop on EmberNET at no additional cost, starting with a free Pilot.</li>
 </ul>
 <h2>Put a 15 MB relay in the remote cabinet and run it from the Gateway</h2>
 <p>A remote cabinet needs its data upstream without a server inside it, so the HotLoop Relay polls with the same drivers in about 15 MB, forwards over Sparkplug B and holds readings on disk when the link drops. The Gateway's fleet management restarts it or sends it a new device file, which saves the drive out to the cabinet.</p>
@@ -78,7 +78,7 @@ export const PAGES: AltCopy[] = [
     <tr><th scope="row">Raise alarms</th><td>Handled in SCADA</td><td>ISA-18.2 alarms with paging to ntfy, Gotify, Discord, webhook and email</td></tr>
     <tr><th scope="row">Guard writes</th><td>Handled in SCADA</td><td>Safe writes: eight checks, audited before the value goes out</td></tr>
     <tr><th scope="row">Run a fleet</th><td>Kepware+ Manager</td><td>Fleet management of Relays from the Gateway</td></tr>
-    <tr><th scope="row">Price</th><td>Priced to your project, by quote</td><td>Free to use. Businesses run it on EmberNet at no additional cost</td></tr>
+    <tr><th scope="row">Price</th><td>Priced to your project, by quote</td><td>Free to use. Businesses run it on EmberNET at no additional cost</td></tr>
   </tbody>
 </table>`,
     ctas: ctas([{ label: 'See the 19 drivers your PLCs already speak', href: '/integrations/' }]),
@@ -132,7 +132,7 @@ export const PAGES: AltCopy[] = [
     <tr><th scope="col">What you need</th><th scope="col">Ignition Edge</th><th scope="col">HotLoop</th></tr>
   </thead>
   <tbody>
-    <tr><th scope="row">Price per box</th><td>Edge IIoT $945, Edge Panel $1,950, bulk discounts on a schedule</td><td>Free to use. Businesses run it on EmberNet at no additional cost</td></tr>
+    <tr><th scope="row">Price per box</th><td>Edge IIoT $945, Edge Panel $1,950, bulk discounts on a schedule</td><td>Free to use. Businesses run it on EmberNET at no additional cost</td></tr>
     <tr><th scope="row">Operator screens</th><td>Edge Panel, up to 2 concurrent client views</td><td>Glass in any browser, per role, per screen, with panel mode</td></tr>
     <tr><th scope="row">Data off the machine</th><td>Edge IIoT transmits and syncs edge data</td><td>Sparkplug B store and forward in Edge and the Relay</td></tr>
     <tr><th scope="row">History on the box</th><td>35 days internal storage, no database connectivity</td><td>90 days by default in Edge, SQLite, PostgreSQL or TimescaleDB</td></tr>
@@ -171,7 +171,7 @@ export const PAGES: AltCopy[] = [
   <li><strong>Operations:</strong> alarms, shelving and write buttons on the screen at the machine.</li>
   <li><strong>Engineering:</strong> screens move between installs as files, and CODESYS screen import turns a visualization export into a Glass screen.</li>
   <li><strong>IT:</strong> a browser is the only client, so there is no plugin to patch.</li>
-  <li><strong>Finance:</strong> Glass is free to use with no license keys, and businesses run it on EmberNet at no additional cost.</li>
+  <li><strong>Finance:</strong> Glass is free to use with no license keys, and businesses run it on EmberNET at no additional cost.</li>
 </ul>
 <h2>The maintenance supervisor who wants to acknowledge an alarm where the trend lives</h2>
 <p>A maintenance supervisor wants to acknowledge an alarm from the screen that shows the trend, while a controls engineer is tired of patching a collector, a database and a plugin for every protocol. Both build one Glass screen against a live PLC and show the plant manager the phone view the same day.</p>`,
@@ -191,7 +191,7 @@ export const PAGES: AltCopy[] = [
     <tr><th scope="row">Write to equipment</th><td>Read only</td><td>Write buttons, scripts and recipes through Safe writes</td></tr>
     <tr><th scope="row">Operator sign-in</th><td>Users and teams</td><td>PIN or badge sign-in on shared panels, audit names a person</td></tr>
     <tr><th scope="row">Phone and panel layout</th><td>Dashboards resize</td><td>One layout from panel PC to phone, panel mode with larger touch targets</td></tr>
-    <tr><th scope="row">Price</th><td>Free tier; Cloud Pro from $19 a month plus usage</td><td>Free to use. Businesses run it on EmberNet at no additional cost</td></tr>
+    <tr><th scope="row">Price</th><td>Free tier; Cloud Pro from $19 a month plus usage</td><td>Free to use. Businesses run it on EmberNET at no additional cost</td></tr>
   </tbody>
 </table>`,
     ctas: withInstall(),
@@ -218,8 +218,8 @@ export const PAGES: AltCopy[] = [
 <p>The Gateway's fleet management tracks every relay you register and sends a restart or a new device file over the connection the relay already dialed out on. The fleet list shows which version each relay runs, and the commands need no way in to the edge box, so the drive out to the cabinet is gone.</p>
 <h2>Fill the gap after a dead cell link instead of explaining a hole in the data</h2>
 <p>When the link drops, the relay holds readings on disk, 64 MiB by default, and when the broker returns the queue drains oldest first with each reading flagged historical. Your historian upstream gets the outage filled in, so the monthly report has no missing hours to explain.</p>
-<h2>Reach the cabinet through EmberNet with zero inbound ports</h2>
-<p>Ewon's Talk2m reaches the machine through a cloud service, while EmberNet reaches it through zero-trust access with zero inbound ports and post-quantum encryption, on the cloud you already run. HotLoop is distributed on EmberNet at no additional cost, so the data path and the access path come from the same place.</p>
+<h2>Reach the cabinet through EmberNET with zero inbound ports</h2>
+<p>Ewon's Talk2m reaches the machine through a cloud service, while EmberNET reaches it through zero-trust access with zero inbound ports and post-quantum encryption, on the cloud you already run. HotLoop is distributed on EmberNET at no additional cost, so the data path and the access path come from the same place.</p>
 <ul>
   <li><strong>Operations:</strong> the data keeps flowing through a bad cell link.</li>
   <li><strong>Engineering:</strong> a bad device file is refused and the old one keeps running.</li>
@@ -242,9 +242,9 @@ export const PAGES: AltCopy[] = [
     <tr><th scope="row">Forward to your systems</th><td>Configured per gateway</td><td>Sparkplug B edge node with births, sequence numbers and deaths</td></tr>
     <tr><th scope="row">Survive a dead link</th><td>Per gateway setup</td><td>Disk queue, 64 MiB by default, replayed oldest first and flagged historical</td></tr>
     <tr><th scope="row">Manage many boxes</th><td>Talk2m portal (M2web) and Ecatcher VPN client</td><td>Gateway fleet management: restart or push a device file over the relay's own outbound connection</td></tr>
-    <tr><th scope="row">Remote access plans</th><td>Free with Ewon devices; Light and Pro plans above that</td><td>EmberNet zero-trust access, zero inbound ports</td></tr>
+    <tr><th scope="row">Remote access plans</th><td>Free with Ewon devices; Light and Pro plans above that</td><td>EmberNET zero-trust access, zero inbound ports</td></tr>
     <tr><th scope="row">Write to the machine</th><td>Per configuration</td><td>None. The relay reads and forwards only</td></tr>
-    <tr><th scope="row">Price of the software</th><td>Hardware plus a cloud plan</td><td>Free to use. Businesses run it on EmberNet at no additional cost</td></tr>
+    <tr><th scope="row">Price of the software</th><td>Hardware plus a cloud plan</td><td>Free to use. Businesses run it on EmberNET at no additional cost</td></tr>
   </tbody>
 </table>`,
     ctas: ctas([{ label: 'Size the 15 MB relay for your next cabinet', href: '/relay/' }]),
@@ -280,7 +280,7 @@ export const PAGES: AltCopy[] = [
   <li><strong>Operations:</strong> a screen that loads in any browser and survives a network outage.</li>
   <li><strong>Engineering:</strong> screens travel as files, and CODESYS screen import turns a visualization export into a Glass screen.</li>
   <li><strong>IT:</strong> no Windows image to patch on the plant floor.</li>
-  <li><strong>Finance:</strong> AVEVA sells InTouch as a perpetual license or by Flex subscription, while HotLoop is free to use and businesses run it on EmberNet at no additional cost.</li>
+  <li><strong>Finance:</strong> AVEVA sells InTouch as a perpetual license or by Flex subscription, while HotLoop is free to use and businesses run it on EmberNET at no additional cost.</li>
 </ul>
 <h2>The plant engineer who inherited an InTouch node nobody has the password to</h2>
 <p>A plant engineer inherits a Windows node that runs InTouch with a password nobody remembers, while an operations manager wants the screens on the shift leads' phones. Both install HotLoop beside the old node, move one line's screens to Glass and retire the node when the last line moves.</p>`,
@@ -300,7 +300,7 @@ export const PAGES: AltCopy[] = [
     <tr><th scope="row">High-performance screens</th><td>Available in the HMI</td><td>ISA-101-style grey pages that color only what is in alarm</td></tr>
     <tr><th scope="row">Client</th><td>Windows nodes</td><td>Any browser</td></tr>
     <tr><th scope="row">Many sites</th><td>Enterprise architecture</td><td>Multi-site roll-up screen, each site keeps its own database</td></tr>
-    <tr><th scope="row">Licensing</th><td>Perpetual license or Flex subscription</td><td>Free to use. Businesses run it on EmberNet at no additional cost</td></tr>
+    <tr><th scope="row">Licensing</th><td>Perpetual license or Flex subscription</td><td>Free to use. Businesses run it on EmberNET at no additional cost</td></tr>
   </tbody>
 </table>`,
     ctas: withInstall(),
@@ -353,7 +353,7 @@ export const PAGES: AltCopy[] = [
     <tr><th scope="row">Alarms</th><td>Separate alarm tooling</td><td>ISA-18.2 alarms built in</td></tr>
     <tr><th scope="row">Reports</th><td>Separate reporting tools</td><td>Scheduled CSV or HTML reports, good readings only</td></tr>
     <tr><th scope="row">Screens</th><td>PI Vision</td><td>Glass trend cards, panel to phone</td></tr>
-    <tr><th scope="row">Price</th><td>Licensed and quoted by the vendor</td><td>Free to use. Businesses run it on EmberNet at no additional cost</td></tr>
+    <tr><th scope="row">Price</th><td>Licensed and quoted by the vendor</td><td>Free to use. Businesses run it on EmberNET at no additional cost</td></tr>
   </tbody>
 </table>`,
     ctas: ctas([{ label: 'Put your plant history in your own database', href: '/gateway/#historian' }]),
@@ -385,7 +385,7 @@ export const PAGES: AltCopy[] = [
 <h2>Go live with one machine this afternoon, then add the rest by file</h2>
 <p>Put one Relay on one machine, point it at the broker and watch the node come alive in the Gateway, then add the next machine the same way. A pushed device file applies live, so adding a device is no longer a visit to the box.</p>
 <h2>Cut the license line from five figures to zero</h2>
-<p>HighByte Intelligence Hub is an annual subscription that starts at $18,500 for Professional, while HotLoop is free to use and businesses run it on EmberNet at no additional cost, starting with a free Pilot.</p>
+<p>HighByte Intelligence Hub is an annual subscription that starts at $18,500 for Professional, while HotLoop is free to use and businesses run it on EmberNET at no additional cost, starting with a free Pilot.</p>
 <ul>
   <li><strong>Operations:</strong> a node that drops shows as dropped, with the history beside it.</li>
   <li><strong>Engineering:</strong> the whole namespace is files and Helm values you can read.</li>
@@ -410,7 +410,7 @@ export const PAGES: AltCopy[] = [
     <tr><th scope="row">Edge publishing</th><td>Edge deployment of the hub</td><td>Relay, a Sparkplug B edge node with a disk queue</td></tr>
     <tr><th scope="row">History and alarms</th><td>Not the hub's job</td><td>Gateway historian and ISA-18.2 alarms</td></tr>
     <tr><th scope="row">Agent access</th><td>MCP Services</td><td>MCP server with more than 170 tools, writes behind Safe writes</td></tr>
-    <tr><th scope="row">Price</th><td>Annual subscription: Professional $18,500, Factory Starter Pack $50,000, Data Center Starter Pack $65,000</td><td>Free to use. Businesses run it on EmberNet at no additional cost</td></tr>
+    <tr><th scope="row">Price</th><td>Annual subscription: Professional $18,500, Factory Starter Pack $50,000, Data Center Starter Pack $65,000</td><td>Free to use. Businesses run it on EmberNET at no additional cost</td></tr>
   </tbody>
 </table>`,
     ctas: ctas([{ label: 'Build your namespace one machine at a time', href: '/unified-namespace/' }]),
@@ -497,7 +497,7 @@ export const PAGES: AltCopy[] = [
   <li><strong>Operations:</strong> alarms on the topics that matter.</li>
   <li><strong>Engineering:</strong> one namespace for plain MQTT and Sparkplug B.</li>
   <li><strong>IT:</strong> per-topic rules and no extra server to patch.</li>
-  <li><strong>Finance:</strong> HiveMQ's self-managed Factory Optimized plan runs $299 to $499 a month, while the HotLoop broker is free to use and businesses run it on EmberNet at no additional cost.</li>
+  <li><strong>Finance:</strong> HiveMQ's self-managed Factory Optimized plan runs $299 to $499 a month, while the HotLoop broker is free to use and businesses run it on EmberNET at no additional cost.</li>
 </ul>
 <h2>The plant IT lead asked for a broker for the new line and no cluster project</h2>
 <p>A plant IT lead is asked for a broker for the new line and wants no cluster project, while a controls engineer wants a broker that knows what a PLC is. Both turn on the embedded broker, publish one PLC and have a working namespace before the meeting ends.</p>`,
@@ -517,7 +517,7 @@ export const PAGES: AltCopy[] = [
     <tr><th scope="row">Sparkplug B</th><td>Supported on the platform</td><td>Primary host in the Gateway, edge node in the Relay</td></tr>
     <tr><th scope="row">Outage handling</th><td>Cluster and persistence</td><td>Relay disk queue, replayed oldest first and flagged historical</td></tr>
     <tr><th scope="row">History and alarms</th><td>Separate products</td><td>Gateway historian and ISA-18.2 alarms in the same program</td></tr>
-    <tr><th scope="row">Price</th><td>Lab free; self-managed from $299 to $499 a month; Enterprise by capacity</td><td>Free to use. Businesses run it on EmberNet at no additional cost</td></tr>
+    <tr><th scope="row">Price</th><td>Lab free; self-managed from $299 to $499 a month; Enterprise by capacity</td><td>Free to use. Businesses run it on EmberNET at no additional cost</td></tr>
   </tbody>
 </table>`,
     ctas: ctas([{ label: 'Check the broker\'s per-topic security specs', href: '/mqtt-broker/' }]),
@@ -575,7 +575,7 @@ export const PAGES: AltCopy[] = [
     <tr><th scope="row">Alarms and screens</th><td>Not in the broker</td><td>ISA-18.2 alarms and Glass screens</td></tr>
     <tr><th scope="row">Topic security</th><td>ACL and authentication</td><td>Per-topic publish and subscribe rules, checked on every message</td></tr>
     <tr><th scope="row">Primary host</th><td>Sparkplug support</td><td>Gateway as Sparkplug B primary host with STATE birth and rebirth requests</td></tr>
-    <tr><th scope="row">Price</th><td>Serverless $0 a month free tier; Dedicated Flex from $0.32 an hour, about $234 a month</td><td>Free to use. Businesses run it on EmberNet at no additional cost</td></tr>
+    <tr><th scope="row">Price</th><td>Serverless $0 a month free tier; Dedicated Flex from $0.32 an hour, about $234 a month</td><td>Free to use. Businesses run it on EmberNET at no additional cost</td></tr>
   </tbody>
 </table>`,
     ctas: ctas([{ label: 'Finish the 2 a.m. ticket even after a reboot', href: '/cascade/' }]),
@@ -613,7 +613,7 @@ export const PAGES: AltCopy[] = [
   <li><strong>Operations:</strong> the same screen on the panel and on a phone.</li>
   <li><strong>Engineering:</strong> 19 drivers on every box, so the next controller costs nothing extra.</li>
   <li><strong>IT:</strong> a browser is the only client.</li>
-  <li><strong>Finance:</strong> no runtime license per panel, and businesses run HotLoop on EmberNet at no additional cost.</li>
+  <li><strong>Finance:</strong> no runtime license per panel, and businesses run HotLoop on EmberNET at no additional cost.</li>
 </ul>
 <h2>The OEM engineer shipping 50 machines a year with a panel license on every one</h2>
 <p>An OEM engineer ships 50 machines a year and pays a panel license on every one, while a plant electrician wants the same screen on the HMI and on a phone. Both build one machine's screen in Glass, run it against a controller and price the rest at zero.</p>`,
@@ -633,7 +633,7 @@ export const PAGES: AltCopy[] = [
     <tr><th scope="row">Allen-Bradley connectivity</th><td>FactoryTalk Linx</td><td>Native EtherNet/IP driver for ControlLogix, CompactLogix and Micro820</td></tr>
     <tr><th scope="row">Alarms</th><td>FactoryTalk Alarms and Events</td><td>ISA-18.2 alarms with paging and shelving</td></tr>
     <tr><th scope="row">Operator sign-in</th><td>FactoryTalk Security</td><td>PIN or badge sign-in, per role and per screen</td></tr>
-    <tr><th scope="row">Licensing</th><td>Quoted by Rockwell and its distributors</td><td>Free to use. Businesses run it on EmberNet at no additional cost</td></tr>
+    <tr><th scope="row">Licensing</th><td>Quoted by Rockwell and its distributors</td><td>Free to use. Businesses run it on EmberNET at no additional cost</td></tr>
   </tbody>
 </table>`,
     ctas: withInstall(),
@@ -669,7 +669,7 @@ export const PAGES: AltCopy[] = [
   <li><strong>Operations:</strong> the screen keeps running when the network is down.</li>
   <li><strong>Engineering:</strong> one tool for S7, CODESYS, Modbus and EtherNet/IP controllers.</li>
   <li><strong>IT:</strong> no client install, because any browser works.</li>
-  <li><strong>Finance:</strong> no per-panel runtime license, and businesses run HotLoop on EmberNet at no additional cost.</li>
+  <li><strong>Finance:</strong> no per-panel runtime license, and businesses run HotLoop on EmberNET at no additional cost.</li>
 </ul>
 <h2>The maintenance lead running a Siemens line and a CODESYS line with two HMI tools</h2>
 <p>A maintenance lead has a Siemens line and a CODESYS line and two HMI tools to support, while an engineer wants screens that open on a phone without a runtime. Both point HotLoop at an S7 controller and a CODESYS controller and draw one screen over both.</p>`,
@@ -689,7 +689,7 @@ export const PAGES: AltCopy[] = [
     <tr><th scope="row">High-performance look</th><td>Library faceplates</td><td>ISA-101 grey pages with process symbols and faceplates</td></tr>
     <tr><th scope="row">Alarms</th><td>WinCC alarm system</td><td>ISA-18.2 alarms with shelving and paging</td></tr>
     <tr><th scope="row">Client</th><td>Runtime and web options</td><td>Any browser</td></tr>
-    <tr><th scope="row">Licensing</th><td>Quoted by Siemens and its partners</td><td>Free to use. Businesses run it on EmberNet at no additional cost</td></tr>
+    <tr><th scope="row">Licensing</th><td>Quoted by Siemens and its partners</td><td>Free to use. Businesses run it on EmberNET at no additional cost</td></tr>
   </tbody>
 </table>`,
     ctas: ctas([{ label: 'Build your first Glass screen from ready-made cards', href: '/glass/' }]),
@@ -730,7 +730,7 @@ export const PAGES: AltCopy[] = [
   <li><strong>Operations:</strong> the screen and the alarm stay up through an outage.</li>
   <li><strong>Engineering:</strong> one codebase and one release across four products.</li>
   <li><strong>IT:</strong> Helm chart or Podman Quadlet, pulled with no login.</li>
-  <li><strong>Finance:</strong> HotLoop is free to use, and businesses run it on EmberNet at no additional cost.</li>
+  <li><strong>Finance:</strong> HotLoop is free to use, and businesses run it on EmberNET at no additional cost.</li>
 </ul>
 <h2>The digital transformation lead handed a $1,500-a-month pilot quote</h2>
 <p>A digital transformation lead gets a pilot quote that starts at $1,500 a month, while an OT engineer wants the edge box to run screens and alarms too. Both install Edge on a low-cost box, connect one line and show results to the steering group within the week.</p>`,
@@ -750,7 +750,7 @@ export const PAGES: AltCopy[] = [
     <tr><th scope="row">Unified namespace</th><td>UNS add-on</td><td>Relay, broker and Gateway primary host</td></tr>
     <tr><th scope="row">OPC UA</th><td>Compliant OPC UA server</td><td>OPC UA server in Edge and the Gateway</td></tr>
     <tr><th scope="row">Operator screens</th><td>Via the platform</td><td>Glass web HMI, panel mode, one layout panel to phone</td></tr>
-    <tr><th scope="row">Price</th><td>Foundation starts at $1,500 a month</td><td>Free to use. Businesses run it on EmberNet at no additional cost</td></tr>
+    <tr><th scope="row">Price</th><td>Foundation starts at $1,500 a month</td><td>Free to use. Businesses run it on EmberNET at no additional cost</td></tr>
   </tbody>
 </table>`,
     ctas: ctas([{ label: 'Pick the HotLoop box that fits your site', href: '/products/' }]),
@@ -787,7 +787,7 @@ export const PAGES: AltCopy[] = [
   <li><strong>Operations:</strong> readings backfill after every outage.</li>
   <li><strong>Engineering:</strong> a CODESYS runtime is read by its own variable names.</li>
   <li><strong>IT:</strong> a headless relay with no database, no UI and no login.</li>
-  <li><strong>Finance:</strong> software that is free to use, with businesses running it on EmberNet at no additional cost.</li>
+  <li><strong>Finance:</strong> software that is free to use, with businesses running it on EmberNET at no additional cost.</li>
 </ul>
 <h2>The panel builder tired of waiting on a hardware lead time</h2>
 <p>A panel builder is tired of waiting on a hardware lead time, while a maintenance planner wants protocol conversion on the industrial PC already in the cabinet. Both load the Relay on that PC and publish to MQTT the same day.</p>`,
@@ -807,7 +807,7 @@ export const PAGES: AltCopy[] = [
     <tr><th scope="row">Footprint</th><td>Firmware on the unit</td><td>Relay about 15 MB, Edge about 34 MB</td></tr>
     <tr><th scope="row">Outage handling</th><td>Per configuration</td><td>Disk queue, replayed oldest first and flagged historical</td></tr>
     <tr><th scope="row">Fleet management</th><td>Per unit</td><td>Gateway fleet list with restart and device-file push</td></tr>
-    <tr><th scope="row">Price</th><td>Hardware purchase</td><td>Free to use. Businesses run it on EmberNet at no additional cost</td></tr>
+    <tr><th scope="row">Price</th><td>Hardware purchase</td><td>Free to use. Businesses run it on EmberNET at no additional cost</td></tr>
   </tbody>
 </table>`,
     ctas: ctas([{ label: 'Size the 15 MB relay for your next cabinet', href: '/relay/' }]),
