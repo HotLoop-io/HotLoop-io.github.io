@@ -184,6 +184,7 @@ const pages = [
   ['releases-transmitter', 'Transmitter release notes', 'Transmitter 1.1.0 and 1.0.0: what is in them and what was run.', 'Releases'],
   ['white-papers', 'HotLoop white papers', 'Cost math and architecture guides for replacing legacy OPC and tag-metered SCADA.', 'White Papers'],
   ['white-papers-escaping-kepware-wonderware-scada-tag-tax', 'Escape the Kepware & Wonderware tag tax', '19 native PLC drivers, built-in historian, ISA-18.2 alarms, and web HMI with zero per-tag fees.', 'White Paper'],
+  ['search', 'Find the page you need on any of our sites', 'One search covers HotLoop, the docs, EmberNET, Fireball and the Store.', 'Search'],
   ['404', 'That loop did not close.', 'The page you were looking for is not here.', 'Error 404'],
   ...protocols.map((p) => [`integrations-${p.id}`, p.name, p.summary, 'Integration']),
 ];

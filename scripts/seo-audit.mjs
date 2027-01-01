@@ -123,7 +123,8 @@ for (const f of htmlFiles) {
   // Redirect stubs and internal test files are not pages a crawler should index.
   if (/http-equiv=["']refresh["']/i.test(src) || route.startsWith('/__')) continue;
 
-  const is404 = route.endsWith('/404.html') || route === '/404/';
+  // The 404 page and the search results page are tools: noindex, no canonical, no social card, and out of the sitemap.
+  const is404 = route.endsWith('/404.html') || route === '/404/' || /(^|\/)search\/$/.test(route);
   pages++;
 
   // ids on the page, for fragment checks

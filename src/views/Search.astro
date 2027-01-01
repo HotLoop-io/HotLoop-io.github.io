@@ -1,0 +1,24 @@
+---
+// The results page of the search box on every public site, in each of the fourteen languages. It searches every page of HotLoop, its docs, EmberNET,
+// Fireball and the Store, and each result opens on its own site. Noindex and out of the sitemap: it is a tool, never a landing page.
+import Base from '../layouts/Base.astro';
+import { forPage } from '../i18n/page';
+
+const { t, to } = forPage(Astro.url.pathname);
+const words = { 'data-none': t('s.none'), 'data-more': t('s.more'), 'data-all': t('s.all'), 'data-all-chip': t('s.allchip'), 'data-short': t('s.short'), 'data-error': t('s.error') };
+---
+
+<Base title={t('s.title')} description={t('s.desc')} noindex>
+  <section class="page-hero">
+    <div class="wrap stack">
+      <h1>{t('s.h1')}</h1>
+      <p class="lede">{t('s.lede')}</p>
+      <ember-site-search data-brand="hotloop" data-label={t('c.search')} data-results-path={to('/search/')} {...words}></ember-site-search>
+      <ember-site-results data-brand="hotloop" {...words}></ember-site-results>
+    </div>
+  </section>
+</Base>
+
+<style>
+  ember-site-results { margin-top: 0.5rem; }
+</style>

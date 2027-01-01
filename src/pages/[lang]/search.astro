@@ -1,0 +1,11 @@
+---
+// This page in each of the other thirteen languages, at /<language>/search/.
+import Search from '../../views/Search.astro';
+import { OTHERS } from '../../i18n/locales';
+
+export function getStaticPaths() {
+  return OTHERS.map((l) => ({ params: { lang: l.path } }));
+}
+---
+
+<Search />
