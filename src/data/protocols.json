@@ -754,7 +754,7 @@
     "configKeys": [],
     "body": [
       "One driver speaks to equipment that talks lines of text or simple frames. It works the same over TCP, an RFC 2217 serial adapter and a USB serial port. An adapter in Modbus mode is a Modbus device. Each protocol is a definition inside HotLoop. A short YAML file sets the framing. A sandboxed Lua script covers what a template cannot say. Test vectors must pass before it is saved.",
-      "About twenty-five device families come ready to use. They run from Denon and Yamaha receivers to PJLink projectors, Extron and Kramer switchers and Victron solar controllers. Write your own in the editor with its live console. Install more from the EmberNet App Store library with a click. Or let the AI builder draft a definition from a manufacturer's manual."
+      "About twenty-five device families come ready to use. They run from Denon and Yamaha receivers to PJLink projectors, Extron and Kramer switchers and Victron solar controllers. Write your own in the editor with its live console. Install more from the EmberNET App Store library with a click. Or let the AI builder draft a definition from a manufacturer's manual."
     ],
     "notVerifiedNote": "",
     "notVerifiedHeading": "",

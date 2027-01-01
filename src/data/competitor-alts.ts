@@ -230,7 +230,7 @@ export const PAGES: AltCopy[] = [
 <p>A water district runs 40 remote pump cabinets and pays for a gateway and a plan on each, while an integrator needs numbers from a cabinet on a cell link that drops every night. Both put a Relay on the next cabinet, watch the queue replay at sunrise and see the gap filled in.</p>`,
     faqs: [
       { q: 'Does the Relay change anything on the machine?', a: 'No, because it reads and forwards only and has no write path at all.' },
-      { q: 'How do I reach a cabinet remotely?', a: 'Use EmberNet zero-trust access, which needs zero inbound ports on the cabinet.' },
+      { q: 'How do I reach a cabinet remotely?', a: 'Use EmberNET zero-trust access, which needs zero inbound ports on the cabinet.' },
     ],
     closing: 'Put one relay on the next cabinet and watch the node come alive in the Gateway, then add the rest the same way.',
     table: `<table>

@@ -36,10 +36,10 @@ const blocks: ({ h: string } | { p: string } | Btn | { head: string[]; rows: str
   { p: 'Most bad readings come from three mistakes: a register number off by one, a unit ID pointing at the wrong device, or swapped word order. HotLoop shows all four word orders side by side, so you pick the right one in seconds.' },
   { btn: 'Read the Modbus guide', href: GUIDE },
   { h: 'Keep port 502 off the open network' },
-  { p: 'Modbus TCP has no login and no encryption. Anyone who reaches port 502 can write a register. On EmberNet, HotLoop reads the device on the local network and publishes over an encrypted link. Your plant keeps zero inbound ports.' },
+  { p: 'Modbus TCP has no login and no encryption. Anyone who reaches port 502 can write a register. On EmberNET, HotLoop reads the device on the local network and publishes over an encrypted link. Your plant keeps zero inbound ports.' },
   { btn: 'Set up a free demo', href: '/free-demo/' },
   { h: 'From Modbus TCP to MQTT in one step' },
-  { p: 'HotLoop polls Modbus TCP or RTU and publishes Sparkplug B to your plant broker. A disk buffer holds readings when the link drops. HotLoop is distributed professionally only on EmberNet, at no additional cost.' },
+  { p: 'HotLoop polls Modbus TCP or RTU and publishes Sparkplug B to your plant broker. A disk buffer holds readings when the link drops. HotLoop is distributed professionally only on EmberNET, at no additional cost.' },
   { btn: 'Set up a free demo', href: '/free-demo/' },
   { head: ['Setting', 'Value'], rows: [
     ['Port', 'TCP 502'],

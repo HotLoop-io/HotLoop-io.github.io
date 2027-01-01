@@ -16,9 +16,9 @@ You may make production use of the Licensed Work in these three ways, and only t
 
 (1) Home Use. You may use the Licensed Work for personal, household, hobby, non-commercial, educational, evaluation, development and testing purposes. Evaluation, development and testing count as Home Use only while the Licensed Work is not running, monitoring or controlling live operations of a business.
 
-(2) Education, Nonprofit and Government Use. If you are an Educational Institution, a Nonprofit Organization or a Government Body, you may use the Licensed Work for your own operations and mission, anywhere, without running it through EmberNet. You may have a contractor install and operate the Licensed Work for you, on equipment you own or control.
+(2) Education, Nonprofit and Government Use. If you are an Educational Institution, a Nonprofit Organization or a Government Body, you may use the Licensed Work for your own operations and mission, anywhere, without running it through EmberNET. You may have a contractor install and operate the Licensed Work for you, on equipment you own or control.
 
-(3) Use through EmberNet. Any use of the Licensed Work that you run through EmberNet (https://embernet.ai), including Business Use, is unrestricted. Sections 4 and 6 do not apply to it.
+(3) Use through EmberNET. Any use of the Licensed Work that you run through EmberNET (https://embernet.ai), including Business Use, is unrestricted. Sections 4 and 6 do not apply to it.
 
 ## 3. Definitions
 
@@ -32,11 +32,11 @@ Each of the three is the institution itself. A for-profit subsidiary, affiliate 
 
 "Business Use" means any use by, for or on behalf of a company, partnership, sole proprietorship or other for-profit organization, or in the course of earning a living, to run, monitor, control or support its operations, facilities, products or services. It is Business Use whether the use is purely internal or reaches customers, and whether or not a fee is charged. Use that is not Home Use and is not covered by section 2(2) is Business Use.
 
-"Run it through EmberNet" means that each copy of the Licensed Work is deployed and operated under an EmberNet account. The account may be the account of the organization the Licensed Work is operated for, or the account of a systems integrator that installs and operates it for that organization. Either one is acceptable. A "systems integrator" is a business that installs, configures and operates the Licensed Work for its customers on equipment or in cloud accounts that the customer owns or controls. A systems integrator may charge for its own services, such as installation, configuration and support, but not for the Licensed Work itself or for access to it.
+"Run it through EmberNET" means that each copy of the Licensed Work is deployed and operated under an EmberNET account. The account may be the account of the organization the Licensed Work is operated for, or the account of a systems integrator that installs and operates it for that organization. Either one is acceptable. A "systems integrator" is a business that installs, configures and operates the Licensed Work for its customers on equipment or in cloud accounts that the customer owns or controls. A systems integrator may charge for its own services, such as installation, configuration and support, but not for the Licensed Work itself or for access to it.
 
 ## 4. What is not allowed
 
-Outside EmberNet, this license does not let you: (a) offer the Licensed Work, or any of its functionality, to third parties as a hosted, managed or software-as-a-service offering; (b) sell, resell, sublicense, rent or lease the Licensed Work; (c) embed or bundle the Licensed Work in a product or service that you sell, license or otherwise provide for a fee, except as section 5 allows; or (d) charge anyone for access to the Licensed Work.
+Outside EmberNET, this license does not let you: (a) offer the Licensed Work, or any of its functionality, to third parties as a hosted, managed or software-as-a-service offering; (b) sell, resell, sublicense, rent or lease the Licensed Work; (c) embed or bundle the Licensed Work in a product or service that you sell, license or otherwise provide for a fee, except as section 5 allows; or (d) charge anyone for access to the Licensed Work.
 
 ## 5. Spark SDK and HotLoop Transmitter
 
@@ -80,7 +80,7 @@ Four years after a version of the Licensed Work is first made publicly available
 
 ## 15. Protected materials
 
-15.1 What this section protects. "Protected Materials" means: (a) compiled programs, container images, firmware and other object-code distributions of the Licensed Work; (b) license keys, entitlement checks, signing keys, signatures, signed catalogues, bundles and manifests, including the signed App Store catalogues and chart bundles that HotLoop and EmberNet publish; (c) interfaces, protocols, file formats, test suites and specifications that the Licensor has not published; (d) the Licensor's websites, documentation, APIs, registries and app stores; and (e) the behavior and output of the Licensed Work when it runs. Source code that the Licensor supplies with a version is Licensed Work and is covered by sections 1 and 7, not by this section.
+15.1 What this section protects. "Protected Materials" means: (a) compiled programs, container images, firmware and other object-code distributions of the Licensed Work; (b) license keys, entitlement checks, signing keys, signatures, signed catalogues, bundles and manifests, including the signed App Store catalogues and chart bundles that HotLoop and EmberNET publish; (c) interfaces, protocols, file formats, test suites and specifications that the Licensor has not published; (d) the Licensor's websites, documentation, APIs, registries and app stores; and (e) the behavior and output of the Licensed Work when it runs. Source code that the Licensor supplies with a version is Licensed Work and is covered by sections 1 and 7, not by this section.
 
 15.2 Source stays open to you. Nothing in this section stops you from reading, studying, modifying or redistributing source code that you received, as sections 1 and 7 allow. You do not need to reverse engineer what you already have in source form.
 
@@ -96,7 +96,7 @@ Four years after a version of the Licensed Work is first made publicly available
 
 15.8 No scraping. You may not use bots, scrapers, crawlers or other automated means to extract content, data, catalogues, charts, images or listings from the Licensor's websites, documentation, APIs, registries or app stores, except ordinary search engine indexing that follows the site's robots rules, and the normal download and installation of the releases, charts and images that the Licensor offers for use under this license.
 
-15.9 Verification. If you make production use of the Licensed Work other than through EmberNet, you will, within 30 days of a written request (no more than once a year), certify in writing that your use follows this license, and give reasonable records that show it. If the Licensor has a reasonable belief that you are in breach, you will let an independent reviewer that it names check your use during business hours on reasonable notice. You pay for the review if it finds a material breach.
+15.9 Verification. If you make production use of the Licensed Work other than through EmberNET, you will, within 30 days of a written request (no more than once a year), certify in writing that your use follows this license, and give reasonable records that show it. If the Licensor has a reasonable belief that you are in breach, you will let an independent reviewer that it names check your use during business hours on reasonable notice. You pay for the review if it finds a material breach.
 
 15.10 Remedies. A breach of this section would cause harm that money alone cannot repair. The Licensor may ask a court for an injunction or other urgent relief, without having to post a bond and without having to prove actual damages, in addition to every other remedy, and your rights end as section 8 says.
 
