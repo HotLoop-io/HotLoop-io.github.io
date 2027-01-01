@@ -44,7 +44,7 @@ jobs:
         run: |
           sha="${CANON_SHA:-$(gh api repos/HotLoop-io/HotLoop-io/commits/main --jq .sha)}"
           echo "canonical HotLoop-io/HotLoop-io at $sha"
-          curl -fsSL "https://raw.githubusercontent.com/HotLoop-io/HotLoop-io/$sha/brand/tokens.css" -o "$RUNNER_TEMP/canonical-tokens.css"
+          curl -fsSL --retry 5 --retry-all-errors --retry-delay 3 "https://raw.githubusercontent.com/HotLoop-io/HotLoop-io/$sha/brand/tokens.css" -o "$RUNNER_TEMP/canonical-tokens.css"
           diff -u --strip-trailing-cr "$RUNNER_TEMP/canonical-tokens.css" src/styles/tokens.css
 
       # src/legal/LICENSE.md is a vendored copy of the canonical license. Fail here
@@ -55,16 +55,16 @@ jobs:
         run: |
           sha="${CANON_SHA:-$(gh api repos/HotLoop-io/HotLoop-io/commits/main --jq .sha)}"
           echo "canonical HotLoop-io/HotLoop-io at $sha"
-          curl -fsSL "https://raw.githubusercontent.com/HotLoop-io/HotLoop-io/$sha/LICENSE.md" -o "$RUNNER_TEMP/canonical-license.md"
+          curl -fsSL --retry 5 --retry-all-errors --retry-delay 3 "https://raw.githubusercontent.com/HotLoop-io/HotLoop-io/$sha/LICENSE.md" -o "$RUNNER_TEMP/canonical-license.md"
           diff -u --strip-trailing-cr "$RUNNER_TEMP/canonical-license.md" src/legal/LICENSE.md
-          curl -fsSL "https://raw.githubusercontent.com/HotLoop-io/HotLoop-io/$sha/TERMS.md" -o "$RUNNER_TEMP/canonical-terms.md"
+          curl -fsSL --retry 5 --retry-all-errors --retry-delay 3 "https://raw.githubusercontent.com/HotLoop-io/HotLoop-io/$sha/TERMS.md" -o "$RUNNER_TEMP/canonical-terms.md"
           diff -u --strip-trailing-cr "$RUNNER_TEMP/canonical-terms.md" src/legal/TERMS.md
 
       # Language Guide rules (sales-voice-gate/vale-gate, Guide*): the three press drafts Eric rejected on 2026-12-21 must be flagged in every
       # fault family, and his approved rewrites and the guide's own good lines must not be. The build's voice gate then fails on any hit.
       - name: Language Guide gate tests
         run: |
-          curl -fsSL https://github.com/vale-cli/vale/releases/download/v3.27.0/vale_3.27.0_Linux_64-bit.tar.gz -o "$RUNNER_TEMP/vale.tgz"
+          curl -fsSL --retry 5 --retry-all-errors --retry-delay 3 https://github.com/vale-cli/vale/releases/download/v3.27.0/vale_3.27.0_Linux_64-bit.tar.gz -o "$RUNNER_TEMP/vale.tgz"
           echo "c80d62f6bce87b81843ac5b512a26e63213927b957adba0a64fc594570da2000  $RUNNER_TEMP/vale.tgz" | sha256sum -c -
           tar -xzf "$RUNNER_TEMP/vale.tgz" -C "$RUNNER_TEMP" vale
           VALE="$RUNNER_TEMP/vale" bash sales-voice-gate/tests/run.sh
@@ -88,6 +88,12 @@ jobs:
           for i in $(seq 1 20); do curl -sf -H 'Host: hotloop.io' http://localhost:3000/healthz >/dev/null && break; sleep 1; done
           WWW_BASE=http://localhost:3000 WWW_ARGS='-H Host:www.hotloop.io' \
             scripts/serve-check.sh http://localhost:3000 -H 'Host: hotloop.io'
+
+      # The SEO gate (bead 23ca53): every sitemap URL answers 200 itself, canonical equals the sitemap loc, no noindex, no URL in two sitemaps, valid JSON-LD,
+      # and a Googlebot-like burst is never answered 429 or 5xx. Search Console's own verdict is read after the release (RELEASE_CHECKLIST.md).
+      - name: SEO gate against the running container
+        working-directory: tools/seogate
+        run: go run . check -host hotloop.io -resolve https://hotloop.io=http://localhost:3000 -burst-rps 15 -burst-secs 10 -sample 800 -workers 8 -pace 50ms
 
       - name: Login to GHCR
         if: github.ref_type == 'tag'

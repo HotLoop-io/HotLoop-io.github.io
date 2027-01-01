@@ -261,8 +261,8 @@ if (existsSync(indexPath)) {
   ix = ix.replace(/<sitemap>\s*<loc>([^<]*\/sitemap-0\.xml)<\/loc>(?:\s*<lastmod>[^<]*<\/lastmod>)?/g, (_m, loc) => `<sitemap><loc>${loc}</loc><lastmod>${newest}</lastmod>`);
   writeFileSync(indexPath, ix);
 }
-// The /sitemap.xml alias is a copy of the full list: keep it one.
-if (existsSync(join(dist, 'sitemap.xml'))) copyFileSync(sitemapPath, join(dist, 'sitemap.xml'));
+// The /sitemap.xml alias is a copy of the sitemap index, so no page is listed in two sitemap files (Search Console reads that as a duplicate).
+if (existsSync(join(dist, 'sitemap.xml'))) copyFileSync(indexPath, join(dist, 'sitemap.xml'));
 
 // ---- self-check -------------------------------------------------------------------------------------------------
 const distinct = new Set(stamps.values());

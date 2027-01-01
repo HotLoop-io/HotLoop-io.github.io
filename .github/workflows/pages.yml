@@ -43,7 +43,7 @@ jobs:
         run: |
           sha="${CANON_SHA:-$(gh api repos/HotLoop-io/HotLoop-io/commits/main --jq .sha)}"
           echo "canonical HotLoop-io/HotLoop-io at $sha"
-          curl -fsSL "https://raw.githubusercontent.com/HotLoop-io/HotLoop-io/$sha/brand/tokens.css" -o "$RUNNER_TEMP/canonical-tokens.css"
+          curl -fsSL --retry 5 --retry-all-errors --retry-delay 3 "https://raw.githubusercontent.com/HotLoop-io/HotLoop-io/$sha/brand/tokens.css" -o "$RUNNER_TEMP/canonical-tokens.css"
           diff -u --strip-trailing-cr "$RUNNER_TEMP/canonical-tokens.css" src/styles/tokens.css
 
       # src/legal/LICENSE.md is a vendored copy of the canonical license. Fail here
@@ -54,9 +54,9 @@ jobs:
         run: |
           sha="${CANON_SHA:-$(gh api repos/HotLoop-io/HotLoop-io/commits/main --jq .sha)}"
           echo "canonical HotLoop-io/HotLoop-io at $sha"
-          curl -fsSL "https://raw.githubusercontent.com/HotLoop-io/HotLoop-io/$sha/LICENSE.md" -o "$RUNNER_TEMP/canonical-license.md"
+          curl -fsSL --retry 5 --retry-all-errors --retry-delay 3 "https://raw.githubusercontent.com/HotLoop-io/HotLoop-io/$sha/LICENSE.md" -o "$RUNNER_TEMP/canonical-license.md"
           diff -u --strip-trailing-cr "$RUNNER_TEMP/canonical-license.md" src/legal/LICENSE.md
-          curl -fsSL "https://raw.githubusercontent.com/HotLoop-io/HotLoop-io/$sha/TERMS.md" -o "$RUNNER_TEMP/canonical-terms.md"
+          curl -fsSL --retry 5 --retry-all-errors --retry-delay 3 "https://raw.githubusercontent.com/HotLoop-io/HotLoop-io/$sha/TERMS.md" -o "$RUNNER_TEMP/canonical-terms.md"
           diff -u --strip-trailing-cr "$RUNNER_TEMP/canonical-terms.md" src/legal/TERMS.md
 
       - uses: actions/configure-pages@v6

@@ -71,6 +71,8 @@ fi
 for r in hotloop hotloop-flow hotloop-cascade hotloop-codesys; do
   code=$(c -o /tmp/serve-check-repo.$$ -w '%{http_code}' "$@" "$base/$r/")
   [ "$code" = 200 ] && grep -q "helm repo add $r https://hotloop.io/$r" /tmp/serve-check-repo.$$ && ok || bad "/$r/ -> $code (want the chart repository page)"
+  code=$(c -o /tmp/serve-check-repo.$$ -w '%{http_code}' "$@" "$base/$r")
+  [ "$code" = 200 ] && grep -q "helm repo add $r https://hotloop.io/$r" /tmp/serve-check-repo.$$ && ok || bad "/$r without its slash -> $code (want the chart repository page, no hop)"
 done
 rm -f /tmp/serve-check-repo.$$
 
@@ -93,7 +95,8 @@ while IFS= read -r u; do
   path=/${u#https://hotloop.io/}
   code=$(c -o /dev/null -w '%{http_code}' "$@" "$base$path")
   [ "$code" = 200 ] && ok || bad "sitemap lists $u -> $code"
-done < <(c "$@" "$base/sitemap.xml" | grep -o '<loc>[^<]*</loc>' | sed 's/<[^>]*>//g')
+done < <(c "$@" "$base/sitemap-0.xml" | grep -o '<loc>[^<]*</loc>' | sed 's/<[^>]*>//g')
+c "$@" "$base/sitemap.xml" | grep -q '<sitemapindex' && ok || bad "/sitemap.xml is not the sitemap index, so its pages would be listed twice"
 
 # 8. the bot rules: scraping libraries and the two spam referrers get 403 on a page, every allowlisted crawler, curl and
 #    wget get it.
@@ -128,8 +131,8 @@ if [ -n "${CHARTS:-}" ]; then
     code=$(c -o /dev/null -w '%{http_code}' -A 'Go-http-client/1.1' "$@" "$base/${tgz#https://hotloop.io/}")
     [ "$code" = 200 ] && ok || bad "$tgz -> $code"
   done
-  hdr=$(c -o /dev/null -D - -w 'code=%{http_code}\n' "$@" "$base/hotloop")
-  [ "$(sed -n 's/^code=//p' <<<"$hdr")" = 301 ] && ok || bad "/hotloop without its slash is not a 301"
+  code=$(c -o /dev/null -w '%{http_code}' "$@" "$base/hotloop")
+  [ "$code" = 200 ] && ok || bad "/hotloop without its slash -> $code (want 200)"
 fi
 
 # 10. the documentation proxy (DOCS=1): /docs/ answers 200 with a docs page, after the companion docs build is live
@@ -138,6 +141,16 @@ if [ -n "${DOCS:-}" ]; then
   code=$(c -o /tmp/serve-check-docs.$$ -w '%{http_code}' "$@" "$base/docs/")
   [ "$code" = 200 ] && grep -qi 'HotLoop' /tmp/serve-check-docs.$$ && ok || bad "/docs/ -> $code (want the documentation)"
   rm -f /tmp/serve-check-docs.$$
+  # a docs page that does not exist still answers 404 with the docs 404 page, after the one fresh read of Pages that a new page needs
+  code=$(c -o /tmp/serve-check-docs.$$ -w '%{http_code}' "$@" "$base/docs/serve-check-missing-page/")
+  [ "$code" = 404 ] && grep -qi 'HotLoop' /tmp/serve-check-docs.$$ && ok || bad "/docs/serve-check-missing-page/ -> $code (want 404 with the docs page)"
+  rm -f /tmp/serve-check-docs.$$
+  # an encoded path that exists answers 200 (%69 is the letter i), and an encoded line break in a missing path is neither sent upstream nor echoed
+  code=$(c -o /dev/null -w '%{http_code}' "$@" "$base/docs/%69ot/overview/")
+  [ "$code" = 200 ] && ok || bad "/docs/%69ot/overview/ -> $code (want 200)"
+  hdr=$(c -o /dev/null -D - -w 'code=%{http_code}\n' "$@" "$base/docs/x%0d%0aX-Test:%201")
+  code=$(sed -n 's/^code=//p' <<<"$hdr")
+  [ "$code" = 404 ] && ! grep -qi '^x-test' <<<"$hdr" && ok || bad "/docs/x%0d%0aX-Test:%201 -> $code, or X-Test came back (want 404 and no X-Test)"
 fi
 
 # 11. the old docs hostname (DOCS_REDIRECT=1): once Traefik sends docs.hotloop.io to this pod, every path 301s to
@@ -159,6 +172,12 @@ if [ -n "${DOCS:-}" ]; then
     [ "$code" = 301 ] && [ "$loc" = "$to" ] && ok || bad "$from -> $code $loc (want 301 $to)"
   done
 fi
+
+# Search crawlers are never throttled. A 429 or 503 to Googlebot reads in Search Console as "Server error (5xx)" and slows the whole site's crawl, so a burst of 120
+# Googlebot requests at once must come back with none refused (bead 23ca53, seogate).
+bot_ua='Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)'
+refused_bot=$(for _ in $(seq 1 120); do curl -s -o /dev/null --max-time 30 -A "$bot_ua" -w '%{http_code}\n' "$@" "$base/" & done | grep -cE '^(429|5[0-9][0-9])$')
+[ "$refused_bot" = 0 ] && ok || bad "a burst of 120 Googlebot requests had $refused_bot refused (want 0)"
 
 echo "serve-check: $pass passed, $fail failed"
 [ "$fail" = 0 ]
