@@ -65,27 +65,29 @@ const active = (href: string) => path === href || path.startsWith(href);
     -webkit-backdrop-filter: saturate(1.4) blur(14px);
     border-bottom: 1px solid var(--hl-border);
   }
-  .bar { display: flex; align-items: center; justify-content: space-between; gap: var(--hl-s5); height: 68px; }
+  /* The full bar is 1113 to 1676 px wide depending on the language (measured in all 14), more than the 1280 px page column, so the bar takes the width of the window up to 1760 px
+     instead, and the menu takes over below 1740 px. Before, the full bar showed from 1521 px and ran off the right edge of every window up to 2000 px (the language button cut off at 1920 px). */
+  .bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 68px; width: min(100% - 2 * var(--hl-s5), 1760px); }
 
   .brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: var(--hl-ink); }
   .word { font-weight: 800; font-size: 1.25rem; letter-spacing: -0.03em; }
   .word span { color: var(--hl-link); }
   :global(:root[data-theme='dark']) .word span { color: var(--hl-orange); }
 
-  nav.desktop { display: flex; gap: var(--hl-s1); }
+  nav.desktop { display: flex; gap: 0; }
   nav.desktop a {
     color: var(--hl-ink-soft); text-decoration: none;
-    font-size: var(--hl-fs-sm); font-weight: 600;
-    padding: 0.5em 0.9em; border-radius: var(--hl-r-pill);
+    font-size: calc(var(--hl-fs-sm) * 0.96); font-weight: 600;
+    padding: 0.5em 0.55em; border-radius: var(--hl-r-pill);
     transition: color var(--hl-transition-fast), background var(--hl-transition-fast);
   }
   nav.desktop a:hover { color: var(--hl-ink); background: var(--hl-sunken); }
   nav.desktop a[aria-current='page'] { color: var(--hl-ink); background: var(--hl-sunken); }
 
-  .actions { display: flex; align-items: center; gap: var(--hl-s2); }
+  .actions { display: flex; align-items: center; gap: 6px; }
   .gh {
     display: inline-flex; align-items: center; gap: 8px;
-    padding: 0 16px; height: 40px; border-radius: var(--hl-r-pill);
+    padding: 0 14px; height: 40px; border-radius: var(--hl-r-pill);
     border: 1px solid var(--hl-border); background: var(--hl-card);
     color: var(--hl-ink); text-decoration: none; font-weight: 600; font-size: var(--hl-fs-sm);
   }
@@ -115,8 +117,8 @@ const active = (href: string) => path === href || path.startsWith(href);
     nav.desktop, .gh { display: none; }
     .menu { display: block; }
   }
-  /* Translated labels run longer than the English ones, so the full bar needs more room before it folds into the menu. */
-  @media (max-width: 1520px) {
+  /* Translated labels run longer than the English ones (German is the widest, 1676 px), so the full bar folds into the menu below 1740 px. */
+  @media (max-width: 1740px) {
     nav.desktop, .gh { display: none; }
     .menu { display: block; }
   }
