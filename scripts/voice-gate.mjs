@@ -23,12 +23,11 @@ const dist = resolve(ROOT, args.find((a) => !a.startsWith('--')) || 'dist');
 const VALE = { version: '3.27.0', sha256: 'c80d62f6bce87b81843ac5b512a26e63213927b957adba0a64fc594570da2000' };
 // GuideChain (Language Guide 2 and 10.3, runs of short flat sentences) is a ratchet too; every other SalesVoice.Guide* rule (Hold notes, negative framing, jargon, post-quantum positioning) fails on any hit.
 // Reading rules and the rules added from the guide's sections 4, 5, 11 and 13 to 15 are ratchets: a page may go down and never up, and a new page starts at zero.
-const RATCHETED = ['Grade', 'SentenceLength', 'GuideChain', 'GuideBanned', 'GuidePrice', 'GuideInternalTerms', 'GuidePlumbing', 'GuideTransitions', 'GuideNames', 'GuideDash', 'GuideReleaseCount', 'GuideTrane', 'GuideHotLoopOwnership'];
+const RATCHETED = ['Grade', 'SentenceLength', 'GuideChain', 'GuideBanned', 'GuidePrice', 'GuideInternalTerms', 'GuidePlumbing', 'GuideTransitions', 'GuideNames', 'GuideDash', 'GuideReleaseCount', 'GuideBrand', 'GuideTrane', 'GuideHotLoopOwnership'];
 const ZERO = Object.fromEntries(RATCHETED.map((k) => [k, 0]));
 const READING = new Set(RATCHETED.map((k) => 'SalesVoice.' + k));
 const INFO = new Set(['SalesVoice.HeroLength', 'SalesVoice.PageLength', 'SalesVoice.GuideHeading', 'SalesVoice.GuideSupportHours', 'SalesVoice.GuideOpenSource', 'SalesVoice.GuideFailoverTime']); // warnings a human reviews
-// GuideBrand (EmberNET against EmberNet) waits for Patrick's call between the guide's casing and his 2026-10-21 spelling rule; its hits are dropped.
-const OFF = new Set(['SalesVoice.GuideBrand']);
+const OFF = new Set();
 const SKIP = new Set(['license', 'terms', '404', 'privacy', 'es', 'fr', 'it', 'de', 'nb', 'bg', 'el', 'ko', 'ja', 'vi', 'hi', 'zh-hans', 'ar']);
 
 async function vale() {

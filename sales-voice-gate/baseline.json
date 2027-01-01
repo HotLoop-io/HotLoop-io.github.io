@@ -11,6 +11,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 3,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -26,6 +27,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 5,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -41,6 +43,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 10,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -56,6 +59,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 0,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -71,6 +75,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 1,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -86,6 +91,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 5,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -101,6 +107,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 0,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -116,6 +123,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 0,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -131,6 +139,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 4,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -146,6 +155,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 1,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -161,6 +171,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 6,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -176,6 +187,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 2,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -191,6 +203,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 7,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -206,6 +219,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 10,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -221,6 +235,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 13,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -236,6 +251,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 1,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -251,6 +267,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 1,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -266,6 +283,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 1,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -281,6 +299,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 1,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -296,6 +315,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 0,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -311,6 +331,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 0,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -326,6 +347,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 0,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -341,6 +363,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 0,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -356,6 +379,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 0,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -371,6 +395,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 0,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -386,6 +411,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 0,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -401,6 +427,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 0,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -416,6 +443,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 0,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -431,6 +459,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 0,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -446,6 +475,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 0,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -461,6 +491,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 0,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -476,6 +507,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 0,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -491,6 +523,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 0,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -506,6 +539,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 0,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -521,6 +555,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 0,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -536,6 +571,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 0,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -551,6 +587,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 1,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -566,6 +603,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 0,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -581,6 +619,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 0,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -596,6 +635,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 0,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -611,6 +651,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 0,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -626,6 +667,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 0,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -641,6 +683,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 5,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -656,6 +699,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 1,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -671,6 +715,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 1,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -686,6 +731,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 1,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -701,6 +747,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 2,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -716,6 +763,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 0,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -731,6 +779,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 2,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -746,6 +795,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 1,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -761,6 +811,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 2,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -776,6 +827,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 0,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -791,6 +843,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 0,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -806,6 +859,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 1,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -821,6 +875,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 5,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -836,6 +891,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 28,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -851,6 +907,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 4,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -866,6 +923,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 2,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -881,6 +939,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 20,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -896,6 +955,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 2,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -911,6 +971,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 0,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -926,6 +987,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 0,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -941,6 +1003,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 4,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -956,6 +1019,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 1,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -971,6 +1035,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 0,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -986,6 +1051,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 6,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -1001,6 +1067,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 0,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -1016,6 +1083,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 0,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -1031,6 +1099,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 0,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -1046,6 +1115,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 1,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   },
@@ -1061,6 +1131,7 @@
     "GuideNames": 0,
     "GuideDash": 0,
     "GuideReleaseCount": 0,
+    "GuideBrand": 1,
     "GuideTrane": 0,
     "GuideHotLoopOwnership": 0
   }
