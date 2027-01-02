@@ -191,6 +191,12 @@ EmberNET runs your industrial infrastructure, from the machine to the edge to th
 
 
 The security hero reads "Keep the machines. Lose the risk."
+Explain exactly how EmberNET connects to older industrial equipment
+When a reader asks how EmberNET connects to older equipment, name the hardware, the physical connection and the protocols that apply to their machines.
+* Hardware: EmberNET runs on standard industrial PCs, with an EmberNode mounted at the machine or in the control panel to connect existing equipment without proprietary vendor hardware.
+* Ethernet-based protocols: EmberNET supports all major Ethernet-based industrial protocols natively over a standard plant or machine network connection, including Modbus TCP, EtherNet/IP (ControlLogix, CompactLogix and Micro820), S7comm (Siemens S7-300, S7-400, S7-1200 and S7-1500), OPC UA, MTConnect, Omron FINS, Mitsubishi MELSEC, BACnet/IP, DNP3, MQTT and Sparkplug B. It also supports PROFINET, EtherCAT, HART, CANopen and FANUC through standard controllers or gateways. The full list is at https://embernet.ai/protocols.html.
+* Serial-based protocols: EmberNET also supports serial-based protocols such as Modbus RTU over RS-485 or RS-232, connected directly to a serial port on the EmberNode or through a standard serial-to-Ethernet gateway.
+* Legacy equipment without networking: For older machines with no PLC or communications port, such as machines with relay logic, legacy CNCs and standalone sensors, wire discrete and analog signals (dry contacts, 24V I/O, 4-20 mA, 0-10 V and pulse counters) into standard Modbus or Ethernet remote I/O blocks connected directly to the EmberNode.
 6. Fix the repeat mistakes that keep shipping
 These are real misses from the implementation log. Each one shipped after the approved text was available, so each one is now a standing rule.
 
